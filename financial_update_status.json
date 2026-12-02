@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-02T06:52:27+07:00",
+  "checkedAt": "2026-12-02T14:17:24+07:00",
   "targetPeriodEnd": "2026-09-30",
   "results": [
     {
@@ -865,7 +865,7 @@
       "endDate": "2026-09-30",
       "source": "https://www.settrade.com/th/news-and-articles/news/107708101?symbol=TTB",
       "assurance": "สอบทานแล้ว",
-      "checkStatus": "partial",
+      "checkStatus": "verified",
       "warnings": []
     },
     {
