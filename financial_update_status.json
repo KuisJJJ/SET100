@@ -1,16 +1,7 @@
 {
-  "checkedAt": "2026-12-05T01:23:45+07:00",
+  "checkedAt": "2026-12-05T02:42:57+07:00",
   "targetPeriodEnd": "2026-09-30",
   "results": [
-    {
-      "ticker": "AAV",
-      "period": "Q3 FY2026 / สะสม 9 เดือน",
-      "endDate": "2026-09-30",
-      "source": "https://www.settrade.com/th/news-and-articles/news/107616001?symbol=AAV",
-      "assurance": "สอบทานแล้ว",
-      "checkStatus": "verified",
-      "warnings": []
-    },
     {
       "ticker": "ADVANC",
       "period": "Q3 FY2026 / สะสม 9 เดือน",
@@ -316,7 +307,7 @@
       "endDate": "2026-09-30",
       "source": "https://www.settrade.com/th/news-and-articles/news/107454901?symbol=DOHOME",
       "assurance": "สอบทานแล้ว",
-      "checkStatus": "verified",
+      "checkStatus": "partial",
       "warnings": []
     },
     {
@@ -352,7 +343,7 @@
       "endDate": "2026-09-30",
       "source": "https://www.settrade.com/th/news-and-articles/news/107656301?symbol=GFPT",
       "assurance": "สอบทานแล้ว",
-      "checkStatus": "verified",
+      "checkStatus": "partial",
       "warnings": []
     },
     {
@@ -369,15 +360,6 @@
       "period": "Q3 FY2026 / สะสม 9 เดือน",
       "endDate": "2026-09-30",
       "source": "https://www.settrade.com/th/news-and-articles/news/107348201?symbol=GPSC",
-      "assurance": "สอบทานแล้ว",
-      "checkStatus": "verified",
-      "warnings": []
-    },
-    {
-      "ticker": "GST",
-      "period": "Q3 FY2026 / สะสม 9 เดือน",
-      "endDate": "2026-09-30",
-      "source": "https://www.settrade.com/th/news-and-articles/news/107356801?symbol=GST",
       "assurance": "สอบทานแล้ว",
       "checkStatus": "verified",
       "warnings": []
@@ -451,7 +433,7 @@
       "endDate": "2026-09-30",
       "source": "https://www.settrade.com/th/news-and-articles/news/107546701?symbol=JMART",
       "assurance": "สอบทานแล้ว",
-      "checkStatus": "verified",
+      "checkStatus": "partial",
       "warnings": []
     },
     {
@@ -545,15 +527,6 @@
       "warnings": []
     },
     {
-      "ticker": "MOSHI",
-      "period": "Q3 FY2026 / สะสม 9 เดือน",
-      "endDate": "2026-09-30",
-      "source": "https://www.settrade.com/th/news-and-articles/news/107715901?symbol=MOSHI",
-      "assurance": "สอบทานแล้ว",
-      "checkStatus": "verified",
-      "warnings": []
-    },
-    {
       "ticker": "MRDIYT",
       "period": "Q3 FY2026 / สะสม 9 เดือน",
       "endDate": "2026-09-30",
@@ -622,7 +595,7 @@
       "endDate": "2026-09-30",
       "source": "https://www.settrade.com/th/news-and-articles/news/107757801?symbol=PTG",
       "assurance": "สอบทานแล้ว",
-      "checkStatus": "verified",
+      "checkStatus": "partial",
       "warnings": []
     },
     {
@@ -905,5 +878,18 @@
       "warnings": []
     }
   ],
-  "failures": []
+  "failures": [
+    {
+      "ticker": "MOSHI",
+      "error": "HTTP Error 502: Bad Gateway"
+    },
+    {
+      "ticker": "AAV",
+      "error": "HTTP Error 502: Bad Gateway"
+    },
+    {
+      "ticker": "GST",
+      "error": "HTTP Error 502: Bad Gateway"
+    }
+  ]
 }
