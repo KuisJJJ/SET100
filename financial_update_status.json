@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-07T18:29:03+07:00",
+  "checkedAt": "2026-12-07T23:59:06+07:00",
   "targetPeriodEnd": "2026-09-30",
   "results": [
     {
@@ -316,7 +316,7 @@
       "endDate": "2026-09-30",
       "source": "https://www.settrade.com/th/news-and-articles/news/107454901?symbol=DOHOME",
       "assurance": "สอบทานแล้ว",
-      "checkStatus": "partial",
+      "checkStatus": "verified",
       "warnings": []
     },
     {
@@ -379,7 +379,7 @@
       "endDate": "2026-09-30",
       "source": "https://www.settrade.com/th/news-and-articles/news/107356801?symbol=GST",
       "assurance": "สอบทานแล้ว",
-      "checkStatus": "partial",
+      "checkStatus": "verified",
       "warnings": []
     },
     {
@@ -451,7 +451,7 @@
       "endDate": "2026-09-30",
       "source": "https://www.settrade.com/th/news-and-articles/news/107546701?symbol=JMART",
       "assurance": "สอบทานแล้ว",
-      "checkStatus": "partial",
+      "checkStatus": "verified",
       "warnings": []
     },
     {
@@ -550,7 +550,7 @@
       "endDate": "2026-09-30",
       "source": "https://www.settrade.com/th/news-and-articles/news/107715901?symbol=MOSHI",
       "assurance": "สอบทานแล้ว",
-      "checkStatus": "partial",
+      "checkStatus": "verified",
       "warnings": []
     },
     {
@@ -622,7 +622,7 @@
       "endDate": "2026-09-30",
       "source": "https://www.settrade.com/th/news-and-articles/news/107757801?symbol=PTG",
       "assurance": "สอบทานแล้ว",
-      "checkStatus": "partial",
+      "checkStatus": "verified",
       "warnings": []
     },
     {
@@ -802,8 +802,10 @@
       "endDate": "2026-09-30",
       "source": "https://www.settrade.com/th/news-and-articles/news/107690101?symbol=THAI",
       "assurance": "สอบทานแล้ว",
-      "checkStatus": "verified",
-      "warnings": []
+      "checkStatus": "partial",
+      "warnings": [
+        "F45 is future-dated or not identified as consolidated"
+      ]
     },
     {
       "ticker": "TIDLOR",
