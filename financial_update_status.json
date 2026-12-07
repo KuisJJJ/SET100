@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-07T23:59:06+07:00",
+  "checkedAt": "2026-12-08T06:18:50+07:00",
   "targetPeriodEnd": "2026-09-30",
   "results": [
     {
@@ -802,10 +802,8 @@
       "endDate": "2026-09-30",
       "source": "https://www.settrade.com/th/news-and-articles/news/107690101?symbol=THAI",
       "assurance": "สอบทานแล้ว",
-      "checkStatus": "partial",
-      "warnings": [
-        "F45 is future-dated or not identified as consolidated"
-      ]
+      "checkStatus": "verified",
+      "warnings": []
     },
     {
       "ticker": "TIDLOR",
