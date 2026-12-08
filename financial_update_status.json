@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-08T20:08:56+07:00",
+  "checkedAt": "2026-12-08T23:42:36+07:00",
   "targetPeriodEnd": "2026-09-30",
   "results": [
     {
@@ -316,7 +316,7 @@
       "endDate": "2026-09-30",
       "source": "https://www.settrade.com/th/news-and-articles/news/107454901?symbol=DOHOME",
       "assurance": "สอบทานแล้ว",
-      "checkStatus": "verified",
+      "checkStatus": "partial",
       "warnings": []
     },
     {
