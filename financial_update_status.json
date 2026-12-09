@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-09T05:23:57+07:00",
+  "checkedAt": "2026-12-09T21:45:31+07:00",
   "targetPeriodEnd": "2026-09-30",
   "results": [
     {
@@ -793,10 +793,8 @@
       "endDate": "2026-09-30",
       "source": "https://www.settrade.com/th/news-and-articles/news/107642301?symbol=TFG",
       "assurance": "สอบทานแล้ว",
-      "checkStatus": "partial",
-      "warnings": [
-        "F45 is future-dated or not identified as consolidated"
-      ]
+      "checkStatus": "verified",
+      "warnings": []
     },
     {
       "ticker": "THAI",
