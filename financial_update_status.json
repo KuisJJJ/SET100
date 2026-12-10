@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-10T08:30:08+07:00",
+  "checkedAt": "2026-12-10T23:48:04+07:00",
   "targetPeriodEnd": "2026-09-30",
   "results": [
     {
@@ -856,7 +856,7 @@
       "endDate": "2026-09-30",
       "source": "https://www.settrade.com/th/news-and-articles/news/107282401?symbol=TRUE",
       "assurance": "สอบทานแล้ว",
-      "checkStatus": "partial",
+      "checkStatus": "verified",
       "warnings": []
     },
     {
