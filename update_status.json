@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-10T07:22:46+07:00",
+  "generatedAt": "2026-12-10T08:29:47+07:00",
   "target": "ALL",
   "updatedStocks": 100,
   "failures": [],
   "rankRecalculated": true,
   "universeValidation": {
     "ok": true,
-    "checkedAt": "2026-12-10T07:22:46+07:00",
+    "checkedAt": "2026-12-10T08:29:47+07:00",
     "validationMode": "locked_official_snapshot",
     "officialCount": 100,
     "researchedCount": 100,
@@ -82,7 +82,7 @@
     "BA: 18.45 -> 18.45",
     "GUNKUL: 4.32 -> 4.32",
     "PLANB: 7.94 -> 7.94",
-    "BLA: 21 -> 21.0",
+    "BLA: 21.0 -> 21.0",
     "SAWAD: 20.8 -> 20.8",
     "RCL: 38.8 -> 38.8",
     "TOA: 15.45 -> 15.45",
