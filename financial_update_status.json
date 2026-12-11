@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-11T11:24:11+07:00",
+  "checkedAt": "2026-12-12T01:04:38+07:00",
   "targetPeriodEnd": "2026-09-30",
   "results": [
     {
@@ -64,7 +64,7 @@
       "endDate": "2026-09-30",
       "source": "https://www.settrade.com/th/news-and-articles/news/107707101?symbol=AURA",
       "assurance": "สอบทานแล้ว",
-      "checkStatus": "partial",
+      "checkStatus": "verified",
       "warnings": []
     },
     {
@@ -320,6 +320,15 @@
       "warnings": []
     },
     {
+      "ticker": "EA",
+      "period": "Q3 FY2026 / สะสม 9 เดือน",
+      "endDate": "2026-09-30",
+      "source": "https://www.settrade.com/th/news-and-articles/news/107804201?symbol=EA",
+      "assurance": "สอบทานแล้ว",
+      "checkStatus": "verified",
+      "warnings": []
+    },
+    {
       "ticker": "EGCO",
       "period": "Q3 FY2026 / สะสม 9 เดือน",
       "endDate": "2026-09-30",
@@ -514,7 +523,7 @@
       "endDate": "2026-09-30",
       "source": "https://www.settrade.com/th/news-and-articles/news/107699601?symbol=M",
       "assurance": "สอบทานแล้ว",
-      "checkStatus": "partial",
+      "checkStatus": "verified",
       "warnings": []
     },
     {
@@ -896,10 +905,5 @@
       "warnings": []
     }
   ],
-  "failures": [
-    {
-      "ticker": "EA",
-      "error": "Settrade snapshot not available"
-    }
-  ]
+  "failures": []
 }
