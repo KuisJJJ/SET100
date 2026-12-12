@@ -1,12 +1,39 @@
 {
-  "checkedAt": "2026-12-12T04:57:27+07:00",
+  "checkedAt": "2026-12-12T09:52:02+07:00",
   "targetPeriodEnd": "2026-09-30",
   "results": [
+    {
+      "ticker": "AAV",
+      "period": "Q3 FY2026 / สะสม 9 เดือน",
+      "endDate": "2026-09-30",
+      "source": "https://www.settrade.com/th/news-and-articles/news/107616001?symbol=AAV",
+      "assurance": "สอบทานแล้ว",
+      "checkStatus": "verified",
+      "warnings": []
+    },
     {
       "ticker": "ADVANC",
       "period": "Q3 FY2026 / สะสม 9 เดือน",
       "endDate": "2026-09-30",
       "source": "https://www.settrade.com/th/news-and-articles/news/107317601?symbol=ADVANC",
+      "assurance": "สอบทานแล้ว",
+      "checkStatus": "verified",
+      "warnings": []
+    },
+    {
+      "ticker": "AEONTS",
+      "period": "Q2 FY2027 / สะสม 6 เดือน",
+      "endDate": "2026-08-31",
+      "source": "https://www.settrade.com/th/news-and-articles/news/107043301?symbol=AEONTS",
+      "assurance": "สอบทานแล้ว",
+      "checkStatus": "verified",
+      "warnings": []
+    },
+    {
+      "ticker": "AMATA",
+      "period": "Q3 FY2026 / สะสม 9 เดือน",
+      "endDate": "2026-09-30",
+      "source": "https://www.settrade.com/th/news-and-articles/news/108078901?symbol=AMATA",
       "assurance": "สอบทานแล้ว",
       "checkStatus": "verified",
       "warnings": []
@@ -23,6 +50,24 @@
       ]
     },
     {
+      "ticker": "AP",
+      "period": "Q3 FY2026 / สะสม 9 เดือน",
+      "endDate": "2026-09-30",
+      "source": "https://www.settrade.com/th/news-and-articles/news/107674701?symbol=AP",
+      "assurance": "สอบทานแล้ว",
+      "checkStatus": "verified",
+      "warnings": []
+    },
+    {
+      "ticker": "AURA",
+      "period": "Q3 FY2026 / สะสม 9 เดือน",
+      "endDate": "2026-09-30",
+      "source": "https://www.settrade.com/th/news-and-articles/news/107707101?symbol=AURA",
+      "assurance": "สอบทานแล้ว",
+      "checkStatus": "verified",
+      "warnings": []
+    },
+    {
       "ticker": "AWC",
       "period": "Q3 FY2026 / สะสม 9 เดือน",
       "endDate": "2026-09-30",
@@ -36,6 +81,15 @@
       "period": "Q3 FY2026 / สะสม 9 เดือน",
       "endDate": "2026-09-30",
       "source": "https://www.settrade.com/th/news-and-articles/news/107475901?symbol=BA",
+      "assurance": "สอบทานแล้ว",
+      "checkStatus": "verified",
+      "warnings": []
+    },
+    {
+      "ticker": "BAM",
+      "period": "Q3 FY2026 / สะสม 9 เดือน",
+      "endDate": "2026-09-30",
+      "source": "https://www.settrade.com/th/news-and-articles/news/107541401?symbol=BAM",
       "assurance": "สอบทานแล้ว",
       "checkStatus": "verified",
       "warnings": []
@@ -59,10 +113,28 @@
       "warnings": []
     },
     {
+      "ticker": "BCH",
+      "period": "Q3 FY2026 / สะสม 9 เดือน",
+      "endDate": "2026-09-30",
+      "source": "https://www.settrade.com/th/news-and-articles/news/107951601?symbol=BCH",
+      "assurance": "สอบทานแล้ว",
+      "checkStatus": "verified",
+      "warnings": []
+    },
+    {
       "ticker": "BCP",
       "period": "Q3 FY2026 / สะสม 9 เดือน",
       "endDate": "2026-09-30",
       "source": "https://www.settrade.com/th/news-and-articles/news/107365601?symbol=BCP",
+      "assurance": "สอบทานแล้ว",
+      "checkStatus": "verified",
+      "warnings": []
+    },
+    {
+      "ticker": "BCPG",
+      "period": "Q3 FY2026 / สะสม 9 เดือน",
+      "endDate": "2026-09-30",
+      "source": "https://www.settrade.com/th/news-and-articles/news/107337101?symbol=BCPG",
       "assurance": "สอบทานแล้ว",
       "checkStatus": "verified",
       "warnings": []
@@ -131,6 +203,15 @@
       "warnings": []
     },
     {
+      "ticker": "BTS",
+      "period": "Q2 FY2026 / สะสม 6 เดือน",
+      "endDate": "2026-09-30",
+      "source": "https://www.settrade.com/th/news-and-articles/news/107980201?symbol=BTS",
+      "assurance": "สอบทานแล้ว",
+      "checkStatus": "verified",
+      "warnings": []
+    },
+    {
       "ticker": "CBG",
       "period": "Q3 FY2026 / สะสม 9 เดือน",
       "endDate": "2026-09-30",
@@ -153,6 +234,24 @@
       "period": "Q3 FY2026 / สะสม 9 เดือน",
       "endDate": "2026-09-30",
       "source": "https://www.settrade.com/th/news-and-articles/news/107783501?symbol=CENTEL",
+      "assurance": "สอบทานแล้ว",
+      "checkStatus": "verified",
+      "warnings": []
+    },
+    {
+      "ticker": "CHG",
+      "period": "Q3 FY2026 / สะสม 9 เดือน",
+      "endDate": "2026-09-30",
+      "source": "https://www.settrade.com/th/news-and-articles/news/107760801?symbol=CHG",
+      "assurance": "สอบทานแล้ว",
+      "checkStatus": "verified",
+      "warnings": []
+    },
+    {
+      "ticker": "CK",
+      "period": "Q3 FY2026 / สะสม 9 เดือน",
+      "endDate": "2026-09-30",
+      "source": "https://www.settrade.com/th/news-and-articles/news/108102201?symbol=CK",
       "assurance": "สอบทานแล้ว",
       "checkStatus": "verified",
       "warnings": []
@@ -212,10 +311,46 @@
       "warnings": []
     },
     {
+      "ticker": "DOHOME",
+      "period": "Q3 FY2026 / สะสม 9 เดือน",
+      "endDate": "2026-09-30",
+      "source": "https://www.settrade.com/th/news-and-articles/news/107454901?symbol=DOHOME",
+      "assurance": "สอบทานแล้ว",
+      "checkStatus": "verified",
+      "warnings": []
+    },
+    {
+      "ticker": "EA",
+      "period": "Q3 FY2026 / สะสม 9 เดือน",
+      "endDate": "2026-09-30",
+      "source": "https://www.settrade.com/th/news-and-articles/news/107804201?symbol=EA",
+      "assurance": "สอบทานแล้ว",
+      "checkStatus": "verified",
+      "warnings": []
+    },
+    {
       "ticker": "EGCO",
       "period": "Q3 FY2026 / สะสม 9 เดือน",
       "endDate": "2026-09-30",
       "source": "https://www.settrade.com/th/news-and-articles/news/107990701?symbol=EGCO",
+      "assurance": "สอบทานแล้ว",
+      "checkStatus": "verified",
+      "warnings": []
+    },
+    {
+      "ticker": "ERW",
+      "period": "Q3 FY2026 / สะสม 9 เดือน",
+      "endDate": "2026-09-30",
+      "source": "https://www.settrade.com/th/news-and-articles/news/107715401?symbol=ERW",
+      "assurance": "สอบทานแล้ว",
+      "checkStatus": "verified",
+      "warnings": []
+    },
+    {
+      "ticker": "GFPT",
+      "period": "Q3 FY2026 / สะสม 9 เดือน",
+      "endDate": "2026-09-30",
+      "source": "https://www.settrade.com/th/news-and-articles/news/107656301?symbol=GFPT",
       "assurance": "สอบทานแล้ว",
       "checkStatus": "verified",
       "warnings": []
@@ -234,6 +369,15 @@
       "period": "Q3 FY2026 / สะสม 9 เดือน",
       "endDate": "2026-09-30",
       "source": "https://www.settrade.com/th/news-and-articles/news/107348201?symbol=GPSC",
+      "assurance": "สอบทานแล้ว",
+      "checkStatus": "verified",
+      "warnings": []
+    },
+    {
+      "ticker": "GST",
+      "period": "Q3 FY2026 / สะสม 9 เดือน",
+      "endDate": "2026-09-30",
+      "source": "https://www.settrade.com/th/news-and-articles/news/107356801?symbol=GST",
       "assurance": "สอบทานแล้ว",
       "checkStatus": "verified",
       "warnings": []
@@ -262,7 +406,7 @@
       "endDate": "2026-09-30",
       "source": "https://www.settrade.com/th/news-and-articles/news/107573701?symbol=HANA",
       "assurance": "สอบทานแล้ว",
-      "checkStatus": "partial",
+      "checkStatus": "verified",
       "warnings": []
     },
     {
@@ -270,6 +414,15 @@
       "period": "Q3 FY2026 / สะสม 9 เดือน",
       "endDate": "2026-09-30",
       "source": "https://www.settrade.com/th/news-and-articles/news/107202101?symbol=HMPRO",
+      "assurance": "สอบทานแล้ว",
+      "checkStatus": "verified",
+      "warnings": []
+    },
+    {
+      "ticker": "ICHI",
+      "period": "Q3 FY2026 / สะสม 9 เดือน",
+      "endDate": "2026-09-30",
+      "source": "https://www.settrade.com/th/news-and-articles/news/107700801?symbol=ICHI",
       "assurance": "สอบทานแล้ว",
       "checkStatus": "verified",
       "warnings": []
@@ -288,6 +441,24 @@
       "period": "Q3 FY2026 / สะสม 9 เดือน",
       "endDate": "2026-09-30",
       "source": "https://www.settrade.com/th/news-and-articles/news/107408201?symbol=IVL",
+      "assurance": "สอบทานแล้ว",
+      "checkStatus": "verified",
+      "warnings": []
+    },
+    {
+      "ticker": "JMART",
+      "period": "Q3 FY2026 / สะสม 9 เดือน",
+      "endDate": "2026-09-30",
+      "source": "https://www.settrade.com/th/news-and-articles/news/107546701?symbol=JMART",
+      "assurance": "สอบทานแล้ว",
+      "checkStatus": "verified",
+      "warnings": []
+    },
+    {
+      "ticker": "JMT",
+      "period": "Q3 FY2026 / สะสม 9 เดือน",
+      "endDate": "2026-09-30",
+      "source": "https://www.settrade.com/th/news-and-articles/news/107539001?symbol=JMT",
       "assurance": "สอบทานแล้ว",
       "checkStatus": "verified",
       "warnings": []
@@ -347,10 +518,37 @@
       "warnings": []
     },
     {
+      "ticker": "M",
+      "period": "Q3 FY2026 / สะสม 9 เดือน",
+      "endDate": "2026-09-30",
+      "source": "https://www.settrade.com/th/news-and-articles/news/107699601?symbol=M",
+      "assurance": "สอบทานแล้ว",
+      "checkStatus": "verified",
+      "warnings": []
+    },
+    {
+      "ticker": "MEGA",
+      "period": "Q3 FY2026 / สะสม 9 เดือน",
+      "endDate": "2026-09-30",
+      "source": "https://www.settrade.com/th/news-and-articles/news/107696201?symbol=MEGA",
+      "assurance": "สอบทานแล้ว",
+      "checkStatus": "verified",
+      "warnings": []
+    },
+    {
       "ticker": "MINT",
       "period": "Q3 FY2026 / สะสม 9 เดือน",
       "endDate": "2026-09-30",
       "source": "https://www.settrade.com/th/news-and-articles/news/107672501?symbol=MINT",
+      "assurance": "สอบทานแล้ว",
+      "checkStatus": "verified",
+      "warnings": []
+    },
+    {
+      "ticker": "MOSHI",
+      "period": "Q3 FY2026 / สะสม 9 เดือน",
+      "endDate": "2026-09-30",
+      "source": "https://www.settrade.com/th/news-and-articles/news/107715901?symbol=MOSHI",
       "assurance": "สอบทานแล้ว",
       "checkStatus": "verified",
       "warnings": []
@@ -397,7 +595,34 @@
       "endDate": "2026-09-30",
       "source": "https://www.settrade.com/th/news-and-articles/news/107756801?symbol=PLANB",
       "assurance": "สอบทานแล้ว",
-      "checkStatus": "partial",
+      "checkStatus": "verified",
+      "warnings": []
+    },
+    {
+      "ticker": "PR9",
+      "period": "Q3 FY2026 / สะสม 9 เดือน",
+      "endDate": "2026-09-30",
+      "source": "https://www.settrade.com/th/news-and-articles/news/107510801?symbol=PR9",
+      "assurance": "สอบทานแล้ว",
+      "checkStatus": "verified",
+      "warnings": []
+    },
+    {
+      "ticker": "PRM",
+      "period": "Q3 FY2026 / สะสม 9 เดือน",
+      "endDate": "2026-09-30",
+      "source": "https://www.settrade.com/th/news-and-articles/news/107779101?symbol=PRM",
+      "assurance": "สอบทานแล้ว",
+      "checkStatus": "verified",
+      "warnings": []
+    },
+    {
+      "ticker": "PTG",
+      "period": "Q3 FY2026 / สะสม 9 เดือน",
+      "endDate": "2026-09-30",
+      "source": "https://www.settrade.com/th/news-and-articles/news/107757801?symbol=PTG",
+      "assurance": "สอบทานแล้ว",
+      "checkStatus": "verified",
       "warnings": []
     },
     {
@@ -428,10 +653,37 @@
       "warnings": []
     },
     {
+      "ticker": "QH",
+      "period": "Q3 FY2026 / สะสม 9 เดือน",
+      "endDate": "2026-09-30",
+      "source": "https://www.settrade.com/th/news-and-articles/news/107444001?symbol=QH",
+      "assurance": "สอบทานแล้ว",
+      "checkStatus": "verified",
+      "warnings": []
+    },
+    {
       "ticker": "RATCH",
       "period": "Q3 FY2026 / สะสม 9 เดือน",
       "endDate": "2026-09-30",
       "source": "https://www.settrade.com/th/news-and-articles/news/107872101?symbol=RATCH",
+      "assurance": "สอบทานแล้ว",
+      "checkStatus": "verified",
+      "warnings": []
+    },
+    {
+      "ticker": "RCL",
+      "period": "Q3 FY2026 / สะสม 9 เดือน",
+      "endDate": "2026-09-30",
+      "source": "https://www.settrade.com/th/news-and-articles/news/107382401?symbol=RCL",
+      "assurance": "สอบทานแล้ว",
+      "checkStatus": "verified",
+      "warnings": []
+    },
+    {
+      "ticker": "SAWAD",
+      "period": "Q3 FY2026 / สะสม 9 เดือน",
+      "endDate": "2026-09-30",
+      "source": "https://www.settrade.com/th/news-and-articles/news/108103301?symbol=SAWAD",
       "assurance": "สอบทานแล้ว",
       "checkStatus": "verified",
       "warnings": []
@@ -464,10 +716,64 @@
       "warnings": []
     },
     {
+      "ticker": "SIRI",
+      "period": "Q3 FY2026 / สะสม 9 เดือน",
+      "endDate": "2026-09-30",
+      "source": "https://www.settrade.com/th/news-and-articles/news/107807601?symbol=SIRI",
+      "assurance": "สอบทานแล้ว",
+      "checkStatus": "verified",
+      "warnings": []
+    },
+    {
+      "ticker": "SPALI",
+      "period": "Q3 FY2026 / สะสม 9 เดือน",
+      "endDate": "2026-09-30",
+      "source": "https://www.settrade.com/th/news-and-articles/news/107515201?symbol=SPALI",
+      "assurance": "สอบทานแล้ว",
+      "checkStatus": "verified",
+      "warnings": []
+    },
+    {
       "ticker": "SPRC",
       "period": "Q3 FY2026 / สะสม 9 เดือน",
       "endDate": "2026-09-30",
       "source": "https://www.settrade.com/th/news-and-articles/news/107853501?symbol=SPRC",
+      "assurance": "สอบทานแล้ว",
+      "checkStatus": "verified",
+      "warnings": []
+    },
+    {
+      "ticker": "STA",
+      "period": "Q3 FY2026 / สะสม 9 เดือน",
+      "endDate": "2026-09-30",
+      "source": "https://www.settrade.com/th/news-and-articles/news/107523201?symbol=STA",
+      "assurance": "สอบทานแล้ว",
+      "checkStatus": "verified",
+      "warnings": []
+    },
+    {
+      "ticker": "STECON",
+      "period": "Q3 FY2026 / สะสม 9 เดือน",
+      "endDate": "2026-09-30",
+      "source": "https://www.settrade.com/th/news-and-articles/news/107914901?symbol=STECON",
+      "assurance": "สอบทานแล้ว",
+      "checkStatus": "verified",
+      "warnings": []
+    },
+    {
+      "ticker": "STGT",
+      "period": "Q3 FY2026 / สะสม 9 เดือน",
+      "endDate": "2026-09-30",
+      "source": "https://www.settrade.com/th/news-and-articles/news/107496201?symbol=STGT",
+      "assurance": "สอบทานแล้ว",
+      "checkStatus": "verified",
+      "warnings": []
+    },
+    {
+      "ticker": "TASCO",
+      "period": "Q3 FY2026 / สะสม 9 เดือน",
+      "endDate": "2026-09-30",
+      "source": "https://www.settrade.com/th/news-and-articles/news/107749301?symbol=TASCO",
       "assurance": "สอบทานแล้ว",
       "checkStatus": "verified",
       "warnings": []
@@ -527,6 +833,15 @@
       "warnings": []
     },
     {
+      "ticker": "TOA",
+      "period": "Q3 FY2026 / สะสม 9 เดือน",
+      "endDate": "2026-09-30",
+      "source": "https://www.settrade.com/th/news-and-articles/news/107940401?symbol=TOA",
+      "assurance": "สอบทานแล้ว",
+      "checkStatus": "verified",
+      "warnings": []
+    },
+    {
       "ticker": "TOP",
       "period": "Q3 FY2026 / สะสม 9 เดือน",
       "endDate": "2026-09-30",
@@ -563,6 +878,15 @@
       "warnings": []
     },
     {
+      "ticker": "VGI",
+      "period": "Q2 FY2026 / สะสม 6 เดือน",
+      "endDate": "2026-09-30",
+      "source": "https://www.settrade.com/th/news-and-articles/news/107818101?symbol=VGI",
+      "assurance": "สอบทานแล้ว",
+      "checkStatus": "verified",
+      "warnings": []
+    },
+    {
       "ticker": "WHA",
       "period": "Q3 FY2026 / สะสม 9 เดือน",
       "endDate": "2026-09-30",
@@ -570,156 +894,16 @@
       "assurance": "สอบทานแล้ว",
       "checkStatus": "verified",
       "warnings": []
-    }
-  ],
-  "failures": [
-    {
-      "ticker": "SAWAD",
-      "error": "'NoneType' object has no attribute 'get'"
-    },
-    {
-      "ticker": "RCL",
-      "error": "'NoneType' object has no attribute 'get'"
-    },
-    {
-      "ticker": "TOA",
-      "error": "'NoneType' object has no attribute 'get'"
-    },
-    {
-      "ticker": "MEGA",
-      "error": "'NoneType' object has no attribute 'get'"
-    },
-    {
-      "ticker": "SPALI",
-      "error": "'NoneType' object has no attribute 'get'"
-    },
-    {
-      "ticker": "AMATA",
-      "error": "'NoneType' object has no attribute 'get'"
-    },
-    {
-      "ticker": "BCH",
-      "error": "'NoneType' object has no attribute 'get'"
-    },
-    {
-      "ticker": "CK",
-      "error": "'NoneType' object has no attribute 'get'"
-    },
-    {
-      "ticker": "BTS",
-      "error": "'NoneType' object has no attribute 'get'"
-    },
-    {
-      "ticker": "AP",
-      "error": "'NoneType' object has no attribute 'get'"
-    },
-    {
-      "ticker": "SIRI",
-      "error": "'NoneType' object has no attribute 'get'"
-    },
-    {
-      "ticker": "STA",
-      "error": "'NoneType' object has no attribute 'get'"
-    },
-    {
-      "ticker": "TASCO",
-      "error": "'NoneType' object has no attribute 'get'"
-    },
-    {
-      "ticker": "STGT",
-      "error": "'NoneType' object has no attribute 'get'"
-    },
-    {
-      "ticker": "STECON",
-      "error": "'NoneType' object has no attribute 'get'"
     },
     {
       "ticker": "WHAUP",
-      "error": "'NoneType' object has no attribute 'get'"
-    },
-    {
-      "ticker": "AEONTS",
-      "error": "'NoneType' object has no attribute 'get'"
-    },
-    {
-      "ticker": "BAM",
-      "error": "'NoneType' object has no attribute 'get'"
-    },
-    {
-      "ticker": "ICHI",
-      "error": "'NoneType' object has no attribute 'get'"
-    },
-    {
-      "ticker": "CHG",
-      "error": "'NoneType' object has no attribute 'get'"
-    },
-    {
-      "ticker": "BCPG",
-      "error": "'NoneType' object has no attribute 'get'"
-    },
-    {
-      "ticker": "M",
-      "error": "'NoneType' object has no attribute 'get'"
-    },
-    {
-      "ticker": "VGI",
-      "error": "'NoneType' object has no attribute 'get'"
-    },
-    {
-      "ticker": "PRM",
-      "error": "'NoneType' object has no attribute 'get'"
-    },
-    {
-      "ticker": "EA",
-      "error": "'NoneType' object has no attribute 'get'"
-    },
-    {
-      "ticker": "AURA",
-      "error": "'NoneType' object has no attribute 'get'"
-    },
-    {
-      "ticker": "PR9",
-      "error": "'NoneType' object has no attribute 'get'"
-    },
-    {
-      "ticker": "ERW",
-      "error": "'NoneType' object has no attribute 'get'"
-    },
-    {
-      "ticker": "QH",
-      "error": "'NoneType' object has no attribute 'get'"
-    },
-    {
-      "ticker": "JMART",
-      "error": "'NoneType' object has no attribute 'get'"
-    },
-    {
-      "ticker": "JMT",
-      "error": "'NoneType' object has no attribute 'get'"
-    },
-    {
-      "ticker": "GFPT",
-      "error": "'NoneType' object has no attribute 'get'"
-    },
-    {
-      "ticker": "DOHOME",
-      "error": "'NoneType' object has no attribute 'get'"
-    },
-    {
-      "ticker": "GST",
-      "error": "'NoneType' object has no attribute 'get'"
-    },
-    {
-      "ticker": "PTG",
-      "error": "'NoneType' object has no attribute 'get'"
-    },
-    {
-      "ticker": "AAV",
-      "error": "'NoneType' object has no attribute 'get'"
-    },
-    {
-      "ticker": "MOSHI",
-      "error": "'NoneType' object has no attribute 'get'"
+      "period": "Q3 FY2026 / สะสม 9 เดือน",
+      "endDate": "2026-09-30",
+      "source": "https://www.settrade.com/th/news-and-articles/news/107697901?symbol=WHAUP",
+      "assurance": "สอบทานแล้ว",
+      "checkStatus": "verified",
+      "warnings": []
     }
-  ]
+  ],
+  "failures": []
 }
