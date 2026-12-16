@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-16T22:58:17+07:00",
+  "checkedAt": "2026-12-17T02:39:15+07:00",
   "targetPeriodEnd": "2026-09-30",
   "results": [
     {
@@ -8,7 +8,7 @@
       "endDate": "2026-09-30",
       "source": "https://www.settrade.com/th/news-and-articles/news/107616001?symbol=AAV",
       "assurance": "สอบทานแล้ว",
-      "checkStatus": "partial",
+      "checkStatus": "verified",
       "warnings": []
     },
     {
@@ -311,6 +311,15 @@
       "warnings": []
     },
     {
+      "ticker": "DOHOME",
+      "period": "Q3 FY2026 / สะสม 9 เดือน",
+      "endDate": "2026-09-30",
+      "source": "https://www.settrade.com/th/news-and-articles/news/107454901?symbol=DOHOME",
+      "assurance": "สอบทานแล้ว",
+      "checkStatus": "verified",
+      "warnings": []
+    },
+    {
       "ticker": "EA",
       "period": "Q3 FY2026 / สะสม 9 เดือน",
       "endDate": "2026-09-30",
@@ -333,6 +342,15 @@
       "period": "Q3 FY2026 / สะสม 9 เดือน",
       "endDate": "2026-09-30",
       "source": "https://www.settrade.com/th/news-and-articles/news/107715401?symbol=ERW",
+      "assurance": "สอบทานแล้ว",
+      "checkStatus": "verified",
+      "warnings": []
+    },
+    {
+      "ticker": "GFPT",
+      "period": "Q3 FY2026 / สะสม 9 เดือน",
+      "endDate": "2026-09-30",
+      "source": "https://www.settrade.com/th/news-and-articles/news/107656301?symbol=GFPT",
       "assurance": "สอบทานแล้ว",
       "checkStatus": "verified",
       "warnings": []
@@ -361,7 +379,7 @@
       "endDate": "2026-09-30",
       "source": "https://www.settrade.com/th/news-and-articles/news/107356801?symbol=GST",
       "assurance": "สอบทานแล้ว",
-      "checkStatus": "partial",
+      "checkStatus": "verified",
       "warnings": []
     },
     {
@@ -532,7 +550,7 @@
       "endDate": "2026-09-30",
       "source": "https://www.settrade.com/th/news-and-articles/news/107715901?symbol=MOSHI",
       "assurance": "สอบทานแล้ว",
-      "checkStatus": "partial",
+      "checkStatus": "verified",
       "warnings": []
     },
     {
@@ -604,7 +622,7 @@
       "endDate": "2026-09-30",
       "source": "https://www.settrade.com/th/news-and-articles/news/107757801?symbol=PTG",
       "assurance": "สอบทานแล้ว",
-      "checkStatus": "partial",
+      "checkStatus": "verified",
       "warnings": []
     },
     {
@@ -887,14 +905,5 @@
       "warnings": []
     }
   ],
-  "failures": [
-    {
-      "ticker": "DOHOME",
-      "error": "HTTP Error 502: Bad Gateway"
-    },
-    {
-      "ticker": "GFPT",
-      "error": "HTTP Error 502: Bad Gateway"
-    }
-  ]
+  "failures": []
 }
