@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-22T02:28:07+07:00",
+  "generatedAt": "2026-12-22T03:14:07+07:00",
   "target": "ALL",
   "updatedStocks": 100,
   "failures": [],
   "rankRecalculated": true,
   "universeValidation": {
     "ok": true,
-    "checkedAt": "2026-12-22T02:28:07+07:00",
+    "checkedAt": "2026-12-22T03:14:07+07:00",
     "validationMode": "locked_official_snapshot",
     "officialCount": 100,
     "researchedCount": 100,
@@ -71,7 +71,7 @@
     "TFG: 9.68 -> 9.68",
     "SPRC: 12.55 -> 12.55",
     "MRDIYT: 8.86 -> 8.86",
-    "BGRIM: 20.0 -> 20.0",
+    "BGRIM: 20 -> 20.0",
     "BANPU: 12.15 -> 12.15",
     "TIDLOR: 15.8 -> 15.8",
     "LH: 3.66 -> 3.66",
