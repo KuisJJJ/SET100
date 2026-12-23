@@ -1,7 +1,16 @@
 {
-  "checkedAt": "2026-12-23T00:58:16+07:00",
+  "checkedAt": "2026-12-23T15:43:32+07:00",
   "targetPeriodEnd": "2026-09-30",
   "results": [
+    {
+      "ticker": "AAV",
+      "period": "Q3 FY2026 / สะสม 9 เดือน",
+      "endDate": "2026-09-30",
+      "source": "https://www.settrade.com/th/news-and-articles/news/107616001?symbol=AAV",
+      "assurance": "สอบทานแล้ว",
+      "checkStatus": "verified",
+      "warnings": []
+    },
     {
       "ticker": "ADVANC",
       "period": "Q3 FY2026 / สะสม 9 เดือน",
@@ -360,6 +369,15 @@
       "period": "Q3 FY2026 / สะสม 9 เดือน",
       "endDate": "2026-09-30",
       "source": "https://www.settrade.com/th/news-and-articles/news/107348201?symbol=GPSC",
+      "assurance": "สอบทานแล้ว",
+      "checkStatus": "verified",
+      "warnings": []
+    },
+    {
+      "ticker": "GST",
+      "period": "Q3 FY2026 / สะสม 9 เดือน",
+      "endDate": "2026-09-30",
+      "source": "https://www.settrade.com/th/news-and-articles/news/107356801?symbol=GST",
       "assurance": "สอบทานแล้ว",
       "checkStatus": "verified",
       "warnings": []
@@ -887,14 +905,5 @@
       "warnings": []
     }
   ],
-  "failures": [
-    {
-      "ticker": "GST",
-      "error": "HTTP Error 502: Bad Gateway"
-    },
-    {
-      "ticker": "AAV",
-      "error": "HTTP Error 502: Bad Gateway"
-    }
-  ]
+  "failures": []
 }
