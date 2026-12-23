@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-23T23:52:14+07:00",
+  "generatedAt": "2026-12-24T00:53:54+07:00",
   "target": "ALL",
   "updatedStocks": 100,
   "failures": [],
   "rankRecalculated": true,
   "universeValidation": {
     "ok": true,
-    "checkedAt": "2026-12-23T23:52:14+07:00",
+    "checkedAt": "2026-12-24T00:53:54+07:00",
     "validationMode": "locked_official_snapshot",
     "officialCount": 100,
     "researchedCount": 100,
@@ -79,7 +79,7 @@
     "BTG: 21.7 -> 21.7",
     "HANA: 45.2 -> 45.2",
     "BA: 18.9 -> 18.9",
-    "GLOBAL: 7.0 -> 7.0",
+    "GLOBAL: 7 -> 7.0",
     "GUNKUL: 4.28 -> 4.28",
     "BLA: 20.85 -> 20.85",
     "SAWAD: 20.75 -> 20.75",
