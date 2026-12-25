@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-25T19:12:33+07:00",
+  "checkedAt": "2026-12-25T23:51:48+07:00",
   "targetPeriodEnd": "2026-09-30",
   "results": [
     {
@@ -16,6 +16,15 @@
       "period": "Q3 FY2026 / สะสม 9 เดือน",
       "endDate": "2026-09-30",
       "source": "https://www.settrade.com/th/news-and-articles/news/107317601?symbol=ADVANC",
+      "assurance": "สอบทานแล้ว",
+      "checkStatus": "verified",
+      "warnings": []
+    },
+    {
+      "ticker": "AEONTS",
+      "period": "Q2 FY2027 / สะสม 6 เดือน",
+      "endDate": "2026-08-31",
+      "source": "https://www.settrade.com/th/news-and-articles/news/107043301?symbol=AEONTS",
       "assurance": "สอบทานแล้ว",
       "checkStatus": "verified",
       "warnings": []
@@ -46,7 +55,7 @@
       "endDate": "2026-09-30",
       "source": "https://www.settrade.com/th/news-and-articles/news/107674701?symbol=AP",
       "assurance": "สอบทานแล้ว",
-      "checkStatus": "partial",
+      "checkStatus": "verified",
       "warnings": []
     },
     {
@@ -72,6 +81,15 @@
       "period": "Q3 FY2026 / สะสม 9 เดือน",
       "endDate": "2026-09-30",
       "source": "https://www.settrade.com/th/news-and-articles/news/107475901?symbol=BA",
+      "assurance": "สอบทานแล้ว",
+      "checkStatus": "verified",
+      "warnings": []
+    },
+    {
+      "ticker": "BAM",
+      "period": "Q3 FY2026 / สะสม 9 เดือน",
+      "endDate": "2026-09-30",
+      "source": "https://www.settrade.com/th/news-and-articles/news/107541401?symbol=BAM",
       "assurance": "สอบทานแล้ว",
       "checkStatus": "verified",
       "warnings": []
@@ -180,6 +198,15 @@
       "period": "Q3 FY2026 / สะสม 9 เดือน",
       "endDate": "2026-09-30",
       "source": "https://www.settrade.com/th/news-and-articles/news/107505001?symbol=BTG",
+      "assurance": "สอบทานแล้ว",
+      "checkStatus": "verified",
+      "warnings": []
+    },
+    {
+      "ticker": "BTS",
+      "period": "Q2 FY2026 / สะสม 6 เดือน",
+      "endDate": "2026-09-30",
+      "source": "https://www.settrade.com/th/news-and-articles/news/107980201?symbol=BTS",
       "assurance": "สอบทานแล้ว",
       "checkStatus": "verified",
       "warnings": []
@@ -392,6 +419,15 @@
       "warnings": []
     },
     {
+      "ticker": "ICHI",
+      "period": "Q3 FY2026 / สะสม 9 เดือน",
+      "endDate": "2026-09-30",
+      "source": "https://www.settrade.com/th/news-and-articles/news/107700801?symbol=ICHI",
+      "assurance": "สอบทานแล้ว",
+      "checkStatus": "verified",
+      "warnings": []
+    },
+    {
       "ticker": "IRPC",
       "period": "Q3 FY2026 / สะสม 9 เดือน",
       "endDate": "2026-09-30",
@@ -482,6 +518,15 @@
       "warnings": []
     },
     {
+      "ticker": "M",
+      "period": "Q3 FY2026 / สะสม 9 เดือน",
+      "endDate": "2026-09-30",
+      "source": "https://www.settrade.com/th/news-and-articles/news/107699601?symbol=M",
+      "assurance": "สอบทานแล้ว",
+      "checkStatus": "verified",
+      "warnings": []
+    },
+    {
       "ticker": "MEGA",
       "period": "Q3 FY2026 / สะสม 9 เดือน",
       "endDate": "2026-09-30",
@@ -558,6 +603,15 @@
       "period": "Q3 FY2026 / สะสม 9 เดือน",
       "endDate": "2026-09-30",
       "source": "https://www.settrade.com/th/news-and-articles/news/107510801?symbol=PR9",
+      "assurance": "สอบทานแล้ว",
+      "checkStatus": "verified",
+      "warnings": []
+    },
+    {
+      "ticker": "PRM",
+      "period": "Q3 FY2026 / สะสม 9 เดือน",
+      "endDate": "2026-09-30",
+      "source": "https://www.settrade.com/th/news-and-articles/news/107779101?symbol=PRM",
       "assurance": "สอบทานแล้ว",
       "checkStatus": "verified",
       "warnings": []
@@ -662,6 +716,15 @@
       "warnings": []
     },
     {
+      "ticker": "SIRI",
+      "period": "Q3 FY2026 / สะสม 9 เดือน",
+      "endDate": "2026-09-30",
+      "source": "https://www.settrade.com/th/news-and-articles/news/107807601?symbol=SIRI",
+      "assurance": "สอบทานแล้ว",
+      "checkStatus": "verified",
+      "warnings": []
+    },
+    {
       "ticker": "SPALI",
       "period": "Q3 FY2026 / สะสม 9 เดือน",
       "endDate": "2026-09-30",
@@ -698,12 +761,21 @@
       "warnings": []
     },
     {
+      "ticker": "STGT",
+      "period": "Q3 FY2026 / สะสม 9 เดือน",
+      "endDate": "2026-09-30",
+      "source": "https://www.settrade.com/th/news-and-articles/news/107496201?symbol=STGT",
+      "assurance": "สอบทานแล้ว",
+      "checkStatus": "verified",
+      "warnings": []
+    },
+    {
       "ticker": "TASCO",
       "period": "Q3 FY2026 / สะสม 9 เดือน",
       "endDate": "2026-09-30",
       "source": "https://www.settrade.com/th/news-and-articles/news/107749301?symbol=TASCO",
       "assurance": "สอบทานแล้ว",
-      "checkStatus": "partial",
+      "checkStatus": "verified",
       "warnings": []
     },
     {
@@ -822,44 +894,16 @@
       "assurance": "สอบทานแล้ว",
       "checkStatus": "verified",
       "warnings": []
-    }
-  ],
-  "failures": [
-    {
-      "ticker": "SIRI",
-      "error": "HTTP Error 502: Bad Gateway"
-    },
-    {
-      "ticker": "STGT",
-      "error": "HTTP Error 502: Bad Gateway"
-    },
-    {
-      "ticker": "BTS",
-      "error": "HTTP Error 502: Bad Gateway"
-    },
-    {
-      "ticker": "ICHI",
-      "error": "HTTP Error 502: Bad Gateway"
     },
     {
       "ticker": "WHAUP",
-      "error": "HTTP Error 502: Bad Gateway"
-    },
-    {
-      "ticker": "AEONTS",
-      "error": "HTTP Error 502: Bad Gateway"
-    },
-    {
-      "ticker": "BAM",
-      "error": "HTTP Error 502: Bad Gateway"
-    },
-    {
-      "ticker": "PRM",
-      "error": "HTTP Error 503: Service Temporarily Unavailable"
-    },
-    {
-      "ticker": "M",
-      "error": "HTTP Error 503: Service Temporarily Unavailable"
+      "period": "Q3 FY2026 / สะสม 9 เดือน",
+      "endDate": "2026-09-30",
+      "source": "https://www.settrade.com/th/news-and-articles/news/107697901?symbol=WHAUP",
+      "assurance": "สอบทานแล้ว",
+      "checkStatus": "verified",
+      "warnings": []
     }
-  ]
+  ],
+  "failures": []
 }
