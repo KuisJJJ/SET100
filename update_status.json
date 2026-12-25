@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-25T23:51:32+07:00",
+  "generatedAt": "2026-12-26T00:44:22+07:00",
   "target": "ALL",
   "updatedStocks": 100,
   "failures": [],
   "rankRecalculated": true,
   "universeValidation": {
     "ok": true,
-    "checkedAt": "2026-12-25T23:51:32+07:00",
+    "checkedAt": "2026-12-26T00:44:22+07:00",
     "validationMode": "locked_official_snapshot",
     "officialCount": 100,
     "researchedCount": 100,
@@ -99,7 +99,7 @@
     "TASCO: 14.95 -> 14.95",
     "WHAUP: 6.16 -> 6.16",
     "STECON: 15.2 -> 15.2",
-    "AEONTS: 89.0 -> 89.0",
+    "AEONTS: 89 -> 89.0",
     "ICHI: 16.05 -> 16.05",
     "BAM: 6.3 -> 6.3",
     "BCPG: 6.6 -> 6.6",

@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-25T23:51:48+07:00",
+  "checkedAt": "2026-12-26T00:44:36+07:00",
   "targetPeriodEnd": "2026-09-30",
   "results": [
     {
@@ -8,8 +8,10 @@
       "endDate": "2026-09-30",
       "source": "https://www.settrade.com/th/news-and-articles/news/107616001?symbol=AAV",
       "assurance": "สอบทานแล้ว",
-      "checkStatus": "verified",
-      "warnings": []
+      "checkStatus": "partial",
+      "warnings": [
+        "F45 is future-dated or not identified as consolidated"
+      ]
     },
     {
       "ticker": "ADVANC",
