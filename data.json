@@ -5,15 +5,15 @@
     "researchOrder": "Market Cap 100%",
     "companiesResearched": 100,
     "totalUniverse": 100,
-    "marketDataUpdated": "2026-12-29T16:31:33.289344537+07:00",
+    "marketDataUpdated": "2026-12-29T20:34:21.996009399+07:00",
     "financialDataUpdated": "แสดงงวดและวันสิ้นงบแยกรายบริษัท",
     "researchReviewed": "2026-11-03",
-    "generatedAt": "2026-12-29T16:27:51+07:00",
+    "generatedAt": "2026-12-29T20:30:34+07:00",
     "masterWorkbook": "SET100_Investment_Research_Master.xlsx",
-    "setIndexUpdated": "2026-12-29T16:16:30+07:00",
+    "setIndexUpdated": "2026-12-29T16:57:25+07:00",
     "universeValidation": {
       "ok": true,
-      "checkedAt": "2026-12-29T16:27:25+07:00",
+      "checkedAt": "2026-12-29T20:30:18+07:00",
       "validationMode": "locked_official_snapshot",
       "officialCount": 100,
       "researchedCount": 100,
@@ -27,7 +27,7 @@
       "note": "Locked snapshot is a transparent fallback when SET dynamic HTML cannot be parsed; refresh it when SET announces a new constituent period."
     },
     "rankPolicy": "Rank recalculated from market cap only after a successful Update All of all 100 constituents.",
-    "rankUpdatedAt": "2026-12-29T16:27:25+07:00",
+    "rankUpdatedAt": "2026-12-29T20:30:18+07:00",
     "automaticUpdatePolicy": {
       "autoFields": [
         "price",
@@ -67,12 +67,12 @@
       "technicalAbbreviationsPreserved": true,
       "policy": "คำอธิบายเป็นภาษาไทย; คงเฉพาะชื่อเฉพาะและตัวย่อทางการเงินมาตรฐาน"
     },
-    "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+    "financialCheckedAt": "2026-12-29T20:30:34+07:00",
     "financialTargetPeriodEnd": "2026-09-30",
     "financialCoverage": {
       "checked": 100,
-      "checkedThisRun": 89,
-      "failed": 11,
+      "checkedThisRun": 100,
+      "failed": 0,
       "septemberOrLater": 99
     },
     "financialUpdatePolicy": "อัปเดตข้อเท็จจริงจาก SET/Settrade และ F45; คงวันที่และงวดของบทวิเคราะห์เดิม; ไม่สร้างงบที่ยังไม่มีหลักฐาน",
@@ -82,16 +82,16 @@
   "marketIndex": {
     "symbol": "SET",
     "name": "SET Index",
-    "last": 1484.49,
-    "change": 15.55,
-    "changePct": 1.06,
+    "last": 1485.83,
+    "change": 16.89,
+    "changePct": 1.15,
     "open": 1477.39,
     "high": 1489.21,
     "low": 1474.42,
     "volumeThousandShares": 0.0,
     "valueMillionBaht": null,
     "status": "Secondary delayed feed",
-    "updatedAt": "2026-12-29T16:16:30+07:00",
+    "updatedAt": "2026-12-29T16:57:25+07:00",
     "source": "https://www.set.or.th/en/market/index/set/overview",
     "history": [
       {
@@ -586,7 +586,7 @@
       },
       {
         "date": "2026-12-29",
-        "value": 1484.49,
+        "value": 1485.83,
         "type": "current"
       }
     ],
@@ -754,8 +754,8 @@
           "url": "https://www.set.or.th/en/market/product/stock/quote/DELTA/factsheet"
         }
       ],
-      "price": 193,
-      "marketCap": 2407446.52,
+      "price": 192,
+      "marketCap": 2394972.7,
       "pe": 78.97,
       "pbv": 21.05,
       "evEbitda": 75.35,
@@ -768,7 +768,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/equities/quote/DELTA/financial-statement/five-years",
       "financialPublishedAt": null,
       "financialAssurance": "ไม่ระบุสถานะสอบทานในข้อมูลสรุป (ดูงบต้นฉบับ)",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/equities/quote/DELTA/financial-statement/five-years",
@@ -792,7 +792,7 @@
         "netProfit": 22913181,
         "fsType": "C"
       },
-      "marketDataAsOf": "2026-12-29T16:27:48.190008101+07:00",
+      "marketDataAsOf": "2026-12-29T20:30:21.995804819+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/DELTA/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -905,7 +905,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107717201?symbol=PTT",
       "financialPublishedAt": "2026-11-12T17:34:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107717201?symbol=PTT",
@@ -929,7 +929,7 @@
         "netProfit": 118815713.38,
         "fsType": "C"
       },
-      "marketDataAsOf": "2026-12-29T16:27:48.190008101+07:00",
+      "marketDataAsOf": "2026-12-29T20:30:21.995804819+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/PTT/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -1044,7 +1044,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107317601?symbol=ADVANC",
       "financialPublishedAt": "2026-11-03T17:50:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107317601?symbol=ADVANC",
@@ -1070,7 +1070,7 @@
           "33,604,272"
         ]
       },
-      "marketDataAsOf": "2026-12-29T16:27:48.190008101+07:00",
+      "marketDataAsOf": "2026-12-29T20:30:21.995804819+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/ADVANC/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -1169,8 +1169,8 @@
           "url": "https://www.gulf.co.th/en/investor-relations"
         }
       ],
-      "price": 59.5,
-      "marketCap": 888920.34,
+      "price": 59.75,
+      "marketCap": 892655.3,
       "pe": 15.39,
       "pbv": 2.68,
       "evEbitda": 12.78,
@@ -1183,7 +1183,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107361501?symbol=GULF",
       "financialPublishedAt": "2026-11-05T17:18:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107361501?symbol=GULF",
@@ -1207,7 +1207,7 @@
         "netProfit": 30851169,
         "fsType": "C"
       },
-      "marketDataAsOf": "2026-12-29T16:27:48.190008101+07:00",
+      "marketDataAsOf": "2026-12-29T20:30:21.995804819+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/GULF/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -1321,7 +1321,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/equities/quote/AOT/financial-statement/five-years",
       "financialPublishedAt": null,
       "financialAssurance": "ไม่ระบุสถานะสอบทานในข้อมูลสรุป (ดูงบต้นฉบับ)",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "FY FY2026 / สะสม 12 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/equities/quote/AOT/financial-statement/five-years",
@@ -1345,7 +1345,7 @@
         "netProfit": 19309409.6,
         "fsType": "C"
       },
-      "marketDataAsOf": "2026-12-29T16:27:48.190008101+07:00",
+      "marketDataAsOf": "2026-12-29T20:30:36.995212279+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/AOT/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -1444,8 +1444,8 @@
           "url": "https://krungthai.com/en/investor-relations"
         }
       ],
-      "price": 44.4,
-      "marketCap": 620537.12,
+      "price": 44.5,
+      "marketCap": 621934.73,
       "pe": 12.75,
       "pbv": 1.33,
       "evEbitda": null,
@@ -1458,7 +1458,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107604201?symbol=KTB",
       "financialPublishedAt": "2026-11-11T17:36:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107604201?symbol=KTB",
@@ -1482,7 +1482,7 @@
         "netProfit": 37144500,
         "fsType": "C"
       },
-      "marketDataAsOf": "2026-12-29T16:27:48.190008101+07:00",
+      "marketDataAsOf": "2026-12-29T20:30:36.995212279+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/KTB/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -1591,7 +1591,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/108053401?symbol=KBANK",
       "financialPublishedAt": "2026-11-16T17:09:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/108053401?symbol=KBANK",
@@ -1607,17 +1607,15 @@
       "financialEps": 17.28,
       "financialMetricsPeriodEnd": "2026-09-30",
       "financialSourceRecord": {
-        "quarter": 3,
-        "fiscalYear": 2026,
-        "sourceUnit": "พันบาท",
-        "netProfitValues": [
-          "12,719,980",
-          "13,007,190",
-          "40,634,877",
-          "39,286,834"
-        ]
+        "symbol": "KBANK",
+        "quarter": "9M",
+        "year": 2026,
+        "beginDate": "2026-01-01T00:00:00+07:00",
+        "endDate": "2026-09-30T00:00:00+07:00",
+        "netProfit": 40634877,
+        "fsType": "C"
       },
-      "marketDataAsOf": "2026-12-29T16:27:48.190008101+07:00",
+      "marketDataAsOf": "2026-12-29T20:30:36.995212279+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/KBANK/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -1716,8 +1714,8 @@
           "url": "https://www.pttep.com/en/investor-relations"
         }
       ],
-      "price": 144.5,
-      "marketCap": 573662.89,
+      "price": 145,
+      "marketCap": 575647.88,
       "pe": 8,
       "pbv": 1,
       "evEbitda": 2.83,
@@ -1730,7 +1728,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107262101?symbol=PTTEP",
       "financialPublishedAt": "2026-10-30T18:03:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107262101?symbol=PTTEP",
@@ -1754,7 +1752,7 @@
         "netProfit": 53741770,
         "fsType": "C"
       },
-      "marketDataAsOf": "2026-12-29T16:28:03.289797623+07:00",
+      "marketDataAsOf": "2026-12-29T20:30:36.995212279+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/PTTEP/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -1863,7 +1861,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107652401?symbol=SCB",
       "financialPublishedAt": "2026-11-13T12:34:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107652401?symbol=SCB",
@@ -1887,7 +1885,7 @@
         "netProfit": 31989047,
         "fsType": "C"
       },
-      "marketDataAsOf": "2026-12-29T16:28:03.289797623+07:00",
+      "marketDataAsOf": "2026-12-29T20:30:36.995212279+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/SCB/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -1997,7 +1995,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107565301?symbol=CPALL",
       "financialPublishedAt": "2026-11-11T17:00:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107565301?symbol=CPALL",
@@ -2023,7 +2021,7 @@
           "20,950,221"
         ]
       },
-      "marketDataAsOf": "2026-12-29T16:28:03.289797623+07:00",
+      "marketDataAsOf": "2026-12-29T20:30:36.995212279+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/CPALL/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -2137,7 +2135,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107282401?symbol=TRUE",
       "financialPublishedAt": "2026-11-02T12:34:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107282401?symbol=TRUE",
@@ -2161,7 +2159,7 @@
         "netProfit": 19812938,
         "fsType": "C"
       },
-      "marketDataAsOf": "2026-12-29T16:28:03.289797623+07:00",
+      "marketDataAsOf": "2026-12-29T20:30:36.995212279+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/TRUE/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -2260,8 +2258,8 @@
           "url": "https://www.bangkokbank.com/en/Investor-Relations"
         }
       ],
-      "price": 191.5,
-      "marketCap": 365543.41,
+      "price": 192,
+      "marketCap": 366497.84,
       "pe": 9.56,
       "pbv": 0.61,
       "evEbitda": null,
@@ -2274,7 +2272,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107678201?symbol=BBL",
       "financialPublishedAt": "2026-11-12T17:03:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107678201?symbol=BBL",
@@ -2300,7 +2298,7 @@
           "38,247,126"
         ]
       },
-      "marketDataAsOf": "2026-12-29T16:28:03.289797623+07:00",
+      "marketDataAsOf": "2026-12-29T20:30:36.995212279+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/BBL/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -2395,8 +2393,8 @@
           "url": "https://investor.bdms.co.th/en/financial-info/financial-highlights"
         }
       ],
-      "price": 20.65,
-      "marketCap": 328169.84,
+      "price": 20.6,
+      "marketCap": 327375.24,
       "pe": 20.87,
       "pbv": 3.17,
       "evEbitda": 12.19,
@@ -2409,7 +2407,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/108085201?symbol=BDMS",
       "financialPublishedAt": "2026-11-16T17:53:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/108085201?symbol=BDMS",
@@ -2435,7 +2433,7 @@
           "12,155,425"
         ]
       },
-      "marketDataAsOf": "2026-12-29T16:28:03.289797623+07:00",
+      "marketDataAsOf": "2026-12-29T20:30:51.995213494+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/BDMS/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -2530,8 +2528,8 @@
           "url": "https://lssmedia.setlink.set.or.th/2026/6M/CPN-6M69-ListedCompanySnapshot-EN.html"
         }
       ],
-      "price": 66.25,
-      "marketCap": 297330.0,
+      "price": 66.5,
+      "marketCap": 298452.0,
       "pe": 15.16,
       "pbv": 2.6,
       "evEbitda": 10.7,
@@ -2544,7 +2542,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107402901?symbol=CPN",
       "financialPublishedAt": "2026-11-09T08:30:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107402901?symbol=CPN",
@@ -2570,7 +2568,7 @@
           "13,956,479"
         ]
       },
-      "marketDataAsOf": "2026-12-29T16:28:03.289797623+07:00",
+      "marketDataAsOf": "2026-12-29T20:30:51.995213494+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/CPN/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -2669,8 +2667,8 @@
           "url": "https://www.scg.com/investor-relations"
         }
       ],
-      "price": 238,
-      "marketCap": 285600.0,
+      "price": 239,
+      "marketCap": 286800.0,
       "pe": 17.21,
       "pbv": 0.78,
       "evEbitda": 10.69,
@@ -2683,7 +2681,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107472701?symbol=SCC",
       "financialPublishedAt": "2026-11-10T12:45:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107472701?symbol=SCC",
@@ -2707,7 +2705,7 @@
         "netProfit": 20143415,
         "fsType": "C"
       },
-      "marketDataAsOf": "2026-12-29T16:28:18.289005674+07:00",
+      "marketDataAsOf": "2026-12-29T20:30:51.995213494+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/SCC/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -2799,8 +2797,8 @@
           "url": "https://www.set.or.th/en/market/news-and-alert/newsdetails?id=105471300&symbol=TTB"
         }
       ],
-      "price": 2.66,
-      "marketCap": 259539.77,
+      "price": 2.68,
+      "marketCap": 261491.19,
       "pe": 10.07,
       "pbv": 0.93,
       "evEbitda": null,
@@ -2813,7 +2811,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107708101?symbol=TTB",
       "financialPublishedAt": "2026-11-12T17:02:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107708101?symbol=TTB",
@@ -2837,7 +2835,7 @@
         "netProfit": 16139421,
         "fsType": "C"
       },
-      "marketDataAsOf": "2026-12-29T16:28:18.289005674+07:00",
+      "marketDataAsOf": "2026-12-29T20:30:51.995213494+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/TTB/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -2928,8 +2926,8 @@
           "url": "https://lssmedia.setlink.set.or.th/2026/6M/CRC-6M69-ListedCompanySnapshot-EN.html"
         }
       ],
-      "price": 30.8,
-      "marketCap": 185754.8,
+      "price": 30.7,
+      "marketCap": 185151.7,
       "pe": 18.8,
       "pbv": 2.59,
       "evEbitda": 9.03,
@@ -2942,7 +2940,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107595101?symbol=CRC",
       "financialPublishedAt": "2026-11-11T17:28:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107595101?symbol=CRC",
@@ -2966,7 +2964,7 @@
         "netProfit": 6930266.52,
         "fsType": "C"
       },
-      "marketDataAsOf": "2026-12-29T16:28:18.289005674+07:00",
+      "marketDataAsOf": "2026-12-29T20:31:06.995581938+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/CRC/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -3061,8 +3059,8 @@
           "url": "https://www.pttgcgroup.com/en/investor-relations/home"
         }
       ],
-      "price": 38.2,
-      "marketCap": 172238.04,
+      "price": 38.1,
+      "marketCap": 171787.15,
       "pe": 8.49,
       "pbv": 0.53,
       "evEbitda": 8.92,
@@ -3075,7 +3073,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107559501?symbol=PTTGC",
       "financialPublishedAt": "2026-11-11T12:54:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107559501?symbol=PTTGC",
@@ -3099,7 +3097,7 @@
         "netProfit": 25196096.51,
         "fsType": "C"
       },
-      "marketDataAsOf": "2026-12-29T16:28:18.289005674+07:00",
+      "marketDataAsOf": "2026-12-29T20:31:06.995581938+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/PTTGC/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -3190,8 +3188,8 @@
           "url": "https://lssmedia.setlink.set.or.th/2026/6M/CPF-6M69-ListedCompanySnapshot-EN.html"
         }
       ],
-      "price": 19.7,
-      "marketCap": 162388.3,
+      "price": 19.75,
+      "marketCap": 162800.45,
       "pe": 10.45,
       "pbv": 0.62,
       "evEbitda": 8.07,
@@ -3204,7 +3202,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107689501?symbol=CPF",
       "financialPublishedAt": "2026-11-12T17:01:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107689501?symbol=CPF",
@@ -3228,7 +3226,7 @@
         "netProfit": 14177295,
         "fsType": "C"
       },
-      "marketDataAsOf": "2026-12-29T16:28:18.289005674+07:00",
+      "marketDataAsOf": "2026-12-29T20:31:06.995581938+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/CPF/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -3337,7 +3335,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107362001?symbol=OR",
       "financialPublishedAt": "2026-11-05T17:25:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107362001?symbol=OR",
@@ -3361,7 +3359,7 @@
         "netProfit": 5778267.98,
         "fsType": "C"
       },
-      "marketDataAsOf": "2026-12-29T16:28:18.289005674+07:00",
+      "marketDataAsOf": "2026-12-29T20:31:06.995581938+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/OR/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -3470,7 +3468,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107416001?symbol=BH",
       "financialPublishedAt": "2026-11-12T07:00:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107416001?symbol=BH",
@@ -3496,7 +3494,7 @@
           "5,626,417"
         ]
       },
-      "marketDataAsOf": "2026-12-29T16:28:33.28995304+07:00",
+      "marketDataAsOf": "2026-12-29T20:31:06.995581938+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/BH/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -3587,8 +3585,8 @@
           "url": "https://lssmedia.setlink.set.or.th/2026/6M/THAI-6M69-ListedCompanySnapshot-EN.html"
         }
       ],
-      "price": 4.88,
-      "marketCap": 138120.06,
+      "price": 4.9,
+      "marketCap": 138686.13,
       "pe": 8.74,
       "pbv": 1.67,
       "evEbitda": 4.49,
@@ -3601,7 +3599,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107690101?symbol=THAI",
       "financialPublishedAt": "2026-11-12T19:07:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107690101?symbol=THAI",
@@ -3625,7 +3623,7 @@
         "netProfit": 11189234.77,
         "fsType": "C"
       },
-      "marketDataAsOf": "2026-12-29T16:28:33.28995304+07:00",
+      "marketDataAsOf": "2026-12-29T20:31:06.995581938+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/THAI/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -3724,8 +3722,8 @@
           "url": "https://www.gpscgroup.com/en/investor-relations/home"
         }
       ],
-      "price": 48.4,
-      "marketCap": 136474.9,
+      "price": 48.3,
+      "marketCap": 136192.93,
       "pe": 20.21,
       "pbv": 1.27,
       "evEbitda": 11.03,
@@ -3738,7 +3736,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107348201?symbol=GPSC",
       "financialPublishedAt": "2026-11-05T17:09:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107348201?symbol=GPSC",
@@ -3762,7 +3760,7 @@
         "netProfit": 5130243.12,
         "fsType": "C"
       },
-      "marketDataAsOf": "2026-12-29T16:28:33.28995304+07:00",
+      "marketDataAsOf": "2026-12-29T20:31:06.995581938+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/GPSC/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -3872,7 +3870,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107672501?symbol=MINT",
       "financialPublishedAt": "2026-11-12T12:39:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107672501?symbol=MINT",
@@ -3898,7 +3896,7 @@
           "6,055,850"
         ]
       },
-      "marketDataAsOf": "2026-12-29T16:28:33.28995304+07:00",
+      "marketDataAsOf": "2026-12-29T20:31:06.995581938+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/MINT/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -4007,7 +4005,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107408201?symbol=IVL",
       "financialPublishedAt": "2026-11-09T08:01:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107408201?symbol=IVL",
@@ -4033,7 +4031,7 @@
           "(2,651,205)"
         ]
       },
-      "marketDataAsOf": "2026-12-29T16:28:33.28995304+07:00",
+      "marketDataAsOf": "2026-12-29T20:31:21.995593978+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/IVL/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -4124,8 +4122,8 @@
           "url": "https://www.set.or.th/en/market/product/stock/quote/TOP/factsheet"
         }
       ],
-      "price": 53.25,
-      "marketCap": 118951.74,
+      "price": 53.5,
+      "marketCap": 119510.2,
       "pe": 2.47,
       "pbv": 0.55,
       "evEbitda": 5.43,
@@ -4138,7 +4136,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107656601?symbol=TOP",
       "financialPublishedAt": "2026-11-12T08:31:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107656601?symbol=TOP",
@@ -4164,7 +4162,7 @@
           "12,126,125"
         ]
       },
-      "marketDataAsOf": "2026-12-29T16:28:33.28995304+07:00",
+      "marketDataAsOf": "2026-12-29T20:31:21.995593978+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/TOP/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -4273,7 +4271,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107899101?symbol=TLI",
       "financialPublishedAt": "2026-11-13T17:42:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107899101?symbol=TLI",
@@ -4299,7 +4297,7 @@
           "9,358,974"
         ]
       },
-      "marketDataAsOf": "2026-12-29T16:28:33.28995304+07:00",
+      "marketDataAsOf": "2026-12-29T20:31:06.995581938+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/TLI/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -4395,8 +4393,8 @@
           "url": "https://www.set.or.th/en/market/product/stock/quote/BEM/financial-statement/financial-statements-analysis"
         }
       ],
-      "price": 6.88,
-      "marketCap": 105160.8,
+      "price": 6.9,
+      "marketCap": 105466.5,
       "pe": 26.4,
       "pbv": 2.65,
       "evEbitda": 24.2,
@@ -4409,7 +4407,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107901401?symbol=BEM",
       "financialPublishedAt": "2026-11-13T17:14:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107901401?symbol=BEM",
@@ -4435,7 +4433,7 @@
           "2,943,489"
         ]
       },
-      "marketDataAsOf": "2026-12-29T16:28:48.289140301+07:00",
+      "marketDataAsOf": "2026-12-29T20:31:21.995593978+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/BEM/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -4534,8 +4532,8 @@
           "url": "https://www.tisco.co.th/th/news/20260714-20260416-tisco-announces-q2-2026"
         }
       ],
-      "price": 126,
-      "marketCap": 100881.35,
+      "price": 126.5,
+      "marketCap": 101281.67,
       "pe": 14.47,
       "pbv": 2.35,
       "evEbitda": null,
@@ -4548,7 +4546,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107817901?symbol=TISCO",
       "financialPublishedAt": "2026-11-13T08:33:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107817901?symbol=TISCO",
@@ -4574,7 +4572,7 @@
           "5,017,119"
         ]
       },
-      "marketDataAsOf": "2026-12-29T16:28:48.289140301+07:00",
+      "marketDataAsOf": "2026-12-29T20:31:21.995593978+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/TISCO/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -4669,8 +4667,8 @@
           "url": "https://newsroom.scgpackaging.com/en/news/scgp-announces-q2-profit/"
         }
       ],
-      "price": 23.45,
-      "marketCap": 100668.98,
+      "price": 23.35,
+      "marketCap": 100239.69,
       "pe": 13.99,
       "pbv": 1.26,
       "evEbitda": 10.46,
@@ -4683,7 +4681,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107417001?symbol=SCGP",
       "financialPublishedAt": "2026-11-09T12:38:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107417001?symbol=SCGP",
@@ -4707,7 +4705,7 @@
         "netProfit": 5895825,
         "fsType": "C"
       },
-      "marketDataAsOf": "2026-12-29T16:28:48.289140301+07:00",
+      "marketDataAsOf": "2026-12-29T20:31:36.995040245+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/SCGP/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -4816,7 +4814,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107564301?symbol=KKP",
       "financialPublishedAt": "2026-11-12T12:33:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107564301?symbol=KKP",
@@ -4840,7 +4838,7 @@
         "netProfit": 6465716,
         "fsType": "C"
       },
-      "marketDataAsOf": "2026-12-29T16:28:48.289140301+07:00",
+      "marketDataAsOf": "2026-12-29T20:31:21.995593978+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/KKP/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -4949,7 +4947,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107704901?symbol=AWC",
       "financialPublishedAt": "2026-11-12T18:25:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107704901?symbol=AWC",
@@ -4975,7 +4973,7 @@
           "4,521,914"
         ]
       },
-      "marketDataAsOf": "2026-12-29T16:28:48.289140301+07:00",
+      "marketDataAsOf": "2026-12-29T20:31:36.995040245+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/AWC/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -5084,7 +5082,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107397301?symbol=KTC",
       "financialPublishedAt": "2026-11-06T17:42:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107397301?symbol=KTC",
@@ -5110,7 +5108,7 @@
           "5,706,601"
         ]
       },
-      "marketDataAsOf": "2026-12-29T16:28:48.289140301+07:00",
+      "marketDataAsOf": "2026-12-29T20:31:36.995040245+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/KTC/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -5202,8 +5200,8 @@
           "url": "https://www.set.or.th/en/market/news-and-alert/newsdetails?id=106105100&symbol=BJC"
         }
       ],
-      "price": 22.1,
-      "marketCap": 88572.31,
+      "price": 22.15,
+      "marketCap": 88772.7,
       "pe": 12.04,
       "pbv": 0.71,
       "evEbitda": 10.8,
@@ -5216,7 +5214,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107588601?symbol=BJC",
       "financialPublishedAt": "2026-11-11T17:51:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107588601?symbol=BJC",
@@ -5242,7 +5240,7 @@
           "2,717,794"
         ]
       },
-      "marketDataAsOf": "2026-12-29T16:28:48.289140301+07:00",
+      "marketDataAsOf": "2026-12-29T20:31:36.995040245+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/BJC/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -5337,8 +5335,8 @@
           "url": "https://www.set.or.th/en/market/product/stock/quote/TCAP/price"
         }
       ],
-      "price": 82,
-      "marketCap": 85985.63,
+      "price": 82.5,
+      "marketCap": 86509.93,
       "pe": 9.41,
       "pbv": 0.99,
       "evEbitda": null,
@@ -5351,7 +5349,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107541601?symbol=TCAP",
       "financialPublishedAt": "2026-11-10T20:24:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107541601?symbol=TCAP",
@@ -5375,7 +5373,7 @@
         "netProfit": 6952655,
         "fsType": "C"
       },
-      "marketDataAsOf": "2026-12-29T16:29:03.289180137+07:00",
+      "marketDataAsOf": "2026-12-29T20:31:36.995040245+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/TCAP/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -5475,8 +5473,8 @@
           "url": "https://hmpro.listedcompany.com/"
         }
       ],
-      "price": 6.44,
-      "marketCap": 84693.72,
+      "price": 6.46,
+      "marketCap": 84956.74,
       "pe": 13.89,
       "pbv": 3.29,
       "evEbitda": 9.11,
@@ -5489,7 +5487,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107202101?symbol=HMPRO",
       "financialPublishedAt": "2026-10-27T07:30:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107202101?symbol=HMPRO",
@@ -5515,7 +5513,7 @@
           "4,409,497"
         ]
       },
-      "marketDataAsOf": "2026-12-29T16:29:03.289180137+07:00",
+      "marketDataAsOf": "2026-12-29T20:31:51.995791665+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/HMPRO/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -5610,8 +5608,8 @@
           "url": "https://www.ratch.co.th/en/investor-relations/home"
         }
       ],
-      "price": 34.8,
-      "marketCap": 75690.0,
+      "price": 35,
+      "marketCap": 76125.0,
       "pe": 13.35,
       "pbv": 0.72,
       "evEbitda": 12.9,
@@ -5624,7 +5622,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107872101?symbol=RATCH",
       "financialPublishedAt": "2026-11-13T17:05:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107872101?symbol=RATCH",
@@ -5648,7 +5646,7 @@
         "netProfit": 4845732,
         "fsType": "C"
       },
-      "marketDataAsOf": "2026-12-29T16:29:03.289180137+07:00",
+      "marketDataAsOf": "2026-12-29T20:31:51.995791665+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/RATCH/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -5744,8 +5742,8 @@
           "url": "https://lssmedia.setlink.set.or.th/2026/6M/COM7-6M69-ListedCompanySnapshot-EN.html"
         }
       ],
-      "price": 30.7,
-      "marketCap": 73302.35,
+      "price": 30.8,
+      "marketCap": 73541.12,
       "pe": 14.05,
       "pbv": 5.6,
       "evEbitda": null,
@@ -5758,7 +5756,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107774901?symbol=COM7",
       "financialPublishedAt": "2026-11-12T18:46:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107774901?symbol=COM7",
@@ -5784,7 +5782,7 @@
           "2,855,833"
         ]
       },
-      "marketDataAsOf": "2026-12-29T16:29:03.289180137+07:00",
+      "marketDataAsOf": "2026-12-29T20:31:51.995791665+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/COM7/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -5879,8 +5877,8 @@
           "url": "http://www.kcethai.in.th"
         }
       ],
-      "price": 61.75,
-      "marketCap": 72993.97,
+      "price": 61.5,
+      "marketCap": 72698.45,
       "pe": 63.7,
       "pbv": 5.59,
       "evEbitda": 42.48,
@@ -5893,7 +5891,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107355101?symbol=KCE",
       "financialPublishedAt": "2026-11-05T18:29:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107355101?symbol=KCE",
@@ -5917,7 +5915,7 @@
         "netProfit": 994809,
         "fsType": "C"
       },
-      "marketDataAsOf": "2026-12-29T16:29:03.289180137+07:00",
+      "marketDataAsOf": "2026-12-29T20:31:51.995791665+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/KCE/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -6004,8 +6002,8 @@
           "url": "https://lssmedia.setlink.set.or.th/2026/6M/EGCO-6M69-ListedCompanySnapshot-EN.html"
         }
       ],
-      "price": 132,
-      "marketCap": 69493.38,
+      "price": 133,
+      "marketCap": 70019.85,
       "pe": 9.64,
       "pbv": 0.64,
       "evEbitda": 14.21,
@@ -6018,7 +6016,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107990701?symbol=EGCO",
       "financialPublishedAt": "2026-11-16T06:32:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107990701?symbol=EGCO",
@@ -6044,7 +6042,7 @@
           "5,078,392"
         ]
       },
-      "marketDataAsOf": "2026-12-29T16:29:18.289571025+07:00",
+      "marketDataAsOf": "2026-12-29T20:31:51.995791665+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/EGCO/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -6145,8 +6143,8 @@
           "url": "https://www.set.or.th/en/market/product/stock/quote/WHA/financial-statement/company-highlights"
         }
       ],
-      "price": 4.46,
-      "marketCap": 66662.88,
+      "price": 4.48,
+      "marketCap": 66961.82,
       "pe": 15.05,
       "pbv": 1.71,
       "evEbitda": 16.86,
@@ -6159,7 +6157,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107719301?symbol=WHA",
       "financialPublishedAt": "2026-11-12T17:31:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107719301?symbol=WHA",
@@ -6185,7 +6183,7 @@
           "3,689,795"
         ]
       },
-      "marketDataAsOf": "2026-12-29T16:29:18.289571025+07:00",
+      "marketDataAsOf": "2026-12-29T20:31:51.995791665+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/WHA/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -6281,8 +6279,8 @@
           "url": "https://www.set.or.th/en/market/news-and-alert/newsdetails?id=106326600&symbol=CBG"
         }
       ],
-      "price": 66.75,
-      "marketCap": 66750.0,
+      "price": 66.25,
+      "marketCap": 66250.0,
       "pe": 29.91,
       "pbv": 4.47,
       "evEbitda": 13.4,
@@ -6295,7 +6293,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107940001?symbol=CBG",
       "financialPublishedAt": "2026-11-13T19:06:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107940001?symbol=CBG",
@@ -6321,7 +6319,7 @@
           "2,177,131"
         ]
       },
-      "marketDataAsOf": "2026-12-29T16:29:18.289571025+07:00",
+      "marketDataAsOf": "2026-12-29T20:31:51.995791665+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/CBG/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -6426,7 +6424,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107849401?symbol=CCET",
       "financialPublishedAt": "2026-11-13T17:00:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107849401?symbol=CCET",
@@ -6450,7 +6448,7 @@
         "netProfit": 1885670,
         "fsType": "C"
       },
-      "marketDataAsOf": "2026-12-29T16:29:18.289571025+07:00",
+      "marketDataAsOf": "2026-12-29T20:32:06.995315634+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/CCET/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -6556,7 +6554,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107296801?symbol=TU",
       "financialPublishedAt": "2026-11-02T18:16:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107296801?symbol=TU",
@@ -6580,7 +6578,7 @@
         "netProfit": 3722974,
         "fsType": "C"
       },
-      "marketDataAsOf": "2026-12-29T16:29:18.289571025+07:00",
+      "marketDataAsOf": "2026-12-29T20:32:06.995315634+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/TU/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -6672,8 +6670,8 @@
           "url": "https://www.set.or.th/en/market/product/stock/quote/OSP/financial-statement/financial-statements-analysis"
         }
       ],
-      "price": 20.25,
-      "marketCap": 60825.94,
+      "price": 20.3,
+      "marketCap": 60976.12,
       "pe": 15.31,
       "pbv": 3.69,
       "evEbitda": 7.46,
@@ -6686,7 +6684,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107572801?symbol=OSP",
       "financialPublishedAt": "2026-11-11T19:09:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107572801?symbol=OSP",
@@ -6712,7 +6710,7 @@
           "2,974,736"
         ]
       },
-      "marketDataAsOf": "2026-12-29T16:29:18.289571025+07:00",
+      "marketDataAsOf": "2026-12-29T20:32:06.995315634+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/OSP/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -6807,8 +6805,8 @@
           "url": "https://www.set.or.th/en/market/product/stock/quote/MTC/financial-statement/company-highlights"
         }
       ],
-      "price": 28.7,
-      "marketCap": 60844.0,
+      "price": 28.6,
+      "marketCap": 60632.0,
       "pe": 8.08,
       "pbv": 1.26,
       "evEbitda": null,
@@ -6821,7 +6819,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107535201?symbol=MTC",
       "financialPublishedAt": "2026-11-10T19:43:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107535201?symbol=MTC",
@@ -6847,7 +6845,7 @@
           "4,942,179"
         ]
       },
-      "marketDataAsOf": "2026-12-29T16:29:18.289571025+07:00",
+      "marketDataAsOf": "2026-12-29T20:32:06.995315634+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/MTC/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -6943,8 +6941,8 @@
           "url": "https://www.set.or.th/en/market/news-and-alert/newsdetails?id=105806400&symbol=CENTEL"
         }
       ],
-      "price": 44.6,
-      "marketCap": 60210.0,
+      "price": 44.4,
+      "marketCap": 59940.0,
       "pe": 15.84,
       "pbv": 2.36,
       "evEbitda": 9.91,
@@ -6957,7 +6955,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107783501?symbol=CENTEL",
       "financialPublishedAt": "2026-11-12T19:20:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107783501?symbol=CENTEL",
@@ -6983,7 +6981,7 @@
           "1,018,550"
         ]
       },
-      "marketDataAsOf": "2026-12-29T16:29:18.289571025+07:00",
+      "marketDataAsOf": "2026-12-29T20:32:06.995315634+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/CENTEL/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -7078,8 +7076,8 @@
           "url": "https://www.set.or.th/en/market/product/stock/quote/TFG/financial-statement/financial-statements-analysis"
         }
       ],
-      "price": 9.84,
-      "marketCap": 58526.2,
+      "price": 9.86,
+      "marketCap": 58645.15,
       "pe": 8.58,
       "pbv": 2.5,
       "evEbitda": 5.72,
@@ -7092,7 +7090,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107642301?symbol=TFG",
       "financialPublishedAt": "2026-11-11T20:40:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107642301?symbol=TFG",
@@ -7116,7 +7114,7 @@
         "netProfit": 5546046,
         "fsType": "C"
       },
-      "marketDataAsOf": "2026-12-29T16:29:33.289030524+07:00",
+      "marketDataAsOf": "2026-12-29T20:32:21.995983529+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/TFG/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -7212,8 +7210,8 @@
           "url": "https://www.set.or.th/en/market/news-and-alert/newsdetails?id=105694700&symbol=BCP"
         }
       ],
-      "price": 38.5,
-      "marketCap": 56696.66,
+      "price": 38.6,
+      "marketCap": 56843.93,
       "pe": 1.84,
       "pbv": 0.65,
       "evEbitda": 3.85,
@@ -7226,7 +7224,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107365601?symbol=BCP",
       "financialPublishedAt": "2026-11-05T18:21:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107365601?symbol=BCP",
@@ -7250,7 +7248,7 @@
         "netProfit": 28231957,
         "fsType": "C"
       },
-      "marketDataAsOf": "2026-12-29T16:29:33.289030524+07:00",
+      "marketDataAsOf": "2026-12-29T20:32:21.995983529+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/BCP/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -7345,8 +7343,8 @@
           "url": "https://www.set.or.th/th/market/product/stock/quote/sprc/historical-trading"
         }
       ],
-      "price": 13,
-      "marketCap": 56366.73,
+      "price": 13.05,
+      "marketCap": 56583.52,
       "pe": 2.14,
       "pbv": 0.88,
       "evEbitda": null,
@@ -7359,7 +7357,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107853501?symbol=SPRC",
       "financialPublishedAt": "2026-11-13T18:02:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107853501?symbol=SPRC",
@@ -7385,7 +7383,7 @@
           "1,479,769"
         ]
       },
-      "marketDataAsOf": "2026-12-29T16:29:33.289030524+07:00",
+      "marketDataAsOf": "2026-12-29T20:32:21.995983529+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/SPRC/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -7476,8 +7474,8 @@
           "url": "https://investor.mrdiy.co.th/en/updates/ir-press-release/179/mr-diy-delivers-178-revenue-growth-and-194-net-profit-growth-in-2q2026-set50-setwb-and-msci-global-small-cap-index-inclusions"
         }
       ],
-      "price": 9,
-      "marketCap": 54155.33,
+      "price": 8.98,
+      "marketCap": 54034.99,
       "pe": 18.42,
       "pbv": 5.05,
       "evEbitda": null,
@@ -7490,12 +7488,12 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107498801?symbol=MRDIYT",
       "financialPublishedAt": "2026-11-10T17:01:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107498801?symbol=MRDIYT",
-      "financialCheckStatus": "verified",
-      "financialCheckError": null,
+      "financialCheckStatus": "partial",
+      "financialCheckError": "HTTP Error 502: Bad Gateway",
       "researchFinancialPeriod": "1H2026 / Q2 2026",
       "researchPeriodEnd": "2026-06-30",
       "researchNeedsReview": true,
@@ -7506,17 +7504,15 @@
       "financialEps": 0.35,
       "financialMetricsPeriodEnd": "2026-09-30",
       "financialSourceRecord": {
-        "quarter": 3,
-        "fiscalYear": 2026,
-        "sourceUnit": "พันบาท",
-        "netProfitValues": [
-          "648,142",
-          "604,919",
-          "2,083,436",
-          "1,781,351"
-        ]
+        "symbol": "MRDIYT",
+        "quarter": "9M",
+        "year": 2026,
+        "beginDate": "2026-01-01T00:00:00+07:00",
+        "endDate": "2026-09-30T00:00:00+07:00",
+        "netProfit": 2083436,
+        "fsType": "C"
       },
-      "marketDataAsOf": "2026-12-29T16:29:33.289030524+07:00",
+      "marketDataAsOf": "2026-12-29T20:32:21.995983529+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/MRDIYT/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -7548,137 +7544,6 @@
     },
     {
       "rank": 52,
-      "ticker": "BGRIM",
-      "company": "B.Grimm Power PCL.",
-      "sector": "Energy & Utilities",
-      "valuation": "Fair Value",
-      "period": "Q3 FY2026 / สะสม 9 เดือน",
-      "qNpat": 841.327,
-      "periodNpat": 2238.477,
-      "npatGrowth": 89.42,
-      "debtEbitda": 15.53611217426287,
-      "debtEbitdaBasis": "การคำนวณ/คัดกรอง",
-      "debtEbitdaNote": "ประมาณ หนี้สินสุทธิ/EBITDA = (SET EV - มูลค่าตามราคาตลาด)/SET EBITDA; โครงสร้างบริษัทโฮลดิ้ง/บริษัทร่วมทุน/โครงการ-การเงินลดความสามารถในการเปรียบเทียบ",
-      "flags": [
-        "ตามสัญญา Power",
-        "SPP",
-        "Renewables",
-        "การฟื้นตัว",
-        "ภาระหนี้"
-      ],
-      "summary": "BGRIM ประเด็นลงทุน ต้องดู ROIC + FCF มากกว่า MW การเติบโต เพราะธุรกิจมี ความได้เปรียบการแข่งขัน จาก PPA/ลูกค้าอุตสาหกรรม แต่ ภาระหนี้ ยังจำกัด โอกาสปรับขึ้น.",
-      "framework": {
-        "1. Management": "กลุ่มบี.กริมที่ได้รับอิทธิพลจากครอบครัวพร้อมการจัดการพลังงานอย่างมืออาชีพ ฝ่ายบริหารมีประวัติด้านโครงสร้างพื้นฐานที่ยาวนาน และกำลังดำเนินการด้านพลังงานหมุนเวียน/การเติบโตในระดับสากล ขณะเดียวกันก็พยายามปรับปรุง ROE และประสิทธิภาพของเงินทุน การจัดตำแหน่งของผู้ถือหุ้นขึ้นอยู่กับการกู้ยืมที่มีระเบียบวินัยและผลตอบแทนของโครงการ",
-        "2. Product / Moat": "พลังงาน SPP/IPP ไอน้ำ พลังงานหมุนเวียน และโซลูชั่นพลังงานที่เกี่ยวข้อง คูเมือง: มี — PPA ระยะยาว ความสัมพันธ์ระหว่างลูกค้าอุตสาหกรรม ใบอนุญาต ความเชี่ยวชาญในการพัฒนา และการเข้าถึงทางการเงิน ความทนทานสูงสำหรับสินทรัพย์ตามสัญญา ปานกลางสำหรับการขยายการค้า/การหมุนเวียน",
-        "3. TAM / Growth Runway": "พลังงานทางอุตสาหกรรมของประเทศไทยมีความสมบูรณ์ ในขณะที่พลังงานหมุนเวียนขององค์กร PPA และตลาดพลังงานระหว่างประเทศเป็นช่องทางหลัก การเติบโตนั้นต้องใช้เงินทุนจำนวนมาก ดังนั้นการเติบโตของ MW จึงมีความสำคัญน้อยกว่า ROIC และการสร้างเงินสด",
-        "4. Positive Catalysts": "ลดต้นทุนก๊าซ/เชื้อเพลิง การปรับอัตราภาษี/Ft; COD ที่หมุนเวียนได้; การเติบโตของพอร์ตโฟลิโอระหว่างประเทศ ต้นทุนดอกเบี้ยที่ต่ำกว่า การรีไซเคิลสินทรัพย์ ความน่าจะเป็นปานกลาง-สูง / ผลกระทบปานกลาง-สูงในช่วง 6-36 เดือน",
-        "5. Competitors": "เปรียบเทียบกับ SPP/IPP กลุ่มบริษัทเทียบเคียง ในสัญญา MW, อัตรากำไรของ SPP, การส่งผ่านน้ำมันเชื้อเพลิง, ROIC, หนี้สินสุทธิ/EBITDA, รายจ่ายฝ่ายทุน และ EV/EBITDA แพลตฟอร์มลูกค้าอุตสาหกรรมของ BGRIM ถือเป็นข้อได้เปรียบเชิงโครงสร้าง",
-        "6. Revenue Growth & Margin": "รายได้ครึ่งแรกของปี 2569 THB28.39 พันล้าน และ NPAT THB1.40 พันล้าน; ROE ปรับปรุงเป็น ~6.9% กำไรกำลังฟื้นตัว แต่ภาระหนี้ทางการเงินและความเข้มข้นของเงินทุนยังคงจำกัดผลตอบแทนของผู้ถือหุ้น",
-        "7. Regulation": "ใบอนุญาตด้านพลังงาน นโยบาย PPA/Ft กฎด้านสิ่งแวดล้อม/คาร์บอน ใบอนุญาตข้ามพรมแดน และเรื่องกฎระเบียบทางการเงิน กฎระเบียบเป็นทั้งอุปสรรคและเป็นกลไกในการคืนสินค้า",
-        "8. Narrative & Sentiment": "คำบรรยายคือ 'การฟื้นตัวของรายได้ + การเติบโตที่สามารถทดแทนได้' ความรู้สึกนั้นค่อนข้างสร้างสรรค์ แต่ตลาดยังคงต้องการหลักฐานว่าการเติบโตแปลเป็น ROIC และการลดอัตราส่วนหนี้สิน",
-        "9. Valuation Effect": "~20.9x P/E / 11.3x EV/EBITDA = มูลค่ายุติธรรม ส่วนขยายหลายรายการต้องการ ROE, FCF ที่แข็งแกร่งขึ้น และการลดหนี้ มากกว่าการเติบโตของกำลังการผลิตเพียงอย่างเดียว",
-        "10. Earnings & Macro": "ฐาน: การกู้คืน SPP ที่เสถียร + COD ที่หมุนเวียนได้ กระทิง: ต้นทุนเชื้อเพลิง/ดอกเบี้ยที่ลดลง และการรีไซเคิลสินทรัพย์ที่ประสบความสำเร็จ กรณีลบ: ต้นทุนฝ่ายทุน/เลเวอเรจสูงกว่ารายได้ 3-5ปี ขึ้นอยู่กับโครงการ ROIC",
-        "11. Risk Radar": "ความเสี่ยงสูงสุด: เลเวอเรจ/การรีไฟแนนซ์ (ปานกลาง-สูง/สูง) การดำเนินโครงการ (ปานกลาง/สูง) อัตราภาษี/เชื้อเพลิงไม่ตรงกัน (ปานกลาง/สูง) FX/สินทรัพย์ระหว่างประเทศ (ปานกลาง/กลาง) ความเข้มข้นของเงินทุน (สูง/ปานกลาง)"
-      },
-      "thesis": "กระแสเงินสดตามสัญญา ความสัมพันธ์กับลูกค้าในอุตสาหกรรม และความสามารถในการพัฒนาโครงการ ทำให้เกิดแพลตฟอร์มระยะยาวที่น่าเชื่อถือ",
-      "bear": "เลเวอเรจสูงและ ROE ที่เจียมเนื้อเจียมตัวสามารถทำให้มูลค่าลดลง แม้ว่า EBITDA จะเติบโตก็ตาม การเติบโตโดยไม่มีวินัยด้านเงินทุนถือเป็นกรณีหลัก",
-      "teamComment": "",
-      "marketBelieves": "ตลาดเชื่อว่า BGRIM กำลังฟื้นตัวจากแรงกดดันด้านเชื้อเพลิง/ภาษี และสามารถเติบโตได้ผ่านพลังงานหมุนเวียน",
-      "marketMissing": "ตลาดอาจประเมินราคาการใช้ประโยชน์จากการดำเนินงานต่ำลงจากเงินทุน/ต้นทุนเชื้อเพลิงที่ลดลง ขณะเดียวกันก็ประเมินมูลค่าที่สูงเกินไปจากการเติบโตของ MW หาก ROIC ยังอยู่ในระดับต่ำ",
-      "variables": "อัตรากำไรจาก SPP, ค่าน้ำมัน, Ft/ภาษี, MW ตามสัญญา, ROE, FCF, หนี้สินสุทธิ/EBITDA, ต้นทุนดอกเบี้ย, รายจ่ายฝ่ายทุน",
-      "fit": "นักลงทุนด้านโครงสร้างพื้นฐาน/การเติบโตสะดวกสบายด้วยเลเวอเรจและการดำเนินโครงการ",
-      "moatStatus": "มี",
-      "moatReason": "PPA ระยะยาว ลูกค้าอุตสาหกรรม ใบอนุญาต ความเชี่ยวชาญด้านการพัฒนา และการเข้าถึงทางการเงิน จะสร้างอุปสรรคด้านโครงสร้างพื้นฐานที่คงทน",
-      "industryComparison": "SPP/IPP กลุ่มบริษัทเทียบเคียง ด้วย กำลังผลิต MW ตามสัญญา, ส่วนต่างกำไร SPP, การส่งผ่านต้นทุนเชื้อเพลิง, ROIC, หนี้สุทธิต่อ EBITDA, เงินลงทุน และ EV/EBITDA",
-      "updateStatus": "Research Needs Update",
-      "marketDataUpdated": "2026-12-29",
-      "financialDataUpdated": "Q3 FY2026 / สะสม 9 เดือน",
-      "researchReviewed": "2026-10-14",
-      "sources": [
-        {
-          "label": "Factsheet",
-          "url": "https://www.set.or.th/en/market/product/stock/quote/BGRIM/factsheet"
-        },
-        {
-          "label": "Company Highlights",
-          "url": "https://www.set.or.th/en/market/product/stock/quote/BGRIM/financial-statement/company-highlights"
-        }
-      ],
-      "price": 18.7,
-      "marketCap": 48749.03,
-      "pe": 17.56,
-      "pbv": 1.3,
-      "evEbitda": 11.27,
-      "priorPeriodNpat": 1181.777,
-      "quarterPriorNpat": 520.997,
-      "npatGrowthBasis": "กำไรสะสมเทียบงวดเดียวกันปีก่อน; ไม่แสดง % หากฐานปีก่อนเป็นศูนย์หรือติดลบ",
-      "financialPeriodStart": "2026-01-01",
-      "financialPeriodEnd": "2026-09-30",
-      "financialSource": "SET F45 ผ่าน Settrade (งบรวม)",
-      "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107561301?symbol=BGRIM",
-      "financialPublishedAt": "2026-11-11T17:30:00+07:00",
-      "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
-      "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
-      "latestAvailablePeriodEnd": "2026-09-30",
-      "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107561301?symbol=BGRIM",
-      "financialCheckStatus": "verified",
-      "financialCheckError": null,
-      "researchFinancialPeriod": "1H2026 / Q2 2026",
-      "researchPeriodEnd": "2026-06-30",
-      "researchNeedsReview": true,
-      "valuationAsOf": "2026-10-14",
-      "debtEbitdaAsOf": "1H2026 / Q2 2026",
-      "financialRevenue": 45096.401,
-      "financialEbitda": 12184.44,
-      "financialEps": 0.59,
-      "financialMetricsPeriodEnd": "2026-09-30",
-      "financialSourceRecord": {
-        "symbol": "BGRIM",
-        "quarter": "9M",
-        "year": 2026,
-        "beginDate": "2026-01-01T00:00:00+07:00",
-        "endDate": "2026-09-30T00:00:00+07:00",
-        "netProfit": 2238477,
-        "fsType": "C"
-      },
-      "marketDataAsOf": "2026-12-29T16:29:33.289030524+07:00",
-      "marketDataProvider": "SET / Settrade",
-      "marketSourceUrl": "https://www.settrade.com/th/equities/quote/BGRIM/financial-statement/five-years",
-      "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
-      "valuationRatiosAsOf": "2026-12-28T00:00:00+07:00",
-      "valuationFinancialPeriodEnd": "2026-09-30",
-      "businessProfile": {
-        "companyName": "บริษัท บี.กริม เพาเวอร์ จำกัด (มหาชน)",
-        "overview": "บริษัทแม่ที่ลงทุนในโรงไฟฟ้า ธุรกิจไอน้ำ และกิจการพลังงานที่เกี่ยวข้อง",
-        "customers": "ผู้ซื้อไฟฟ้าและโรงงานอุตสาหกรรม",
-        "revenueStreams": [
-          {
-            "label": "กิจการที่รวมงบ",
-            "description": "รายได้ขายไฟฟ้าและไอน้ำ"
-          },
-          {
-            "label": "กิจการที่ถือหุ้นร่วม",
-            "description": "ส่วนแบ่งกำไรตามวิธีบัญชี แยกจากยอดขาย"
-          }
-        ],
-        "revenueDrivers": "ปริมาณใช้ไฟฟ้าและไอน้ำ กำลังผลิต และเงื่อนไขสัญญา",
-        "informationBasis": "qualitative_business_model",
-        "basisNote": "สรุปช่องทางหารายได้ตามลักษณะธุรกิจ ไม่ใช่ตัวเลขหรือสัดส่วนรายได้แยกส่วนงานในงบการเงิน",
-        "sourcePeriod": null,
-        "sourcePeriodNote": "หน้าลักษณะธุรกิจไม่ได้ระบุงวดบัญชีของคำอธิบาย",
-        "checkedOn": "2026-11-11",
-        "sources": [
-          {
-            "label": "ลักษณะธุรกิจ SET / Settrade",
-            "url": "https://www.settrade.com/th/equities/quote/BGRIM/company-profile"
-          }
-        ],
-        "accountingNote": "ยอดขายของบริษัทย่อยที่รวมงบ ส่วนแบ่งกำไรจากบริษัทร่วม และเงินปันผล เป็นคนละรายการ ไม่ควรนำมาบวกซ้ำหรือถือเป็นยอดขายแบบเดียวกัน"
-      }
-    },
-    {
-      "rank": 53,
       "ticker": "BANPU",
       "company": "Banpu PCL.",
       "sector": "Energy & Utilities",
@@ -7753,7 +7618,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107548101?symbol=BANPU",
       "financialPublishedAt": "2026-11-11T06:45:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107548101?symbol=BANPU",
@@ -7777,7 +7642,7 @@
         "netProfit": 3688238,
         "fsType": "C"
       },
-      "marketDataAsOf": "2026-12-29T16:29:48.289741252+07:00",
+      "marketDataAsOf": "2026-12-29T20:32:21.995983529+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/BANPU/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -7811,6 +7676,137 @@
           {
             "label": "ลักษณะธุรกิจ SET / Settrade",
             "url": "https://www.settrade.com/th/equities/quote/BANPU/company-profile"
+          }
+        ],
+        "accountingNote": "ยอดขายของบริษัทย่อยที่รวมงบ ส่วนแบ่งกำไรจากบริษัทร่วม และเงินปันผล เป็นคนละรายการ ไม่ควรนำมาบวกซ้ำหรือถือเป็นยอดขายแบบเดียวกัน"
+      }
+    },
+    {
+      "rank": 53,
+      "ticker": "BGRIM",
+      "company": "B.Grimm Power PCL.",
+      "sector": "Energy & Utilities",
+      "valuation": "Fair Value",
+      "period": "Q3 FY2026 / สะสม 9 เดือน",
+      "qNpat": 841.327,
+      "periodNpat": 2238.477,
+      "npatGrowth": 89.42,
+      "debtEbitda": 15.53611217426287,
+      "debtEbitdaBasis": "การคำนวณ/คัดกรอง",
+      "debtEbitdaNote": "ประมาณ หนี้สินสุทธิ/EBITDA = (SET EV - มูลค่าตามราคาตลาด)/SET EBITDA; โครงสร้างบริษัทโฮลดิ้ง/บริษัทร่วมทุน/โครงการ-การเงินลดความสามารถในการเปรียบเทียบ",
+      "flags": [
+        "ตามสัญญา Power",
+        "SPP",
+        "Renewables",
+        "การฟื้นตัว",
+        "ภาระหนี้"
+      ],
+      "summary": "BGRIM ประเด็นลงทุน ต้องดู ROIC + FCF มากกว่า MW การเติบโต เพราะธุรกิจมี ความได้เปรียบการแข่งขัน จาก PPA/ลูกค้าอุตสาหกรรม แต่ ภาระหนี้ ยังจำกัด โอกาสปรับขึ้น.",
+      "framework": {
+        "1. Management": "กลุ่มบี.กริมที่ได้รับอิทธิพลจากครอบครัวพร้อมการจัดการพลังงานอย่างมืออาชีพ ฝ่ายบริหารมีประวัติด้านโครงสร้างพื้นฐานที่ยาวนาน และกำลังดำเนินการด้านพลังงานหมุนเวียน/การเติบโตในระดับสากล ขณะเดียวกันก็พยายามปรับปรุง ROE และประสิทธิภาพของเงินทุน การจัดตำแหน่งของผู้ถือหุ้นขึ้นอยู่กับการกู้ยืมที่มีระเบียบวินัยและผลตอบแทนของโครงการ",
+        "2. Product / Moat": "พลังงาน SPP/IPP ไอน้ำ พลังงานหมุนเวียน และโซลูชั่นพลังงานที่เกี่ยวข้อง คูเมือง: มี — PPA ระยะยาว ความสัมพันธ์ระหว่างลูกค้าอุตสาหกรรม ใบอนุญาต ความเชี่ยวชาญในการพัฒนา และการเข้าถึงทางการเงิน ความทนทานสูงสำหรับสินทรัพย์ตามสัญญา ปานกลางสำหรับการขยายการค้า/การหมุนเวียน",
+        "3. TAM / Growth Runway": "พลังงานทางอุตสาหกรรมของประเทศไทยมีความสมบูรณ์ ในขณะที่พลังงานหมุนเวียนขององค์กร PPA และตลาดพลังงานระหว่างประเทศเป็นช่องทางหลัก การเติบโตนั้นต้องใช้เงินทุนจำนวนมาก ดังนั้นการเติบโตของ MW จึงมีความสำคัญน้อยกว่า ROIC และการสร้างเงินสด",
+        "4. Positive Catalysts": "ลดต้นทุนก๊าซ/เชื้อเพลิง การปรับอัตราภาษี/Ft; COD ที่หมุนเวียนได้; การเติบโตของพอร์ตโฟลิโอระหว่างประเทศ ต้นทุนดอกเบี้ยที่ต่ำกว่า การรีไซเคิลสินทรัพย์ ความน่าจะเป็นปานกลาง-สูง / ผลกระทบปานกลาง-สูงในช่วง 6-36 เดือน",
+        "5. Competitors": "เปรียบเทียบกับ SPP/IPP กลุ่มบริษัทเทียบเคียง ในสัญญา MW, อัตรากำไรของ SPP, การส่งผ่านน้ำมันเชื้อเพลิง, ROIC, หนี้สินสุทธิ/EBITDA, รายจ่ายฝ่ายทุน และ EV/EBITDA แพลตฟอร์มลูกค้าอุตสาหกรรมของ BGRIM ถือเป็นข้อได้เปรียบเชิงโครงสร้าง",
+        "6. Revenue Growth & Margin": "รายได้ครึ่งแรกของปี 2569 THB28.39 พันล้าน และ NPAT THB1.40 พันล้าน; ROE ปรับปรุงเป็น ~6.9% กำไรกำลังฟื้นตัว แต่ภาระหนี้ทางการเงินและความเข้มข้นของเงินทุนยังคงจำกัดผลตอบแทนของผู้ถือหุ้น",
+        "7. Regulation": "ใบอนุญาตด้านพลังงาน นโยบาย PPA/Ft กฎด้านสิ่งแวดล้อม/คาร์บอน ใบอนุญาตข้ามพรมแดน และเรื่องกฎระเบียบทางการเงิน กฎระเบียบเป็นทั้งอุปสรรคและเป็นกลไกในการคืนสินค้า",
+        "8. Narrative & Sentiment": "คำบรรยายคือ 'การฟื้นตัวของรายได้ + การเติบโตที่สามารถทดแทนได้' ความรู้สึกนั้นค่อนข้างสร้างสรรค์ แต่ตลาดยังคงต้องการหลักฐานว่าการเติบโตแปลเป็น ROIC และการลดอัตราส่วนหนี้สิน",
+        "9. Valuation Effect": "~20.9x P/E / 11.3x EV/EBITDA = มูลค่ายุติธรรม ส่วนขยายหลายรายการต้องการ ROE, FCF ที่แข็งแกร่งขึ้น และการลดหนี้ มากกว่าการเติบโตของกำลังการผลิตเพียงอย่างเดียว",
+        "10. Earnings & Macro": "ฐาน: การกู้คืน SPP ที่เสถียร + COD ที่หมุนเวียนได้ กระทิง: ต้นทุนเชื้อเพลิง/ดอกเบี้ยที่ลดลง และการรีไซเคิลสินทรัพย์ที่ประสบความสำเร็จ กรณีลบ: ต้นทุนฝ่ายทุน/เลเวอเรจสูงกว่ารายได้ 3-5ปี ขึ้นอยู่กับโครงการ ROIC",
+        "11. Risk Radar": "ความเสี่ยงสูงสุด: เลเวอเรจ/การรีไฟแนนซ์ (ปานกลาง-สูง/สูง) การดำเนินโครงการ (ปานกลาง/สูง) อัตราภาษี/เชื้อเพลิงไม่ตรงกัน (ปานกลาง/สูง) FX/สินทรัพย์ระหว่างประเทศ (ปานกลาง/กลาง) ความเข้มข้นของเงินทุน (สูง/ปานกลาง)"
+      },
+      "thesis": "กระแสเงินสดตามสัญญา ความสัมพันธ์กับลูกค้าในอุตสาหกรรม และความสามารถในการพัฒนาโครงการ ทำให้เกิดแพลตฟอร์มระยะยาวที่น่าเชื่อถือ",
+      "bear": "เลเวอเรจสูงและ ROE ที่เจียมเนื้อเจียมตัวสามารถทำให้มูลค่าลดลง แม้ว่า EBITDA จะเติบโตก็ตาม การเติบโตโดยไม่มีวินัยด้านเงินทุนถือเป็นกรณีหลัก",
+      "teamComment": "",
+      "marketBelieves": "ตลาดเชื่อว่า BGRIM กำลังฟื้นตัวจากแรงกดดันด้านเชื้อเพลิง/ภาษี และสามารถเติบโตได้ผ่านพลังงานหมุนเวียน",
+      "marketMissing": "ตลาดอาจประเมินราคาการใช้ประโยชน์จากการดำเนินงานต่ำลงจากเงินทุน/ต้นทุนเชื้อเพลิงที่ลดลง ขณะเดียวกันก็ประเมินมูลค่าที่สูงเกินไปจากการเติบโตของ MW หาก ROIC ยังอยู่ในระดับต่ำ",
+      "variables": "อัตรากำไรจาก SPP, ค่าน้ำมัน, Ft/ภาษี, MW ตามสัญญา, ROE, FCF, หนี้สินสุทธิ/EBITDA, ต้นทุนดอกเบี้ย, รายจ่ายฝ่ายทุน",
+      "fit": "นักลงทุนด้านโครงสร้างพื้นฐาน/การเติบโตสะดวกสบายด้วยเลเวอเรจและการดำเนินโครงการ",
+      "moatStatus": "มี",
+      "moatReason": "PPA ระยะยาว ลูกค้าอุตสาหกรรม ใบอนุญาต ความเชี่ยวชาญด้านการพัฒนา และการเข้าถึงทางการเงิน จะสร้างอุปสรรคด้านโครงสร้างพื้นฐานที่คงทน",
+      "industryComparison": "SPP/IPP กลุ่มบริษัทเทียบเคียง ด้วย กำลังผลิต MW ตามสัญญา, ส่วนต่างกำไร SPP, การส่งผ่านต้นทุนเชื้อเพลิง, ROIC, หนี้สุทธิต่อ EBITDA, เงินลงทุน และ EV/EBITDA",
+      "updateStatus": "Research Needs Update",
+      "marketDataUpdated": "2026-12-29",
+      "financialDataUpdated": "Q3 FY2026 / สะสม 9 เดือน",
+      "researchReviewed": "2026-10-14",
+      "sources": [
+        {
+          "label": "Factsheet",
+          "url": "https://www.set.or.th/en/market/product/stock/quote/BGRIM/factsheet"
+        },
+        {
+          "label": "Company Highlights",
+          "url": "https://www.set.or.th/en/market/product/stock/quote/BGRIM/financial-statement/company-highlights"
+        }
+      ],
+      "price": 18.65,
+      "marketCap": 48618.68,
+      "pe": 17.56,
+      "pbv": 1.3,
+      "evEbitda": 11.27,
+      "priorPeriodNpat": 1181.777,
+      "quarterPriorNpat": 520.997,
+      "npatGrowthBasis": "กำไรสะสมเทียบงวดเดียวกันปีก่อน; ไม่แสดง % หากฐานปีก่อนเป็นศูนย์หรือติดลบ",
+      "financialPeriodStart": "2026-01-01",
+      "financialPeriodEnd": "2026-09-30",
+      "financialSource": "SET F45 ผ่าน Settrade (งบรวม)",
+      "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107561301?symbol=BGRIM",
+      "financialPublishedAt": "2026-11-11T17:30:00+07:00",
+      "financialAssurance": "สอบทานแล้ว",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
+      "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
+      "latestAvailablePeriodEnd": "2026-09-30",
+      "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107561301?symbol=BGRIM",
+      "financialCheckStatus": "verified",
+      "financialCheckError": null,
+      "researchFinancialPeriod": "1H2026 / Q2 2026",
+      "researchPeriodEnd": "2026-06-30",
+      "researchNeedsReview": true,
+      "valuationAsOf": "2026-10-14",
+      "debtEbitdaAsOf": "1H2026 / Q2 2026",
+      "financialRevenue": 45096.401,
+      "financialEbitda": 12184.44,
+      "financialEps": 0.59,
+      "financialMetricsPeriodEnd": "2026-09-30",
+      "financialSourceRecord": {
+        "symbol": "BGRIM",
+        "quarter": "9M",
+        "year": 2026,
+        "beginDate": "2026-01-01T00:00:00+07:00",
+        "endDate": "2026-09-30T00:00:00+07:00",
+        "netProfit": 2238477,
+        "fsType": "C"
+      },
+      "marketDataAsOf": "2026-12-29T20:32:21.995983529+07:00",
+      "marketDataProvider": "SET / Settrade",
+      "marketSourceUrl": "https://www.settrade.com/th/equities/quote/BGRIM/financial-statement/five-years",
+      "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
+      "valuationRatiosAsOf": "2026-12-28T00:00:00+07:00",
+      "valuationFinancialPeriodEnd": "2026-09-30",
+      "businessProfile": {
+        "companyName": "บริษัท บี.กริม เพาเวอร์ จำกัด (มหาชน)",
+        "overview": "บริษัทแม่ที่ลงทุนในโรงไฟฟ้า ธุรกิจไอน้ำ และกิจการพลังงานที่เกี่ยวข้อง",
+        "customers": "ผู้ซื้อไฟฟ้าและโรงงานอุตสาหกรรม",
+        "revenueStreams": [
+          {
+            "label": "กิจการที่รวมงบ",
+            "description": "รายได้ขายไฟฟ้าและไอน้ำ"
+          },
+          {
+            "label": "กิจการที่ถือหุ้นร่วม",
+            "description": "ส่วนแบ่งกำไรตามวิธีบัญชี แยกจากยอดขาย"
+          }
+        ],
+        "revenueDrivers": "ปริมาณใช้ไฟฟ้าและไอน้ำ กำลังผลิต และเงื่อนไขสัญญา",
+        "informationBasis": "qualitative_business_model",
+        "basisNote": "สรุปช่องทางหารายได้ตามลักษณะธุรกิจ ไม่ใช่ตัวเลขหรือสัดส่วนรายได้แยกส่วนงานในงบการเงิน",
+        "sourcePeriod": null,
+        "sourcePeriodNote": "หน้าลักษณะธุรกิจไม่ได้ระบุงวดบัญชีของคำอธิบาย",
+        "checkedOn": "2026-11-11",
+        "sources": [
+          {
+            "label": "ลักษณะธุรกิจ SET / Settrade",
+            "url": "https://www.settrade.com/th/equities/quote/BGRIM/company-profile"
           }
         ],
         "accountingNote": "ยอดขายของบริษัทย่อยที่รวมงบ ส่วนแบ่งกำไรจากบริษัทร่วม และเงินปันผล เป็นคนละรายการ ไม่ควรนำมาบวกซ้ำหรือถือเป็นยอดขายแบบเดียวกัน"
@@ -7888,7 +7884,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107398301?symbol=TIDLOR",
       "financialPublishedAt": "2026-11-06T18:53:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107398301?symbol=TIDLOR",
@@ -7912,7 +7908,7 @@
         "netProfit": 4635138,
         "fsType": "C"
       },
-      "marketDataAsOf": "2026-12-29T16:29:48.289741252+07:00",
+      "marketDataAsOf": "2026-12-29T20:32:36.995101162+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/TIDLOR/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -8026,7 +8022,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107435701?symbol=IRPC",
       "financialPublishedAt": "2026-11-09T17:15:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107435701?symbol=IRPC",
@@ -8052,7 +8048,7 @@
           "(2,997,816)"
         ]
       },
-      "marketDataAsOf": "2026-12-29T16:29:48.289741252+07:00",
+      "marketDataAsOf": "2026-12-29T20:32:36.995101162+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/IRPC/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -8157,7 +8153,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107759001?symbol=LH",
       "financialPublishedAt": "2026-11-12T19:55:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107759001?symbol=LH",
@@ -8181,7 +8177,7 @@
         "netProfit": 2038818,
         "fsType": "C"
       },
-      "marketDataAsOf": "2026-12-29T16:29:48.289741252+07:00",
+      "marketDataAsOf": "2026-12-29T20:32:36.995101162+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/LH/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -8288,7 +8284,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107505001?symbol=BTG",
       "financialPublishedAt": "2026-11-10T17:12:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107505001?symbol=BTG",
@@ -8314,7 +8310,7 @@
           "5,658,273"
         ]
       },
-      "marketDataAsOf": "2026-12-29T16:29:48.289741252+07:00",
+      "marketDataAsOf": "2026-12-29T20:32:36.995101162+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/BTG/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -8405,8 +8401,8 @@
           "url": "https://www.set.or.th/th/market/product/stock/quote/BA/financial-statement/company-highlights"
         }
       ],
-      "price": 19.1,
-      "marketCap": 40110.0,
+      "price": 19.2,
+      "marketCap": 40320.0,
       "pe": 9.47,
       "pbv": 2.74,
       "evEbitda": 6.87,
@@ -8419,7 +8415,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107475901?symbol=BA",
       "financialPublishedAt": "2026-11-10T12:31:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107475901?symbol=BA",
@@ -8443,7 +8439,7 @@
         "netProfit": 3753595,
         "fsType": "C"
       },
-      "marketDataAsOf": "2026-12-29T16:29:48.289741252+07:00",
+      "marketDataAsOf": "2026-12-29T20:32:36.995101162+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/BA/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -8549,7 +8545,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107573701?symbol=HANA",
       "financialPublishedAt": "2026-11-11T17:04:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107573701?symbol=HANA",
@@ -8575,7 +8571,7 @@
           "527,669"
         ]
       },
-      "marketDataAsOf": "2026-12-29T16:29:48.289741252+07:00",
+      "marketDataAsOf": "2026-12-29T20:32:36.995101162+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/HANA/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -8684,7 +8680,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107215101?symbol=GLOBAL",
       "financialPublishedAt": "2026-10-27T18:06:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107215101?symbol=GLOBAL",
@@ -8710,7 +8706,7 @@
           "1,534,457"
         ]
       },
-      "marketDataAsOf": "2026-12-29T16:29:48.289741252+07:00",
+      "marketDataAsOf": "2026-12-29T20:32:36.995101162+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/GLOBAL/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -8812,7 +8808,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107424701?symbol=GUNKUL",
       "financialPublishedAt": "2026-11-09T17:01:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107424701?symbol=GUNKUL",
@@ -8836,7 +8832,7 @@
         "netProfit": 1848907,
         "fsType": "C"
       },
-      "marketDataAsOf": "2026-12-29T16:29:48.289741252+07:00",
+      "marketDataAsOf": "2026-12-29T20:32:51.995150994+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/GUNKUL/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -8939,8 +8935,8 @@
           "url": "https://www.set.or.th/en/market/product/stock/quote/BLA/factsheet"
         }
       ],
-      "price": 21,
-      "marketCap": 35858.89,
+      "price": 20.9,
+      "marketCap": 35688.13,
       "pe": 5.8,
       "pbv": 0.67,
       "evEbitda": null,
@@ -8953,7 +8949,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107537401?symbol=BLA",
       "financialPublishedAt": "2026-11-10T19:31:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107537401?symbol=BLA",
@@ -8977,7 +8973,7 @@
         "netProfit": 4827036,
         "fsType": "C"
       },
-      "marketDataAsOf": "2026-12-29T16:29:48.289741252+07:00",
+      "marketDataAsOf": "2026-12-29T20:32:51.995150994+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/BLA/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -9014,137 +9010,6 @@
     },
     {
       "rank": 63,
-      "ticker": "SAWAD",
-      "company": "Srisawad Corporation PCL.",
-      "sector": "Finance & Securities",
-      "valuation": "Cheap",
-      "period": "Q3 FY2026 / สะสม 9 เดือน",
-      "qNpat": 1431.648,
-      "periodNpat": 4174.483,
-      "npatGrowth": 13.03,
-      "debtEbitda": null,
-      "debtEbitdaBasis": "N/A - Finance",
-      "debtEbitdaNote": "ใช้ NPL ต้นทุนด้านเครดิต ความคุ้มครอง ROE ต้นทุนเงินทุน และความเพียงพอของเงินทุน แทนที่จะเป็น หนี้ต่อ EBITDA",
-      "flags": [
-        "Secured Lending",
-        "Branch เครือข่าย",
-        "สินทรัพย์ การบริหาร",
-        "สินเชื่อ การฟื้นตัว"
-      ],
-      "summary": "SAWAD ถูกมากเชิง ตัวคูณมูลค่า แต่ ประเด็นลงทุน ไม่ใช่แค่ P/E ต่ำ — ต้องเห็น NPL/ต้นทุนเครดิต ดีขึ้นจริงก่อน Discount จะปิด.",
-      "framework": {
-        "1. Management": "ผู้ก่อตั้ง/กลุ่มการเงินผู้บริโภคที่ปลอดภัยซึ่งควบคุมโดยครอบครัว พร้อมด้วยเครือข่ายสาขาที่กว้างขวางและประสบการณ์การเรียกเก็บเงินมายาวนาน ฝ่ายบริหารมีการเติบโตอย่างรวดเร็วในอดีตและธุรกิจการจัดการสินทรัพย์ที่อยู่ติดกัน ระเบียบวินัยด้านเงินทุนและคุณภาพสินเชื่อคือจุดมุ่งเน้นหลักของนักลงทุน",
-        "2. Product / Moat": "สินเชื่อยานพาหนะ/บ้าน/ที่ดิน สินเชื่อส่วนบุคคล การจัดการสินทรัพย์ และบริการติดตามหนี้ คูเมือง: มีร่องรอย — สาขาที่หนาแน่น ความสัมพันธ์ในท้องถิ่น การประเมินหลักประกัน ความสามารถในการรวบรวม และข้อมูล ความทนทานปานกลางเนื่องจากการแข่งขันและกฎระเบียบที่รุนแรง",
-        "3. TAM / Growth Runway": "ตลาดสินเชื่อที่มีหลักทรัพย์ค้ำประกันภายใต้ธนาคารของประเทศไทยยังคงมีขนาดใหญ่ แต่การก่อหนี้ในครัวเรือนจำกัดการเติบโตที่ยั่งยืน ทางวิ่งมาจากการคัดเลือกสินเชื่อที่ปลอดภัย การขายต่อเนื่อง และการปรับต้นทุนเครดิตให้ปกติ มากกว่าการขยายงบดุลเชิงรุก",
-        "4. Positive Catalysts": "การทำให้ต้นทุนเครดิตเป็นมาตรฐาน NPL เสถียรภาพ; อัตราเงินทุนที่ลดลง การกู้คืนหลักประกัน การเติบโตของสินเชื่อแบบเลือกสรร ความน่าจะเป็นปานกลาง / ผลกระทบสูงในช่วง 6-24 เดือน",
-        "5. Competitors": "เปรียบเทียบกับ MTC/TIDLOR และกลุ่มสินเชื่ออุปโภคบริโภคในด้านการเติบโตของสินเชื่อ อัตราผลตอบแทน NPL ต้นทุนด้านเครดิต ความครอบคลุม ROE ต้นทุนเงินทุน และ P/BV",
-        "6. Revenue Growth & Margin": "รายได้ครึ่งแรกของปี 2569 THB9.71 พันล้าน และ NPAT THB2.74 พันล้าน ความสามารถในการทำกำไรยังคงอยู่ในระดับสูง แต่การประเมินมูลค่าตลาดสะท้อนถึงความกังวลเกี่ยวกับคุณภาพสินทรัพย์และความคงทนของการเติบโตในอดีต",
-        "7. Regulation": "กฎเกณฑ์การให้กู้ยืมอย่างมีความรับผิดชอบของ ธปท. อัตราดอกเบี้ยสูงสุด การดำเนินการเรียกเก็บเงิน การคุ้มครองผู้บริโภค และกฎระเบียบด้านเงินทุน มีความสำคัญอย่างยิ่ง กฎระเบียบจำกัดการกำหนดราคาและรางวัลตามขนาดของผู้ปฏิบัติงานที่ปฏิบัติตามข้อกำหนด",
-        "8. Narrative & Sentiment": "คำบรรยายคือ 'ผู้ให้กู้ที่มีหลักประกันมูลค่าลึกกำลังรอการปรับสภาพเครดิตให้เป็นมาตรฐาน' ความเชื่อมั่นยังคงระมัดระวังแม้จะมีมูลค่าต่ำ ผู้ลงทุนต้องการหลักฐานว่าคุณภาพสินเชื่อถึงจุดต่ำสุดแล้ว",
-        "9. Valuation Effect": "~6.6x P/E / ~0.9x P/BV = ถูก แต่ส่วนลดสะท้อนถึงความเสี่ยงของวงจรเครดิตที่แท้จริง การขยายกิจการหลายครั้งขึ้นอยู่กับต้นทุนด้านเครดิตที่ลดลงและความเชื่อมั่นในคุณภาพงบดุลที่แข็งแกร่งขึ้น",
-        "10. Earnings & Macro": "ฐาน: พอร์ตโฟลิโอที่มั่นคง + การปรับมาตรฐานเครดิตแบบค่อยเป็นค่อยไป กระทิง: NPL/ต้นทุนเครดิตลดลงเร็วขึ้นด้วยอัตราที่ต่ำกว่า กรณีลบ: ความเครียดในครัวเรือนและการสูญเสียหลักประกันยังคงมีอยู่ 3-5ปีขึ้นอยู่กับวินัยในการจัดจำหน่าย",
-        "11. Risk Radar": "ความเสี่ยงหลัก: ต้นทุนด้านเครดิต/NPL (สูง/สูง), หนี้ครัวเรือน (สูง/สูง), ต้นทุนการจัดหาเงินทุน (ปานกลาง/สูง), กฎระเบียบ/อัตราดอกเบี้ยสูงสุด (ปานกลาง/สูง), มูลค่าหลักประกัน (ปานกลาง/สูง)"
-      },
-      "thesis": "การให้สินเชื่อที่ปลอดภัย การเข้าถึงสาขา และความเชี่ยวชาญในการเรียกเก็บเงิน มอบข้อได้เปรียบในการกระจายสินค้าอย่างแท้จริงด้วยการประเมินมูลค่าที่ต่ำมาก",
-      "bear": "ทวีคูณราคาถูกอาจเป็นกับดักมูลค่าหากคุณภาพสินทรัพย์ลดลงหรือผลตอบแทนการเติบโตเชิงรุก",
-      "teamComment": "",
-      "marketBelieves": "ตลาดเชื่อว่า SAWAD สมควรได้รับส่วนลดจำนวนมาก เนื่องจากความกังวลด้านคุณภาพเครดิตและวงจรการเงินผู้บริโภค",
-      "marketMissing": "ตลาดอาจประเมินราคาการฟื้นตัวของรายได้ต่ำเกินไป หากต้นทุนด้านเครดิตและต้นทุนทางการเงินเป็นปกติพร้อมกัน",
-      "variables": "NPL, ต้นทุนด้านเครดิต, ความคุ้มครอง, การเติบโตของสินเชื่อ, การเรียกคืนหลักประกัน, ต้นทุนเงินทุน, ROE, P/BV",
-      "fit": "นักลงทุนทางการเงินที่มีมูลค่าเชิงลึกพร้อมความทนทานต่อความเสี่ยงของวงจรเครดิตสูง",
-      "moatStatus": "มีบางส่วน",
-      "moatReason": "ความหนาแน่นของสาขา ความรู้ด้านหลักประกันในท้องถิ่น และความสามารถในการเรียกเก็บเงินสร้างข้อได้เปรียบในขนาด แต่ข้อจำกัดด้านกฎระเบียบและความแข็งแกร่งของคูน้ำในการแข่งขัน",
-      "industryComparison": "พบกับ สินเชื่อทะเบียนรถและสินเชื่อผู้บริโภค กลุ่มบริษัทเทียบเคียง ด้วย การเติบโตของสินเชื่อ, NPL, ต้นทุนเครดิต, อัตราสำรองต่อหนี้เสีย, ROE, ต้นทุนเงินทุน และ P/BV",
-      "updateStatus": "Research Needs Update",
-      "marketDataUpdated": "2026-12-29",
-      "financialDataUpdated": "Q3 FY2026 / สะสม 9 เดือน",
-      "researchReviewed": "2026-10-29",
-      "sources": [
-        {
-          "label": "ราคา / จุดเด่นของบริษัท",
-          "url": "https://www.set.or.th/en/market/product/stock/quote/SAWAD/price"
-        },
-        {
-          "label": "Historical Trading",
-          "url": "https://www.set.or.th/en/market/product/stock/quote/SAWAD/historical-trading"
-        }
-      ],
-      "price": 20.8,
-      "marketCap": 34559.34,
-      "pe": 6.21,
-      "pbv": 0.84,
-      "evEbitda": null,
-      "priorPeriodNpat": 3693.122,
-      "quarterPriorNpat": 1323.003,
-      "npatGrowthBasis": "กำไรสะสมเทียบงวดเดียวกันปีก่อน; ไม่แสดง % หากฐานปีก่อนเป็นศูนย์หรือติดลบ",
-      "financialPeriodStart": "2026-01-01",
-      "financialPeriodEnd": "2026-09-30",
-      "financialSource": "SET F45 ผ่าน Settrade (งบรวม)",
-      "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/108103301?symbol=SAWAD",
-      "financialPublishedAt": "2026-11-16T21:00:00+07:00",
-      "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
-      "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
-      "latestAvailablePeriodEnd": "2026-09-30",
-      "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/108103301?symbol=SAWAD",
-      "financialCheckStatus": "verified",
-      "financialCheckError": null,
-      "researchFinancialPeriod": "1H2026 / Q2 2026",
-      "researchPeriodEnd": "2026-06-30",
-      "researchNeedsReview": true,
-      "valuationAsOf": "2026-10-29",
-      "debtEbitdaAsOf": "1H2026 / Q2 2026",
-      "financialRevenue": 14775.332,
-      "financialEbitda": null,
-      "financialEps": 2.51,
-      "financialMetricsPeriodEnd": "2026-09-30",
-      "financialSourceRecord": {
-        "quarter": 3,
-        "fiscalYear": 2026,
-        "sourceUnit": "พันบาท",
-        "netProfitValues": [
-          "1,431,648",
-          "1,323,003",
-          "4,174,483",
-          "3,693,122"
-        ]
-      },
-      "marketDataAsOf": "2026-12-29T16:29:48.289741252+07:00",
-      "marketDataProvider": "SET / Settrade",
-      "marketSourceUrl": "https://www.settrade.com/th/equities/quote/SAWAD/financial-statement/five-years",
-      "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
-      "valuationRatiosAsOf": "2026-12-28T00:00:00+07:00",
-      "valuationFinancialPeriodEnd": "2026-09-30",
-      "businessProfile": {
-        "companyName": "บริษัท ศรีสวัสดิ์ คอร์ปอเรชั่น จำกัด (มหาชน)",
-        "overview": "ให้สินเชื่อรายย่อยทั้งมีหลักประกันและไม่มีหลักประกัน พร้อมบริหารหนี้และบริการที่เกี่ยวข้อง",
-        "customers": "ผู้กู้รายย่อยและผู้ว่าจ้างบริการด้านสินเชื่อ",
-        "revenueStreams": [
-          {
-            "label": "ดอกเบี้ยสินเชื่อ",
-            "description": "จากยอดเงินที่ปล่อยกู้"
-          },
-          {
-            "label": "บริการด้านหนี้",
-            "description": "ค่าติดตามหนี้ ที่ปรึกษา และรายได้บริหารสินทรัพย์ตามกิจการในกลุ่ม"
-          }
-        ],
-        "revenueDrivers": "ขนาดสินเชื่อ ลูกค้าใหม่ และปริมาณงานบริการ",
-        "informationBasis": "qualitative_business_model",
-        "basisNote": "สรุปช่องทางหารายได้ตามลักษณะธุรกิจ ไม่ใช่ตัวเลขหรือสัดส่วนรายได้แยกส่วนงานในงบการเงิน",
-        "sourcePeriod": null,
-        "sourcePeriodNote": "หน้าลักษณะธุรกิจไม่ได้ระบุงวดบัญชีของคำอธิบาย",
-        "checkedOn": "2026-11-11",
-        "sources": [
-          {
-            "label": "ลักษณะธุรกิจ SET / Settrade",
-            "url": "https://www.settrade.com/th/equities/quote/SAWAD/company-profile"
-          }
-        ]
-      }
-    },
-    {
-      "rank": 64,
       "ticker": "RCL",
       "company": "Regional Container Lines PCL.",
       "sector": "Transportation & Logistics",
@@ -9204,8 +9069,8 @@
           "url": "https://www.set.or.th/en/market/product/stock/quote/RCL/factsheet"
         }
       ],
-      "price": 41.6,
-      "marketCap": 34476.0,
+      "price": 41.7,
+      "marketCap": 34558.88,
       "pe": 3.88,
       "pbv": 0.54,
       "evEbitda": 3.43,
@@ -9218,7 +9083,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107382401?symbol=RCL",
       "financialPublishedAt": "2026-11-06T12:37:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107382401?symbol=RCL",
@@ -9242,7 +9107,7 @@
         "netProfit": 6913791,
         "fsType": "C"
       },
-      "marketDataAsOf": "2026-12-29T16:29:48.289741252+07:00",
+      "marketDataAsOf": "2026-12-29T20:32:51.995150994+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/RCL/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -9272,6 +9137,137 @@
           {
             "label": "ลักษณะธุรกิจ SET / Settrade",
             "url": "https://www.settrade.com/th/equities/quote/RCL/company-profile"
+          }
+        ]
+      }
+    },
+    {
+      "rank": 64,
+      "ticker": "SAWAD",
+      "company": "Srisawad Corporation PCL.",
+      "sector": "Finance & Securities",
+      "valuation": "Cheap",
+      "period": "Q3 FY2026 / สะสม 9 เดือน",
+      "qNpat": 1431.648,
+      "periodNpat": 4174.483,
+      "npatGrowth": 13.03,
+      "debtEbitda": null,
+      "debtEbitdaBasis": "N/A - Finance",
+      "debtEbitdaNote": "ใช้ NPL ต้นทุนด้านเครดิต ความคุ้มครอง ROE ต้นทุนเงินทุน และความเพียงพอของเงินทุน แทนที่จะเป็น หนี้ต่อ EBITDA",
+      "flags": [
+        "Secured Lending",
+        "Branch เครือข่าย",
+        "สินทรัพย์ การบริหาร",
+        "สินเชื่อ การฟื้นตัว"
+      ],
+      "summary": "SAWAD ถูกมากเชิง ตัวคูณมูลค่า แต่ ประเด็นลงทุน ไม่ใช่แค่ P/E ต่ำ — ต้องเห็น NPL/ต้นทุนเครดิต ดีขึ้นจริงก่อน Discount จะปิด.",
+      "framework": {
+        "1. Management": "ผู้ก่อตั้ง/กลุ่มการเงินผู้บริโภคที่ปลอดภัยซึ่งควบคุมโดยครอบครัว พร้อมด้วยเครือข่ายสาขาที่กว้างขวางและประสบการณ์การเรียกเก็บเงินมายาวนาน ฝ่ายบริหารมีการเติบโตอย่างรวดเร็วในอดีตและธุรกิจการจัดการสินทรัพย์ที่อยู่ติดกัน ระเบียบวินัยด้านเงินทุนและคุณภาพสินเชื่อคือจุดมุ่งเน้นหลักของนักลงทุน",
+        "2. Product / Moat": "สินเชื่อยานพาหนะ/บ้าน/ที่ดิน สินเชื่อส่วนบุคคล การจัดการสินทรัพย์ และบริการติดตามหนี้ คูเมือง: มีร่องรอย — สาขาที่หนาแน่น ความสัมพันธ์ในท้องถิ่น การประเมินหลักประกัน ความสามารถในการรวบรวม และข้อมูล ความทนทานปานกลางเนื่องจากการแข่งขันและกฎระเบียบที่รุนแรง",
+        "3. TAM / Growth Runway": "ตลาดสินเชื่อที่มีหลักทรัพย์ค้ำประกันภายใต้ธนาคารของประเทศไทยยังคงมีขนาดใหญ่ แต่การก่อหนี้ในครัวเรือนจำกัดการเติบโตที่ยั่งยืน ทางวิ่งมาจากการคัดเลือกสินเชื่อที่ปลอดภัย การขายต่อเนื่อง และการปรับต้นทุนเครดิตให้ปกติ มากกว่าการขยายงบดุลเชิงรุก",
+        "4. Positive Catalysts": "การทำให้ต้นทุนเครดิตเป็นมาตรฐาน NPL เสถียรภาพ; อัตราเงินทุนที่ลดลง การกู้คืนหลักประกัน การเติบโตของสินเชื่อแบบเลือกสรร ความน่าจะเป็นปานกลาง / ผลกระทบสูงในช่วง 6-24 เดือน",
+        "5. Competitors": "เปรียบเทียบกับ MTC/TIDLOR และกลุ่มสินเชื่ออุปโภคบริโภคในด้านการเติบโตของสินเชื่อ อัตราผลตอบแทน NPL ต้นทุนด้านเครดิต ความครอบคลุม ROE ต้นทุนเงินทุน และ P/BV",
+        "6. Revenue Growth & Margin": "รายได้ครึ่งแรกของปี 2569 THB9.71 พันล้าน และ NPAT THB2.74 พันล้าน ความสามารถในการทำกำไรยังคงอยู่ในระดับสูง แต่การประเมินมูลค่าตลาดสะท้อนถึงความกังวลเกี่ยวกับคุณภาพสินทรัพย์และความคงทนของการเติบโตในอดีต",
+        "7. Regulation": "กฎเกณฑ์การให้กู้ยืมอย่างมีความรับผิดชอบของ ธปท. อัตราดอกเบี้ยสูงสุด การดำเนินการเรียกเก็บเงิน การคุ้มครองผู้บริโภค และกฎระเบียบด้านเงินทุน มีความสำคัญอย่างยิ่ง กฎระเบียบจำกัดการกำหนดราคาและรางวัลตามขนาดของผู้ปฏิบัติงานที่ปฏิบัติตามข้อกำหนด",
+        "8. Narrative & Sentiment": "คำบรรยายคือ 'ผู้ให้กู้ที่มีหลักประกันมูลค่าลึกกำลังรอการปรับสภาพเครดิตให้เป็นมาตรฐาน' ความเชื่อมั่นยังคงระมัดระวังแม้จะมีมูลค่าต่ำ ผู้ลงทุนต้องการหลักฐานว่าคุณภาพสินเชื่อถึงจุดต่ำสุดแล้ว",
+        "9. Valuation Effect": "~6.6x P/E / ~0.9x P/BV = ถูก แต่ส่วนลดสะท้อนถึงความเสี่ยงของวงจรเครดิตที่แท้จริง การขยายกิจการหลายครั้งขึ้นอยู่กับต้นทุนด้านเครดิตที่ลดลงและความเชื่อมั่นในคุณภาพงบดุลที่แข็งแกร่งขึ้น",
+        "10. Earnings & Macro": "ฐาน: พอร์ตโฟลิโอที่มั่นคง + การปรับมาตรฐานเครดิตแบบค่อยเป็นค่อยไป กระทิง: NPL/ต้นทุนเครดิตลดลงเร็วขึ้นด้วยอัตราที่ต่ำกว่า กรณีลบ: ความเครียดในครัวเรือนและการสูญเสียหลักประกันยังคงมีอยู่ 3-5ปีขึ้นอยู่กับวินัยในการจัดจำหน่าย",
+        "11. Risk Radar": "ความเสี่ยงหลัก: ต้นทุนด้านเครดิต/NPL (สูง/สูง), หนี้ครัวเรือน (สูง/สูง), ต้นทุนการจัดหาเงินทุน (ปานกลาง/สูง), กฎระเบียบ/อัตราดอกเบี้ยสูงสุด (ปานกลาง/สูง), มูลค่าหลักประกัน (ปานกลาง/สูง)"
+      },
+      "thesis": "การให้สินเชื่อที่ปลอดภัย การเข้าถึงสาขา และความเชี่ยวชาญในการเรียกเก็บเงิน มอบข้อได้เปรียบในการกระจายสินค้าอย่างแท้จริงด้วยการประเมินมูลค่าที่ต่ำมาก",
+      "bear": "ทวีคูณราคาถูกอาจเป็นกับดักมูลค่าหากคุณภาพสินทรัพย์ลดลงหรือผลตอบแทนการเติบโตเชิงรุก",
+      "teamComment": "",
+      "marketBelieves": "ตลาดเชื่อว่า SAWAD สมควรได้รับส่วนลดจำนวนมาก เนื่องจากความกังวลด้านคุณภาพเครดิตและวงจรการเงินผู้บริโภค",
+      "marketMissing": "ตลาดอาจประเมินราคาการฟื้นตัวของรายได้ต่ำเกินไป หากต้นทุนด้านเครดิตและต้นทุนทางการเงินเป็นปกติพร้อมกัน",
+      "variables": "NPL, ต้นทุนด้านเครดิต, ความคุ้มครอง, การเติบโตของสินเชื่อ, การเรียกคืนหลักประกัน, ต้นทุนเงินทุน, ROE, P/BV",
+      "fit": "นักลงทุนทางการเงินที่มีมูลค่าเชิงลึกพร้อมความทนทานต่อความเสี่ยงของวงจรเครดิตสูง",
+      "moatStatus": "มีบางส่วน",
+      "moatReason": "ความหนาแน่นของสาขา ความรู้ด้านหลักประกันในท้องถิ่น และความสามารถในการเรียกเก็บเงินสร้างข้อได้เปรียบในขนาด แต่ข้อจำกัดด้านกฎระเบียบและความแข็งแกร่งของคูน้ำในการแข่งขัน",
+      "industryComparison": "พบกับ สินเชื่อทะเบียนรถและสินเชื่อผู้บริโภค กลุ่มบริษัทเทียบเคียง ด้วย การเติบโตของสินเชื่อ, NPL, ต้นทุนเครดิต, อัตราสำรองต่อหนี้เสีย, ROE, ต้นทุนเงินทุน และ P/BV",
+      "updateStatus": "Research Needs Update",
+      "marketDataUpdated": "2026-12-29",
+      "financialDataUpdated": "Q3 FY2026 / สะสม 9 เดือน",
+      "researchReviewed": "2026-10-29",
+      "sources": [
+        {
+          "label": "ราคา / จุดเด่นของบริษัท",
+          "url": "https://www.set.or.th/en/market/product/stock/quote/SAWAD/price"
+        },
+        {
+          "label": "Historical Trading",
+          "url": "https://www.set.or.th/en/market/product/stock/quote/SAWAD/historical-trading"
+        }
+      ],
+      "price": 20.7,
+      "marketCap": 34393.19,
+      "pe": 6.21,
+      "pbv": 0.84,
+      "evEbitda": null,
+      "priorPeriodNpat": 3693.122,
+      "quarterPriorNpat": 1323.003,
+      "npatGrowthBasis": "กำไรสะสมเทียบงวดเดียวกันปีก่อน; ไม่แสดง % หากฐานปีก่อนเป็นศูนย์หรือติดลบ",
+      "financialPeriodStart": "2026-01-01",
+      "financialPeriodEnd": "2026-09-30",
+      "financialSource": "SET F45 ผ่าน Settrade (งบรวม)",
+      "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/108103301?symbol=SAWAD",
+      "financialPublishedAt": "2026-11-16T21:00:00+07:00",
+      "financialAssurance": "สอบทานแล้ว",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
+      "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
+      "latestAvailablePeriodEnd": "2026-09-30",
+      "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/108103301?symbol=SAWAD",
+      "financialCheckStatus": "verified",
+      "financialCheckError": null,
+      "researchFinancialPeriod": "1H2026 / Q2 2026",
+      "researchPeriodEnd": "2026-06-30",
+      "researchNeedsReview": true,
+      "valuationAsOf": "2026-10-29",
+      "debtEbitdaAsOf": "1H2026 / Q2 2026",
+      "financialRevenue": 14775.332,
+      "financialEbitda": null,
+      "financialEps": 2.51,
+      "financialMetricsPeriodEnd": "2026-09-30",
+      "financialSourceRecord": {
+        "quarter": 3,
+        "fiscalYear": 2026,
+        "sourceUnit": "พันบาท",
+        "netProfitValues": [
+          "1,431,648",
+          "1,323,003",
+          "4,174,483",
+          "3,693,122"
+        ]
+      },
+      "marketDataAsOf": "2026-12-29T20:32:51.995150994+07:00",
+      "marketDataProvider": "SET / Settrade",
+      "marketSourceUrl": "https://www.settrade.com/th/equities/quote/SAWAD/financial-statement/five-years",
+      "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
+      "valuationRatiosAsOf": "2026-12-28T00:00:00+07:00",
+      "valuationFinancialPeriodEnd": "2026-09-30",
+      "businessProfile": {
+        "companyName": "บริษัท ศรีสวัสดิ์ คอร์ปอเรชั่น จำกัด (มหาชน)",
+        "overview": "ให้สินเชื่อรายย่อยทั้งมีหลักประกันและไม่มีหลักประกัน พร้อมบริหารหนี้และบริการที่เกี่ยวข้อง",
+        "customers": "ผู้กู้รายย่อยและผู้ว่าจ้างบริการด้านสินเชื่อ",
+        "revenueStreams": [
+          {
+            "label": "ดอกเบี้ยสินเชื่อ",
+            "description": "จากยอดเงินที่ปล่อยกู้"
+          },
+          {
+            "label": "บริการด้านหนี้",
+            "description": "ค่าติดตามหนี้ ที่ปรึกษา และรายได้บริหารสินทรัพย์ตามกิจการในกลุ่ม"
+          }
+        ],
+        "revenueDrivers": "ขนาดสินเชื่อ ลูกค้าใหม่ และปริมาณงานบริการ",
+        "informationBasis": "qualitative_business_model",
+        "basisNote": "สรุปช่องทางหารายได้ตามลักษณะธุรกิจ ไม่ใช่ตัวเลขหรือสัดส่วนรายได้แยกส่วนงานในงบการเงิน",
+        "sourcePeriod": null,
+        "sourcePeriodNote": "หน้าลักษณะธุรกิจไม่ได้ระบุงวดบัญชีของคำอธิบาย",
+        "checkedOn": "2026-11-11",
+        "sources": [
+          {
+            "label": "ลักษณะธุรกิจ SET / Settrade",
+            "url": "https://www.settrade.com/th/equities/quote/SAWAD/company-profile"
           }
         ]
       }
@@ -9334,8 +9330,8 @@
           "url": "https://www.set.or.th/en/market/product/stock/quote/PLANB/financial-statement/company-highlights"
         }
       ],
-      "price": 7.42,
-      "marketCap": 34134.07,
+      "price": 7.44,
+      "marketCap": 34226.08,
       "pe": 28.23,
       "pbv": 2.73,
       "evEbitda": null,
@@ -9348,7 +9344,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107756801?symbol=PLANB",
       "financialPublishedAt": "2026-11-12T19:30:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107756801?symbol=PLANB",
@@ -9372,7 +9368,7 @@
         "netProfit": 824138,
         "fsType": "C"
       },
-      "marketDataAsOf": "2026-12-29T16:30:03.289838426+07:00",
+      "marketDataAsOf": "2026-12-29T20:32:51.995150994+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/PLANB/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -9464,8 +9460,8 @@
           "url": "https://investor.megawecare.com/en/home"
         }
       ],
-      "price": 35,
-      "marketCap": 30515.43,
+      "price": 35.2,
+      "marketCap": 30689.81,
       "pe": 13.28,
       "pbv": 3.01,
       "evEbitda": 8.4,
@@ -9478,7 +9474,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107696201?symbol=MEGA",
       "financialPublishedAt": "2026-11-12T17:04:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107696201?symbol=MEGA",
@@ -9504,7 +9500,7 @@
           "1,334,942"
         ]
       },
-      "marketDataAsOf": "2026-12-29T16:29:48.289741252+07:00",
+      "marketDataAsOf": "2026-12-29T20:32:51.995150994+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/MEGA/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -9610,7 +9606,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107515201?symbol=SPALI",
       "financialPublishedAt": "2026-11-10T18:51:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107515201?symbol=SPALI",
@@ -9634,7 +9630,7 @@
         "netProfit": 2881506,
         "fsType": "C"
       },
-      "marketDataAsOf": "2026-12-29T16:29:48.289741252+07:00",
+      "marketDataAsOf": "2026-12-29T20:33:06.995149451+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/SPALI/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -9740,7 +9736,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107940401?symbol=TOA",
       "financialPublishedAt": "2026-11-13T17:56:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107940401?symbol=TOA",
@@ -9764,7 +9760,7 @@
         "netProfit": 2328997,
         "fsType": "C"
       },
-      "marketDataAsOf": "2026-12-29T16:29:48.289741252+07:00",
+      "marketDataAsOf": "2026-12-29T20:33:06.995149451+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/TOA/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -9855,8 +9851,8 @@
           "url": "https://www.settrade.com/th/equities/quote/CK/historical-trading"
         }
       ],
-      "price": 17.3,
-      "marketCap": 29304.42,
+      "price": 17.4,
+      "marketCap": 29473.81,
       "pe": 10.14,
       "pbv": 0.94,
       "evEbitda": 9.95,
@@ -9869,7 +9865,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/108102201?symbol=CK",
       "financialPublishedAt": "2026-11-16T19:43:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/108102201?symbol=CK",
@@ -9895,7 +9891,7 @@
           "2,883,871"
         ]
       },
-      "marketDataAsOf": "2026-12-29T16:30:18.289451624+07:00",
+      "marketDataAsOf": "2026-12-29T20:33:06.995149451+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/CK/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -9991,8 +9987,8 @@
           "url": "https://www.set.or.th/en/market/product/stock/quote/STA/financial-statement/financial-statements-analysis"
         }
       ],
-      "price": 18.75,
-      "marketCap": 28800.0,
+      "price": 18.7,
+      "marketCap": 28723.2,
       "pe": 16.71,
       "pbv": 0.57,
       "evEbitda": null,
@@ -10005,7 +10001,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107523201?symbol=STA",
       "financialPublishedAt": "2026-11-10T18:11:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107523201?symbol=STA",
@@ -10031,7 +10027,7 @@
           "(939,971)"
         ]
       },
-      "marketDataAsOf": "2026-12-29T16:30:18.289451624+07:00",
+      "marketDataAsOf": "2026-12-29T20:33:06.995149451+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/STA/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -10123,8 +10119,8 @@
           "url": "https://www.set.or.th/en/market/product/stock/quote/AMATA/price"
         }
       ],
-      "price": 25,
-      "marketCap": 28750.0,
+      "price": 24.9,
+      "marketCap": 28635.0,
       "pe": 5.33,
       "pbv": 1.05,
       "evEbitda": 8.08,
@@ -10137,7 +10133,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/108078901?symbol=AMATA",
       "financialPublishedAt": "2026-11-16T17:32:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/108078901?symbol=AMATA",
@@ -10163,7 +10159,7 @@
           "2,107,584"
         ]
       },
-      "marketDataAsOf": "2026-12-29T16:30:18.289451624+07:00",
+      "marketDataAsOf": "2026-12-29T20:33:06.995149451+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/AMATA/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -10277,7 +10273,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107951601?symbol=BCH",
       "financialPublishedAt": "2026-11-13T21:52:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107951601?symbol=BCH",
@@ -10301,7 +10297,7 @@
         "netProfit": 1118748,
         "fsType": "C"
       },
-      "marketDataAsOf": "2026-12-29T16:30:33.289238541+07:00",
+      "marketDataAsOf": "2026-12-29T20:33:06.995149451+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/BCH/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -10396,8 +10392,8 @@
           "url": "https://www.set.or.th/en/market/product/stock/quote/BTS/factsheet"
         }
       ],
-      "price": 1.74,
-      "marketCap": 28003.22,
+      "price": 1.73,
+      "marketCap": 27842.28,
       "pe": null,
       "pbv": 0.49,
       "evEbitda": 21.5,
@@ -10410,7 +10406,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107980201?symbol=BTS",
       "financialPublishedAt": "2026-11-13T20:30:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q2 FY2026 / สะสม 6 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107980201?symbol=BTS",
@@ -10436,7 +10432,7 @@
           "(127,204)"
         ]
       },
-      "marketDataAsOf": "2026-12-29T16:30:18.289451624+07:00",
+      "marketDataAsOf": "2026-12-29T20:33:21.995644091+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/BTS/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -10533,8 +10529,8 @@
           "url": "https://ap.listedcompany.com/misc/MDNA/20260813-ap-mdna-2q2026-en.pdf"
         }
       ],
-      "price": 8.36,
-      "marketCap": 26299.72,
+      "price": 8.4,
+      "marketCap": 26425.56,
       "pe": 5.83,
       "pbv": 0.55,
       "evEbitda": null,
@@ -10547,7 +10543,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107674701?symbol=AP",
       "financialPublishedAt": "2026-11-12T12:37:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107674701?symbol=AP",
@@ -10571,7 +10567,7 @@
         "netProfit": 3174179,
         "fsType": "C"
       },
-      "marketDataAsOf": "2026-12-29T16:30:33.289238541+07:00",
+      "marketDataAsOf": "2026-12-29T20:33:21.995644091+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/AP/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -10674,7 +10670,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107807601?symbol=SIRI",
       "financialPublishedAt": "2026-11-13T08:27:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107807601?symbol=SIRI",
@@ -10698,7 +10694,7 @@
         "netProfit": 3127917,
         "fsType": "C"
       },
-      "marketDataAsOf": "2026-12-29T16:30:33.289238541+07:00",
+      "marketDataAsOf": "2026-12-29T20:33:21.995644091+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/SIRI/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -10790,8 +10786,8 @@
           "url": "https://www.sritranggloves.com/en/investor-relations/home"
         }
       ],
-      "price": 8.7,
-      "marketCap": 24927.07,
+      "price": 8.74,
+      "marketCap": 25041.67,
       "pe": 30.86,
       "pbv": 0.62,
       "evEbitda": 11.4,
@@ -10804,7 +10800,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107496201?symbol=STGT",
       "financialPublishedAt": "2026-11-10T17:02:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107496201?symbol=STGT",
@@ -10830,7 +10826,7 @@
           "395,259"
         ]
       },
-      "marketDataAsOf": "2026-12-29T16:30:33.289238541+07:00",
+      "marketDataAsOf": "2026-12-29T20:33:21.995644091+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/STGT/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -10914,8 +10910,8 @@
           "url": "https://www.set.or.th/th/market/product/stock/quote/WHAUP/price"
         }
       ],
-      "price": 6.22,
-      "marketCap": 23791.5,
+      "price": 6.2,
+      "marketCap": 23715.0,
       "pe": 16.5,
       "pbv": 1.66,
       "evEbitda": null,
@@ -10928,7 +10924,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107697901?symbol=WHAUP",
       "financialPublishedAt": "2026-11-12T17:55:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107697901?symbol=WHAUP",
@@ -10954,7 +10950,7 @@
           "852,036"
         ]
       },
-      "marketDataAsOf": "2026-12-29T16:30:33.289238541+07:00",
+      "marketDataAsOf": "2026-12-29T20:33:21.995644091+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/WHAUP/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -11051,8 +11047,8 @@
           "url": "https://www.set.or.th/th/market/news-and-alert/newsdetails?id=105889101&symbol=TASCO"
         }
       ],
-      "price": 14.9,
-      "marketCap": 23517.59,
+      "price": 14.95,
+      "marketCap": 23596.51,
       "pe": 16.41,
       "pbv": 1.6,
       "evEbitda": 10.76,
@@ -11065,7 +11061,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107749301?symbol=TASCO",
       "financialPublishedAt": "2026-11-12T17:43:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107749301?symbol=TASCO",
@@ -11091,7 +11087,7 @@
           "1,024,695"
         ]
       },
-      "marketDataAsOf": "2026-12-29T16:30:48.289197212+07:00",
+      "marketDataAsOf": "2026-12-29T20:33:21.995644091+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/TASCO/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -11183,8 +11179,8 @@
           "url": "https://www.stecongroup.co.th/en/investor-relations/financial-info/financial-highlights"
         }
       ],
-      "price": 15.05,
-      "marketCap": 22862.16,
+      "price": 15.1,
+      "marketCap": 22938.11,
       "pe": 8.77,
       "pbv": 1.08,
       "evEbitda": null,
@@ -11197,7 +11193,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107914901?symbol=STECON",
       "financialPublishedAt": "2026-11-13T17:11:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107914901?symbol=STECON",
@@ -11223,7 +11219,7 @@
           "1,016,869"
         ]
       },
-      "marketDataAsOf": "2026-12-29T16:30:48.289197212+07:00",
+      "marketDataAsOf": "2026-12-29T20:33:36.995769709+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/STECON/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -11330,7 +11326,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107043301?symbol=AEONTS",
       "financialPublishedAt": "2026-10-07T18:21:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q2 FY2027 / สะสม 6 เดือน",
       "latestAvailablePeriodEnd": "2026-08-31",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107043301?symbol=AEONTS",
@@ -11354,7 +11350,7 @@
         "netProfit": 1435371,
         "fsType": "C"
       },
-      "marketDataAsOf": "2026-12-29T16:30:48.289197212+07:00",
+      "marketDataAsOf": "2026-12-29T20:33:36.995769709+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/AEONTS/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -11450,8 +11446,8 @@
           "url": "https://investor.ichitangroup.com/"
         }
       ],
-      "price": 16.45,
-      "marketCap": 21385.0,
+      "price": 16.5,
+      "marketCap": 21450.0,
       "pe": 16.21,
       "pbv": 3.93,
       "evEbitda": null,
@@ -11464,7 +11460,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107700801?symbol=ICHI",
       "financialPublishedAt": "2026-11-12T17:06:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107700801?symbol=ICHI",
@@ -11490,7 +11486,7 @@
           "1,010,718"
         ]
       },
-      "marketDataAsOf": "2026-12-29T16:30:48.289197212+07:00",
+      "marketDataAsOf": "2026-12-29T20:33:36.995769709+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/ICHI/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -11586,8 +11582,8 @@
           "url": "https://www.set.or.th/en/market/product/stock/quote/EA/factsheet"
         }
       ],
-      "price": 2.84,
-      "marketCap": 21092.11,
+      "price": 2.86,
+      "marketCap": 21240.65,
       "pe": null,
       "pbv": 0.61,
       "evEbitda": null,
@@ -11600,7 +11596,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107804201?symbol=EA",
       "financialPublishedAt": "2026-11-13T07:17:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107804201?symbol=EA",
@@ -11624,7 +11620,7 @@
         "netProfit": 556041,
         "fsType": "C"
       },
-      "marketDataAsOf": "2026-12-29T16:30:48.289197212+07:00",
+      "marketDataAsOf": "2026-12-29T20:33:36.995769709+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/EA/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -11720,8 +11716,8 @@
           "url": "https://www.set.or.th/en/market/news-and-alert/newsdetails?id=105916200&symbol=BAM"
         }
       ],
-      "price": 6.38,
-      "marketCap": 20620.43,
+      "price": 6.4,
+      "marketCap": 20685.07,
       "pe": 26.61,
       "pbv": 0.47,
       "evEbitda": null,
@@ -11734,12 +11730,12 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107541401?symbol=BAM",
       "financialPublishedAt": "2026-11-10T20:10:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107541401?symbol=BAM",
-      "financialCheckStatus": "partial",
-      "financialCheckError": "HTTP Error 502: Bad Gateway",
+      "financialCheckStatus": "verified",
+      "financialCheckError": null,
       "researchFinancialPeriod": "1H2026 / Q2 2026",
       "researchPeriodEnd": "2026-06-30",
       "researchNeedsReview": true,
@@ -11750,15 +11746,17 @@
       "financialEps": 0.2,
       "financialMetricsPeriodEnd": "2026-09-30",
       "financialSourceRecord": {
-        "symbol": "BAM",
-        "quarter": "9M",
-        "year": 2026,
-        "beginDate": "2026-01-01T00:00:00+07:00",
-        "endDate": "2026-09-30T00:00:00+07:00",
-        "netProfit": 652234,
-        "fsType": "E"
+        "quarter": 3,
+        "fiscalYear": 2026,
+        "sourceUnit": "พันบาท",
+        "netProfitValues": [
+          "201,496",
+          "183,753",
+          "652,234",
+          "1,694,516"
+        ]
       },
-      "marketDataAsOf": "2026-12-29T16:30:48.289197212+07:00",
+      "marketDataAsOf": "2026-12-29T20:33:36.995769709+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/BAM/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -11865,7 +11863,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107779101?symbol=PRM",
       "financialPublishedAt": "2026-11-12T18:53:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107779101?symbol=PRM",
@@ -11889,7 +11887,7 @@
         "netProfit": 1780852,
         "fsType": "C"
       },
-      "marketDataAsOf": "2026-12-29T16:31:03.289265464+07:00",
+      "marketDataAsOf": "2026-12-29T20:33:36.995769709+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/PRM/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -11999,12 +11997,12 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107337101?symbol=BCPG",
       "financialPublishedAt": "2026-11-04T17:43:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107337101?symbol=BCPG",
-      "financialCheckStatus": "partial",
-      "financialCheckError": "HTTP Error 502: Bad Gateway",
+      "financialCheckStatus": "verified",
+      "financialCheckError": null,
       "researchFinancialPeriod": "1H2026 / Q2 2026",
       "researchPeriodEnd": "2026-06-30",
       "researchNeedsReview": true,
@@ -12015,15 +12013,17 @@
       "financialEps": 0.69,
       "financialMetricsPeriodEnd": "2026-09-30",
       "financialSourceRecord": {
-        "symbol": "BCPG",
-        "quarter": "9M",
-        "year": 2026,
-        "beginDate": "2026-01-01T00:00:00+07:00",
-        "endDate": "2026-09-30T00:00:00+07:00",
-        "netProfit": 2076836,
-        "fsType": "C"
+        "quarter": 3,
+        "fiscalYear": 2026,
+        "sourceUnit": "พันบาท",
+        "netProfitValues": [
+          "1,199,895",
+          "626,642",
+          "2,076,836",
+          "128,203"
+        ]
       },
-      "marketDataAsOf": "2026-12-29T16:31:03.289265464+07:00",
+      "marketDataAsOf": "2026-12-29T20:33:51.995705096+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/BCPG/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -12119,8 +12119,8 @@
           "url": "https://investor.mkrestaurant.com/"
         }
       ],
-      "price": 20.7,
-      "marketCap": 19062.18,
+      "price": 20.8,
+      "marketCap": 19154.26,
       "pe": 26.28,
       "pbv": 1.47,
       "evEbitda": null,
@@ -12133,12 +12133,12 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107699601?symbol=M",
       "financialPublishedAt": "2026-11-12T17:07:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107699601?symbol=M",
-      "financialCheckStatus": "partial",
-      "financialCheckError": "HTTP Error 502: Bad Gateway",
+      "financialCheckStatus": "verified",
+      "financialCheckError": null,
       "researchFinancialPeriod": "1H2026 / Q2 2026",
       "researchPeriodEnd": "2026-06-30",
       "researchNeedsReview": true,
@@ -12149,15 +12149,17 @@
       "financialEps": 0.67,
       "financialMetricsPeriodEnd": "2026-09-30",
       "financialSourceRecord": {
-        "symbol": "M",
-        "quarter": "9M",
-        "year": 2026,
-        "beginDate": "2026-01-01T00:00:00+07:00",
-        "endDate": "2026-09-30T00:00:00+07:00",
-        "netProfit": 605761,
-        "fsType": "C"
+        "quarter": 3,
+        "fiscalYear": 2026,
+        "sourceUnit": "พันบาท",
+        "netProfitValues": [
+          "221,085",
+          "226,185",
+          "605,761",
+          "735,363"
+        ]
       },
-      "marketDataAsOf": "2026-12-29T16:31:03.289265464+07:00",
+      "marketDataAsOf": "2026-12-29T20:33:51.995705096+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/M/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -12235,7 +12237,7 @@
       "moatStatus": "มีบางส่วน",
       "moatReason": "การเข้าถึงสื่อการขนส่งสาธารณะ ระบบนิเวศของ BTS จุดเชื่อมต่อข้อมูล/การชำระเงินของ Rabbit และสินค้าคงคลังนอกบ้านทั่วประเทศ สร้างความได้เปรียบในขนาดและการจัดจำหน่าย แม้ว่าการโฆษณาจะยังคงเป็นวัฏจักรก็ตาม",
       "industryComparison": "เปรียบเทียบกับกลุ่มคู่แข่งที่เกี่ยวข้องโดยใช้การเติบโต อัตรากำไร ROE/ROIC เลเวอเรจ การแปลงเงินสด และการประเมินมูลค่า",
-      "updateStatus": "Verification Pending",
+      "updateStatus": "Research Needs Update",
       "marketDataUpdated": "2026-12-29",
       "financialDataUpdated": "Q2 FY2026 / สะสม 6 เดือน",
       "researchReviewed": "2026-11-03",
@@ -12256,7 +12258,7 @@
       "price": 0.88,
       "marketCap": 18569.13,
       "pe": null,
-      "pbv": 0.5,
+      "pbv": 0.49,
       "evEbitda": null,
       "priorPeriodNpat": 6e-06,
       "quarterPriorNpat": 4e-06,
@@ -12267,12 +12269,12 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107818101?symbol=VGI",
       "financialPublishedAt": "2026-11-13T08:34:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T04:29:24+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q2 FY2026 / สะสม 6 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107818101?symbol=VGI",
-      "financialCheckStatus": "failed",
-      "financialCheckError": "HTTP Error 502: Bad Gateway",
+      "financialCheckStatus": "verified",
+      "financialCheckError": null,
       "researchFinancialPeriod": "Q1 FY2027",
       "researchPeriodEnd": "2026-06-30",
       "researchNeedsReview": true,
@@ -12293,12 +12295,12 @@
           "0.006"
         ]
       },
-      "marketDataAsOf": "2026-12-29T15:57:16+07:00",
-      "marketDataProvider": "Yahoo Finance (.BK) secondary fallback",
-      "marketSourceUrl": "https://finance.yahoo.com/quote/VGI.BK/",
+      "marketDataAsOf": "2026-12-29T20:33:51.995705096+07:00",
+      "marketDataProvider": "SET / Settrade",
+      "marketSourceUrl": "https://www.settrade.com/th/equities/quote/VGI/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
-      "valuationRatiosAsOf": "2026-12-25T00:00:00+07:00",
-      "valuationFinancialPeriodEnd": null,
+      "valuationRatiosAsOf": "2026-12-28T00:00:00+07:00",
+      "valuationFinancialPeriodEnd": "2026-09-30",
       "businessProfile": {
         "companyName": "บริษัท วีจีไอ จำกัด (มหาชน)",
         "overview": "กลุ่มสื่อโฆษณา บริการดิจิทัล และการจัดจำหน่ายสินค้า",
@@ -12374,7 +12376,7 @@
       "moatStatus": "มีบางส่วน",
       "moatReason": "เครือข่ายโรงพยาบาลทางภูมิศาสตร์ในกรุงเทพตะวันออก/EEC ระดับประกันสังคม เครือข่ายแพทย์ และศูนย์เฉพาะทางสร้างข้อได้เปรียบด้านความหนาแน่นในท้องถิ่น แต่อำนาจของแบรนด์ระดับพรีเมียมยังต่ำกว่าโรงพยาบาลเอกชนชั้นนำ",
       "industryComparison": "เปรียบเทียบกับกลุ่มคู่แข่งที่เกี่ยวข้องโดยใช้การเติบโต อัตรากำไร ROE/ROIC เลเวอเรจ การแปลงเงินสด และการประเมินมูลค่า",
-      "updateStatus": "Verification Pending",
+      "updateStatus": "Research Needs Update",
       "marketDataUpdated": "2026-12-29",
       "financialDataUpdated": "Q3 FY2026 / สะสม 9 เดือน",
       "researchReviewed": "2026-11-03",
@@ -12392,10 +12394,10 @@
           "url": "https://investor.chularat.com/"
         }
       ],
-      "price": 1.64,
-      "marketCap": 18040.0,
-      "pe": 17.47,
-      "pbv": 2.27,
+      "price": 1.63,
+      "marketCap": 17930.0,
+      "pe": 17.15,
+      "pbv": 2.23,
       "evEbitda": null,
       "priorPeriodNpat": 705.119,
       "quarterPriorNpat": 272.14,
@@ -12406,12 +12408,12 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107760801?symbol=CHG",
       "financialPublishedAt": "2026-11-13T08:00:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T04:29:24+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107760801?symbol=CHG",
-      "financialCheckStatus": "failed",
-      "financialCheckError": "HTTP Error 502: Bad Gateway",
+      "financialCheckStatus": "verified",
+      "financialCheckError": null,
       "researchFinancialPeriod": "1H2026 / Q2 2026",
       "researchPeriodEnd": "2026-06-30",
       "researchNeedsReview": true,
@@ -12432,12 +12434,12 @@
           "705,119"
         ]
       },
-      "marketDataAsOf": "2026-12-29T15:57:24+07:00",
-      "marketDataProvider": "Yahoo Finance (.BK) secondary fallback",
-      "marketSourceUrl": "https://finance.yahoo.com/quote/CHG.BK/",
+      "marketDataAsOf": "2026-12-29T20:33:51.995705096+07:00",
+      "marketDataProvider": "SET / Settrade",
+      "marketSourceUrl": "https://www.settrade.com/th/equities/quote/CHG/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
-      "valuationRatiosAsOf": "2026-12-25T00:00:00+07:00",
-      "valuationFinancialPeriodEnd": null,
+      "valuationRatiosAsOf": "2026-12-28T00:00:00+07:00",
+      "valuationFinancialPeriodEnd": "2026-09-30",
       "businessProfile": {
         "companyName": "บริษัท โรงพยาบาลจุฬารัตน์ จำกัด (มหาชน)",
         "overview": "เครือโรงพยาบาลจุฬารัตน์ ให้บริการตรวจและรักษาในพื้นที่กรุงเทพฯ รอบนอกและต่างจังหวัด",
@@ -12510,7 +12512,7 @@
       "moatStatus": "มี",
       "moatReason": "ความไว้วางใจในแบรนด์ เครือข่ายสาขาทั่วประเทศ การจัดการสินค้าคงคลัง/ความเสี่ยงด้านราคา ขนาดการจัดหา และระบบนิเวศของลูกค้าเกี่ยวกับผลิตภัณฑ์ทองคำ ก่อให้เกิดอุปสรรคที่มีความหมาย",
       "industryComparison": "เปรียบเทียบกับกลุ่มคู่แข่งที่เกี่ยวข้องโดยใช้การเติบโต อัตรากำไร ROE/ROIC เลเวอเรจ การแปลงเงินสด และการประเมินมูลค่า",
-      "updateStatus": "Verification Pending",
+      "updateStatus": "Research Needs Update",
       "marketDataUpdated": "2026-12-29",
       "financialDataUpdated": "Q3 FY2026 / สะสม 9 เดือน",
       "researchReviewed": "2026-11-03",
@@ -12542,12 +12544,12 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107707101?symbol=AURA",
       "financialPublishedAt": "2026-11-12T18:21:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T04:29:24+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107707101?symbol=AURA",
-      "financialCheckStatus": "failed",
-      "financialCheckError": "HTTP Error 502: Bad Gateway",
+      "financialCheckStatus": "verified",
+      "financialCheckError": null,
       "researchFinancialPeriod": "1H2026 / Q2 2026",
       "researchPeriodEnd": "2026-06-30",
       "researchNeedsReview": true,
@@ -12566,12 +12568,12 @@
         "netProfit": 1267978,
         "fsType": "C"
       },
-      "marketDataAsOf": "2026-12-29T15:43:24+07:00",
-      "marketDataProvider": "Yahoo Finance (.BK) secondary fallback",
-      "marketSourceUrl": "https://finance.yahoo.com/quote/AURA.BK/",
+      "marketDataAsOf": "2026-12-29T20:33:51.995705096+07:00",
+      "marketDataProvider": "SET / Settrade",
+      "marketSourceUrl": "https://www.settrade.com/th/equities/quote/AURA/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
-      "valuationRatiosAsOf": "2026-12-25T00:00:00+07:00",
-      "valuationFinancialPeriodEnd": null,
+      "valuationRatiosAsOf": "2026-12-28T00:00:00+07:00",
+      "valuationFinancialPeriodEnd": "2026-09-30",
       "businessProfile": {
         "companyName": "บริษัท ออโรร่า ดีไซน์ จำกัด (มหาชน)",
         "overview": "ค้าปลีกทองรูปพรรณ เครื่องประดับเพชรและอัญมณี รวมถึงบริการเกี่ยวเนื่อง",
@@ -12645,7 +12647,7 @@
       "moatStatus": "มีบางส่วน",
       "moatReason": "สถานที่ตั้งของโรงแรมชั้นนำ แพลตฟอร์มการดำเนินงาน และพอร์ตโฟลิโอหลายส่วน รวมถึง HOP INN สร้างความได้เปรียบ แต่เศรษฐศาสตร์โรงแรมยังคงมีการใช้เงินทุนสูงและเป็นวัฏจักร",
       "industryComparison": "เปรียบเทียบกับกลุ่มคู่แข่งที่เกี่ยวข้องโดยใช้การเติบโต อัตรากำไร ROE/ROIC เลเวอเรจ การแปลงเงินสด และการประเมินมูลค่า",
-      "updateStatus": "Verification Pending",
+      "updateStatus": "Research Needs Update",
       "marketDataUpdated": "2026-12-29",
       "financialDataUpdated": "Q3 FY2026 / สะสม 9 เดือน",
       "researchReviewed": "2026-11-03",
@@ -12663,10 +12665,10 @@
           "url": "https://www.theerawan.com/en/investor-relations"
         }
       ],
-      "price": 3.16,
-      "marketCap": 15442.7,
-      "pe": 15.45,
-      "pbv": 1.67,
+      "price": 3.14,
+      "marketCap": 15344.96,
+      "pe": 15.06,
+      "pbv": 1.62,
       "evEbitda": null,
       "priorPeriodNpat": 464.991,
       "quarterPriorNpat": 56.6,
@@ -12677,12 +12679,12 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107715401?symbol=ERW",
       "financialPublishedAt": "2026-11-12T17:12:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T04:29:24+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107715401?symbol=ERW",
-      "financialCheckStatus": "failed",
-      "financialCheckError": "HTTP Error 502: Bad Gateway",
+      "financialCheckStatus": "verified",
+      "financialCheckError": null,
       "researchFinancialPeriod": "1H2026 / Q2 2026",
       "researchPeriodEnd": "2026-06-30",
       "researchNeedsReview": true,
@@ -12703,12 +12705,12 @@
           "464,991"
         ]
       },
-      "marketDataAsOf": "2026-12-29T15:57:30+07:00",
-      "marketDataProvider": "Yahoo Finance (.BK) secondary fallback",
-      "marketSourceUrl": "https://finance.yahoo.com/quote/ERW.BK/",
+      "marketDataAsOf": "2026-12-29T20:33:51.995705096+07:00",
+      "marketDataProvider": "SET / Settrade",
+      "marketSourceUrl": "https://www.settrade.com/th/equities/quote/ERW/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
-      "valuationRatiosAsOf": "2026-12-25T00:00:00+07:00",
-      "valuationFinancialPeriodEnd": null,
+      "valuationRatiosAsOf": "2026-12-28T00:00:00+07:00",
+      "valuationFinancialPeriodEnd": "2026-09-30",
       "businessProfile": {
         "companyName": "บริษัท ดิ เอราวัณ กรุ๊ป จำกัด (มหาชน)",
         "overview": "พัฒนา ลงทุน และดำเนินโรงแรม พร้อมพื้นที่ให้เช่าและบริการบริหารอาคาร",
@@ -12780,7 +12782,7 @@
       "moatStatus": "มี",
       "moatReason": "ความหนาแน่นของวิทยาเขตเดียว เครือข่ายแพทย์ผู้เชี่ยวชาญที่แข็งแกร่ง ชื่อเสียงระดับอุดมศึกษา/การดูแลที่ซับซ้อน และความสามารถของผู้ป่วยในระดับนานาชาติ ช่วยสร้างแบรนด์ท้องถิ่นที่มีความหมายและความได้เปรียบในการอ้างอิง",
       "industryComparison": "เปรียบเทียบกับกลุ่มคู่แข่งที่เกี่ยวข้องในเรื่องการเติบโต อัตรากำไร ROE/ROIC เลเวอเรจ การแปลงเงินสด และการประเมินมูลค่า",
-      "updateStatus": "Verification Pending",
+      "updateStatus": "Research Needs Update",
       "marketDataUpdated": "2026-12-29",
       "financialDataUpdated": "Q3 FY2026 / สะสม 9 เดือน",
       "researchReviewed": "2026-11-03",
@@ -12798,10 +12800,10 @@
           "url": "https://investor.praram9.com/"
         }
       ],
-      "price": 19.25,
-      "marketCap": 15136.27,
-      "pe": 18.36,
-      "pbv": 2.48,
+      "price": 19.4,
+      "marketCap": 15254.22,
+      "pe": 18.31,
+      "pbv": 2.47,
       "evEbitda": null,
       "priorPeriodNpat": 605.787,
       "quarterPriorNpat": 223.339,
@@ -12812,12 +12814,12 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107510801?symbol=PR9",
       "financialPublishedAt": "2026-11-11T08:09:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T04:29:24+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107510801?symbol=PR9",
-      "financialCheckStatus": "failed",
-      "financialCheckError": "HTTP Error 502: Bad Gateway",
+      "financialCheckStatus": "verified",
+      "financialCheckError": null,
       "researchFinancialPeriod": "1H2026 / Q2 2026",
       "researchPeriodEnd": "2026-06-30",
       "researchNeedsReview": true,
@@ -12838,12 +12840,12 @@
           "605,787"
         ]
       },
-      "marketDataAsOf": "2026-12-29T15:57:10+07:00",
-      "marketDataProvider": "Yahoo Finance (.BK) secondary fallback",
-      "marketSourceUrl": "https://finance.yahoo.com/quote/PR9.BK/",
+      "marketDataAsOf": "2026-12-29T20:34:06.995452064+07:00",
+      "marketDataProvider": "SET / Settrade",
+      "marketSourceUrl": "https://www.settrade.com/th/equities/quote/PR9/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
-      "valuationRatiosAsOf": "2026-12-25T00:00:00+07:00",
-      "valuationFinancialPeriodEnd": null,
+      "valuationRatiosAsOf": "2026-12-28T00:00:00+07:00",
+      "valuationFinancialPeriodEnd": "2026-09-30",
       "businessProfile": {
         "companyName": "บริษัท โรงพยาบาลพระรามเก้า จำกัด (มหาชน)",
         "overview": "ดำเนินโรงพยาบาลพระรามเก้า ให้บริการตรวจและรักษาทั้งผู้ป่วยนอกและผู้ป่วยใน",
@@ -12915,7 +12917,7 @@
       "moatStatus": "มีบางส่วน",
       "moatReason": "ประวัติการดำเนินงานที่ยาวนาน ธนาคารที่ดิน แบรนด์ที่พักอาศัย และสัดส่วนการถือหุ้นอันมีค่าในสินทรัพย์ด้านอสังหาริมทรัพย์/การบริการที่เกี่ยวข้อง สนับสนุนมูลค่าทรัพย์สิน แต่คูน้ำที่มีการพัฒนาอยู่ในระดับปานกลางและการเติบโตจะเติบโตเต็มที่",
       "industryComparison": "เปรียบเทียบกับกลุ่มคู่แข่งที่เกี่ยวข้องในเรื่องการเติบโต อัตรากำไร ROE/ROIC เลเวอเรจ การแปลงเงินสด และการประเมินมูลค่า",
-      "updateStatus": "Verification Pending",
+      "updateStatus": "Research Needs Update",
       "marketDataUpdated": "2026-12-29",
       "financialDataUpdated": "Q3 FY2026 / สะสม 9 เดือน",
       "researchReviewed": "2026-11-03",
@@ -12934,7 +12936,7 @@
         }
       ],
       "price": 1.3,
-      "marketCap": 13928.69,
+      "marketCap": 13928.7,
       "pe": 7.93,
       "pbv": 0.46,
       "evEbitda": null,
@@ -12947,12 +12949,12 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107444001?symbol=QH",
       "financialPublishedAt": "2026-11-09T19:52:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T04:29:24+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107444001?symbol=QH",
-      "financialCheckStatus": "failed",
-      "financialCheckError": "HTTP Error 502: Bad Gateway",
+      "financialCheckStatus": "verified",
+      "financialCheckError": null,
       "researchFinancialPeriod": "1H2026 / Q2 2026",
       "researchPeriodEnd": "2026-06-30",
       "researchNeedsReview": true,
@@ -12973,12 +12975,12 @@
           "1,216,610"
         ]
       },
-      "marketDataAsOf": "2026-12-29T15:57:26+07:00",
-      "marketDataProvider": "Yahoo Finance (.BK) secondary fallback",
-      "marketSourceUrl": "https://finance.yahoo.com/quote/QH.BK/",
+      "marketDataAsOf": "2026-12-29T20:34:06.995452064+07:00",
+      "marketDataProvider": "SET / Settrade",
+      "marketSourceUrl": "https://www.settrade.com/th/equities/quote/QH/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
-      "valuationRatiosAsOf": "2026-12-25T00:00:00+07:00",
-      "valuationFinancialPeriodEnd": null,
+      "valuationRatiosAsOf": "2026-12-28T00:00:00+07:00",
+      "valuationFinancialPeriodEnd": "2026-09-30",
       "businessProfile": {
         "companyName": "บริษัท ควอลิตี้เฮ้าส์ จำกัด (มหาชน)",
         "overview": "พัฒนาและขายที่อยู่อาศัย พร้อมลงทุนในกิจการที่เกี่ยวข้อง",
@@ -13051,7 +13053,7 @@
       "moatStatus": "มี",
       "moatReason": "แพลตฟอร์มการรวบรวมขนาดใหญ่ โครงสร้างพื้นฐานด้านกฎหมาย/การกู้คืน ข้อมูล/การวิเคราะห์ ประสบการณ์การซื้อหนี้ และการเข้าถึงเงินทุน จะสร้างอุปสรรคขนาดที่มีความหมาย",
       "industryComparison": "เปรียบเทียบกับกลุ่มคู่แข่งที่เกี่ยวข้องในเรื่องการเติบโต อัตรากำไร ROE/ROIC เลเวอเรจ การแปลงเงินสด และการประเมินมูลค่า",
-      "updateStatus": "Verification Pending",
+      "updateStatus": "Research Needs Update",
       "marketDataUpdated": "2026-12-29",
       "financialDataUpdated": "Q3 FY2026 / สะสม 9 เดือน",
       "researchReviewed": "2026-11-03",
@@ -13069,9 +13071,9 @@
           "url": "https://www.set.or.th/en/market/product/stock/quote/JMT/factsheet"
         }
       ],
-      "price": 9.16,
-      "marketCap": 13371.21,
-      "pe": 14.32,
+      "price": 9.22,
+      "marketCap": 13458.8,
+      "pe": 14.17,
       "pbv": 0.5,
       "evEbitda": null,
       "priorPeriodNpat": 807.838,
@@ -13083,12 +13085,12 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107539001?symbol=JMT",
       "financialPublishedAt": "2026-11-10T19:45:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T04:29:24+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107539001?symbol=JMT",
-      "financialCheckStatus": "failed",
-      "financialCheckError": "HTTP Error 502: Bad Gateway",
+      "financialCheckStatus": "verified",
+      "financialCheckError": null,
       "researchFinancialPeriod": "1H2026 / Q2 2026",
       "researchPeriodEnd": "2026-06-30",
       "researchNeedsReview": true,
@@ -13109,12 +13111,12 @@
           "807,838"
         ]
       },
-      "marketDataAsOf": "2026-12-29T15:55:35+07:00",
-      "marketDataProvider": "Yahoo Finance (.BK) secondary fallback",
-      "marketSourceUrl": "https://finance.yahoo.com/quote/JMT.BK/",
+      "marketDataAsOf": "2026-12-29T20:34:06.995452064+07:00",
+      "marketDataProvider": "SET / Settrade",
+      "marketSourceUrl": "https://www.settrade.com/th/equities/quote/JMT/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
-      "valuationRatiosAsOf": "2026-12-25T00:00:00+07:00",
-      "valuationFinancialPeriodEnd": null,
+      "valuationRatiosAsOf": "2026-12-28T00:00:00+07:00",
+      "valuationFinancialPeriodEnd": "2026-09-30",
       "businessProfile": {
         "companyName": "บริษัท เจ เอ็ม ที เน็ทเวอร์ค เซอร์วิสเซ็ส จำกัด (มหาชน)",
         "overview": "รับจ้างติดตามหนี้ ซื้อหนี้ด้อยคุณภาพมาบริหาร และมีธุรกิจประกันที่เกี่ยวข้อง",
@@ -13191,7 +13193,7 @@
       "moatStatus": "มีบางส่วน",
       "moatReason": "การเป็นเจ้าของระบบนิเวศในการค้าปลีกบนมือถือ การจัดการหนี้ การเงิน และการพาณิชย์ทำให้เกิดทางเลือกในการถือครองข้ามสาย/เครือข่าย แต่ความซับซ้อนและการใช้ประโยชน์ลดความทนทาน",
       "industryComparison": "เปรียบเทียบกับกลุ่มคู่แข่งที่เกี่ยวข้องในเรื่องการเติบโต อัตรากำไร ROE/ROIC เลเวอเรจ การแปลงเงินสด และการประเมินมูลค่า",
-      "updateStatus": "Verification Pending",
+      "updateStatus": "Research Needs Update",
       "marketDataUpdated": "2026-12-29",
       "financialDataUpdated": "Q3 FY2026 / สะสม 9 เดือน",
       "researchReviewed": "2026-11-03",
@@ -13209,10 +13211,10 @@
           "url": "https://www.set.or.th/th/market/product/stock/quote/JMART/factsheet"
         }
       ],
-      "price": 8.94,
-      "marketCap": 13087.92,
-      "pe": 182.51,
-      "pbv": 0.71,
+      "price": 8.92,
+      "marketCap": 13058.63,
+      "pe": 180.46,
+      "pbv": 0.7,
       "evEbitda": null,
       "priorPeriodNpat": 333.838,
       "quarterPriorNpat": 82.548,
@@ -13223,12 +13225,12 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107546701?symbol=JMART",
       "financialPublishedAt": "2026-11-10T22:24:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T04:29:24+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107546701?symbol=JMART",
-      "financialCheckStatus": "failed",
-      "financialCheckError": "HTTP Error 502: Bad Gateway",
+      "financialCheckStatus": "verified",
+      "financialCheckError": null,
       "researchFinancialPeriod": "1H2026 / Q2 2026",
       "researchPeriodEnd": "2026-06-30",
       "researchNeedsReview": true,
@@ -13249,12 +13251,12 @@
           "333,838"
         ]
       },
-      "marketDataAsOf": "2026-12-29T15:55:17+07:00",
-      "marketDataProvider": "Yahoo Finance (.BK) secondary fallback",
-      "marketSourceUrl": "https://finance.yahoo.com/quote/JMART.BK/",
+      "marketDataAsOf": "2026-12-29T20:34:06.995452064+07:00",
+      "marketDataProvider": "SET / Settrade",
+      "marketSourceUrl": "https://www.settrade.com/th/equities/quote/JMART/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
-      "valuationRatiosAsOf": "2026-12-25T00:00:00+07:00",
-      "valuationFinancialPeriodEnd": null,
+      "valuationRatiosAsOf": "2026-12-28T00:00:00+07:00",
+      "valuationFinancialPeriodEnd": "2026-09-30",
       "businessProfile": {
         "companyName": "บริษัท เจมาร์ท กรุ๊ป โฮลดิ้งส์ จำกัด (มหาชน)",
         "overview": "บริษัทแม่ที่ลงทุนในธุรกิจหลายประเภท โดยมีธุรกิจแกนเป็นการจำหน่ายมือถือและอุปกรณ์",
@@ -13360,7 +13362,7 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107656301?symbol=GFPT",
       "financialPublishedAt": "2026-11-12T12:38:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107656301?symbol=GFPT",
@@ -13386,7 +13388,7 @@
           "1,995,977"
         ]
       },
-      "marketDataAsOf": "2026-12-29T16:31:33.289344537+07:00",
+      "marketDataAsOf": "2026-12-29T20:34:06.995452064+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/GFPT/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -13464,7 +13466,7 @@
       "moatStatus": "มีบางส่วน",
       "moatReason": "เครือข่ายสถานีทั่วประเทศขนาดใหญ่ Max Card/ระบบนิเวศของลูกค้า ขนาดการกระจายสินค้า/ลอจิสติกส์ และการขายข้ามสายที่ไม่ใช่น้ำมันสร้างความหนาแน่น/ข้อได้เปรียบของเครือข่าย แต่อัตรากำไรเชื้อเพลิงได้รับการควบคุม/แข่งขันได้ และความเข้มข้นของเงินทุนอยู่ในระดับสูง",
       "industryComparison": "เปรียบเทียบกับกลุ่มคู่แข่งที่เกี่ยวข้องในเรื่องการเติบโต อัตรากำไร ROE/ROIC เลเวอเรจ การแปลงเงินสด และการประเมินมูลค่า",
-      "updateStatus": "Verification Pending",
+      "updateStatus": "Research Needs Update",
       "marketDataUpdated": "2026-12-29",
       "financialDataUpdated": "Q3 FY2026 / สะสม 9 เดือน",
       "researchReviewed": "2026-11-03",
@@ -13484,7 +13486,7 @@
       ],
       "price": 6.86,
       "marketCap": 11456.2,
-      "pe": 48.12,
+      "pe": 47.84,
       "pbv": 1.22,
       "evEbitda": null,
       "priorPeriodNpat": 707.153,
@@ -13496,12 +13498,12 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107757801?symbol=PTG",
       "financialPublishedAt": "2026-11-12T19:39:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T04:29:24+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107757801?symbol=PTG",
-      "financialCheckStatus": "failed",
-      "financialCheckError": "HTTP Error 502: Bad Gateway",
+      "financialCheckStatus": "verified",
+      "financialCheckError": null,
       "researchFinancialPeriod": "1H2026 / Q2 2026",
       "researchPeriodEnd": "2026-06-30",
       "researchNeedsReview": true,
@@ -13522,12 +13524,12 @@
           "707,153"
         ]
       },
-      "marketDataAsOf": "2026-12-29T15:57:02+07:00",
-      "marketDataProvider": "Yahoo Finance (.BK) secondary fallback",
-      "marketSourceUrl": "https://finance.yahoo.com/quote/PTG.BK/",
+      "marketDataAsOf": "2026-12-29T20:34:06.995452064+07:00",
+      "marketDataProvider": "SET / Settrade",
+      "marketSourceUrl": "https://www.settrade.com/th/equities/quote/PTG/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
-      "valuationRatiosAsOf": "2026-12-25T00:00:00+07:00",
-      "valuationFinancialPeriodEnd": null,
+      "valuationRatiosAsOf": "2026-12-28T00:00:00+07:00",
+      "valuationFinancialPeriodEnd": "2026-09-30",
       "businessProfile": {
         "companyName": "บริษัท พีทีจี เอ็นเนอยี จำกัด (มหาชน)",
         "overview": "กลุ่มจำหน่ายน้ำมันและก๊าซ พร้อมร้านอาหาร เครื่องดื่ม บริการรถยนต์และกิจการเกี่ยวข้อง",
@@ -13621,8 +13623,8 @@
           "url": "https://www.set.or.th/en/market/product/stock/quote/DOHOME/price"
         }
       ],
-      "price": 3.14,
-      "marketCap": 11048.43,
+      "price": 3.12,
+      "marketCap": 10978.05,
       "pe": 14.34,
       "pbv": 0.78,
       "evEbitda": 12.18,
@@ -13635,12 +13637,12 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107454901?symbol=DOHOME",
       "financialPublishedAt": "2026-11-09T18:48:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107454901?symbol=DOHOME",
-      "financialCheckStatus": "partial",
-      "financialCheckError": "HTTP Error 503: Service Temporarily Unavailable",
+      "financialCheckStatus": "verified",
+      "financialCheckError": null,
       "researchFinancialPeriod": "1H2026 / Q2 2026",
       "researchPeriodEnd": "2026-06-30",
       "researchNeedsReview": true,
@@ -13651,15 +13653,17 @@
       "financialEps": 0.19,
       "financialMetricsPeriodEnd": "2026-09-30",
       "financialSourceRecord": {
-        "symbol": "DOHOME",
-        "quarter": "9M",
-        "year": 2026,
-        "beginDate": "2026-01-01T00:00:00+07:00",
-        "endDate": "2026-09-30T00:00:00+07:00",
-        "netProfit": 668542,
-        "fsType": "C"
+        "quarter": 3,
+        "fiscalYear": 2026,
+        "sourceUnit": "พันบาท",
+        "netProfitValues": [
+          "112,430",
+          "102,055",
+          "668,542",
+          "504,313"
+        ]
       },
-      "marketDataAsOf": "2026-12-29T16:31:33.289344537+07:00",
+      "marketDataAsOf": "2026-12-29T20:34:21.996009399+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/DOHOME/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
@@ -13737,7 +13741,7 @@
       "moatStatus": "มี",
       "moatReason": "การวางตำแหน่งคุณค่าไลฟ์สไตล์ที่โดดเด่น การจัดวางสินค้าที่รวดเร็ว ขนาดการจัดหา การจดจำแบรนด์ และเครือข่ายร้านค้าที่ขยายตัวอย่างรวดเร็ว ทำให้เกิดคูเมืองค้าปลีกที่มีความหมายในช่องที่กระจัดกระจาย",
       "industryComparison": "เปรียบเทียบกับกลุ่มคู่แข่งที่เกี่ยวข้องในเรื่องการเติบโต อัตรากำไร ROE/ROIC เลเวอเรจ การแปลงเงินสด และการประเมินมูลค่า",
-      "updateStatus": "Verification Pending",
+      "updateStatus": "Research Needs Update",
       "marketDataUpdated": "2026-12-29",
       "financialDataUpdated": "Q3 FY2026 / สะสม 9 เดือน",
       "researchReviewed": "2026-11-03",
@@ -13755,10 +13759,10 @@
           "url": "https://www.set.or.th/en/market/product/stock/quote/MOSHI/factsheet"
         }
       ],
-      "price": 32.3,
-      "marketCap": 10659.0,
-      "pe": 14.46,
-      "pbv": 4.13,
+      "price": 32.1,
+      "marketCap": 10593.0,
+      "pe": 14.33,
+      "pbv": 4.09,
       "evEbitda": 9.5,
       "priorPeriodNpat": 427.64714000000004,
       "quarterPriorNpat": 137.22822,
@@ -13769,12 +13773,12 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107715901?symbol=MOSHI",
       "financialPublishedAt": "2026-11-12T17:34:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T04:29:24+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107715901?symbol=MOSHI",
-      "financialCheckStatus": "failed",
-      "financialCheckError": "HTTP Error 503: Service Temporarily Unavailable",
+      "financialCheckStatus": "verified",
+      "financialCheckError": null,
       "researchFinancialPeriod": "1H2026 / Q2 2026",
       "researchPeriodEnd": "2026-06-30",
       "researchNeedsReview": true,
@@ -13793,12 +13797,12 @@
         "netProfit": 505900.68,
         "fsType": "U"
       },
-      "marketDataAsOf": "2026-12-29T15:52:00+07:00",
-      "marketDataProvider": "Yahoo Finance (.BK) secondary fallback",
-      "marketSourceUrl": "https://finance.yahoo.com/quote/MOSHI.BK/",
+      "marketDataAsOf": "2026-12-29T20:34:21.996009399+07:00",
+      "marketDataProvider": "SET / Settrade",
+      "marketSourceUrl": "https://www.settrade.com/th/equities/quote/MOSHI/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
-      "valuationRatiosAsOf": "2026-12-25T00:00:00+07:00",
-      "valuationFinancialPeriodEnd": null,
+      "valuationRatiosAsOf": "2026-12-28T00:00:00+07:00",
+      "valuationFinancialPeriodEnd": "2026-09-30",
       "businessProfile": {
         "companyName": "บริษัท โมชิ โมชิ รีเทล คอร์ปอเรชั่น จำกัด (มหาชน)",
         "overview": "ร้านค้าปลีกสินค้าไลฟ์สไตล์และของใช้ประจำวันภายใต้ชื่อ Moshi Moshi",
@@ -13867,7 +13871,7 @@
       "moatStatus": "มี",
       "moatReason": "สิทธิ์ในการดำเนินงานวงโคจร/ดาวเทียม ใบอนุญาตคลื่นความถี่/โทรคมนาคม ความสัมพันธ์กับลูกค้าที่ยาวนาน โครงสร้างพื้นฐานทางเทคนิค และการสนับสนุนเชิงกลยุทธ์ของอ่าวเปอร์เซีย ก่อให้เกิดอุปสรรคด้านกฎระเบียบและเงินทุนในระดับสูง",
       "industryComparison": "เปรียบเทียบกับกลุ่มคู่แข่งที่เกี่ยวข้องในเรื่องการเติบโต อัตรากำไร ROE/ROIC เลเวอเรจ การแปลงเงินสด และการประเมินมูลค่า",
-      "updateStatus": "Verification Pending",
+      "updateStatus": "Research Needs Update",
       "marketDataUpdated": "2026-12-29",
       "financialDataUpdated": "Q3 FY2026 / สะสม 9 เดือน",
       "researchReviewed": "2026-11-03",
@@ -13885,10 +13889,10 @@
           "url": "https://www.set.or.th/th/market/product/stock/quote/GST/factsheet"
         }
       ],
-      "price": 8.62,
-      "marketCap": 9448.39,
-      "pe": 15.3,
-      "pbv": 0.9,
+      "price": 8.68,
+      "marketCap": 9514.16,
+      "pe": 15.23,
+      "pbv": 0.89,
       "evEbitda": null,
       "priorPeriodNpat": -88.748,
       "quarterPriorNpat": -0.885,
@@ -13899,12 +13903,12 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107356801?symbol=GST",
       "financialPublishedAt": "2026-11-05T17:05:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T04:29:24+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107356801?symbol=GST",
-      "financialCheckStatus": "failed",
-      "financialCheckError": "HTTP Error 503: Service Temporarily Unavailable",
+      "financialCheckStatus": "verified",
+      "financialCheckError": null,
       "researchFinancialPeriod": "1H2026 / Q2 2026",
       "researchPeriodEnd": "2026-06-30",
       "researchNeedsReview": true,
@@ -13925,12 +13929,12 @@
           "(88,748)"
         ]
       },
-      "marketDataAsOf": "2026-12-29T15:57:16+07:00",
-      "marketDataProvider": "Yahoo Finance (.BK) secondary fallback",
-      "marketSourceUrl": "https://finance.yahoo.com/quote/GST.BK/",
+      "marketDataAsOf": "2026-12-29T20:34:21.996009399+07:00",
+      "marketDataProvider": "SET / Settrade",
+      "marketSourceUrl": "https://www.settrade.com/th/equities/quote/GST/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
-      "valuationRatiosAsOf": "2026-12-25T00:00:00+07:00",
-      "valuationFinancialPeriodEnd": null,
+      "valuationRatiosAsOf": "2026-12-28T00:00:00+07:00",
+      "valuationFinancialPeriodEnd": "2026-09-30",
       "businessProfile": {
         "companyName": "บริษัท กัลฟ์ สเปซ เทคโนโลยี จำกัด (มหาชน)",
         "overview": "กลุ่มธุรกิจดาวเทียมและบริการสื่อสาร รวมถึงอินเทอร์เน็ต สื่อ และกิจการโทรศัพท์ในต่างประเทศ",
@@ -13971,7 +13975,7 @@
       "sector": "Transportation & Logistics",
       "valuation": "Fair Value",
       "period": "Q3 FY2026 / สะสม 9 เดือน",
-      "qNpat": -2367.926,
+      "qNpat": 2367.926,
       "periodNpat": -3853.077,
       "npatGrowth": -630.21,
       "debtEbitda": null,
@@ -14040,12 +14044,12 @@
       "financialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107616001?symbol=AAV",
       "financialPublishedAt": "2026-11-11T19:15:00+07:00",
       "financialAssurance": "สอบทานแล้ว",
-      "financialCheckedAt": "2026-12-29T16:27:51+07:00",
+      "financialCheckedAt": "2026-12-29T20:30:34+07:00",
       "latestAvailablePeriod": "Q3 FY2026 / สะสม 9 เดือน",
       "latestAvailablePeriodEnd": "2026-09-30",
       "latestFinancialSourceUrl": "https://www.settrade.com/th/news-and-articles/news/107616001?symbol=AAV",
-      "financialCheckStatus": "partial",
-      "financialCheckError": "HTTP Error 503: Service Temporarily Unavailable",
+      "financialCheckStatus": "verified",
+      "financialCheckError": null,
       "researchFinancialPeriod": "1H2026 / Q2 2026",
       "researchPeriodEnd": "2026-06-30",
       "researchNeedsReview": true,
@@ -14056,15 +14060,17 @@
       "financialEps": -0.3,
       "financialMetricsPeriodEnd": "2026-09-30",
       "financialSourceRecord": {
-        "symbol": "AAV",
-        "quarter": "9M",
-        "year": 2026,
-        "beginDate": "2026-01-01T00:00:00+07:00",
-        "endDate": "2026-09-30T00:00:00+07:00",
-        "netProfit": -3853077,
-        "fsType": "C"
+        "quarter": 3,
+        "fiscalYear": 2026,
+        "sourceUnit": "พันบาท",
+        "netProfitValues": [
+          "2,367,926)",
+          "(874,747)",
+          "(3,853,077)",
+          "726,707"
+        ]
       },
-      "marketDataAsOf": "2026-12-29T16:31:33.289344537+07:00",
+      "marketDataAsOf": "2026-12-29T20:34:21.996009399+07:00",
       "marketDataProvider": "SET / Settrade",
       "marketSourceUrl": "https://www.settrade.com/th/equities/quote/AAV/financial-statement/five-years",
       "marketCapBasis": "ราคา × จำนวนหุ้นจดทะเบียน จาก SET / Settrade",
