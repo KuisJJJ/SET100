@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-30T19:49:48+07:00",
+  "checkedAt": "2026-12-31T00:18:37+07:00",
   "targetPeriodEnd": "2026-09-30",
   "results": [
     {
@@ -559,8 +559,10 @@
       "endDate": "2026-09-30",
       "source": "https://www.settrade.com/th/news-and-articles/news/107498801?symbol=MRDIYT",
       "assurance": "สอบทานแล้ว",
-      "checkStatus": "verified",
-      "warnings": []
+      "checkStatus": "partial",
+      "warnings": [
+        "F45 is future-dated or not identified as consolidated"
+      ]
     },
     {
       "ticker": "MTC",
