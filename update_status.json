@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-31T20:05:23+07:00",
+  "generatedAt": "2027-01-01T00:31:28+07:00",
   "target": "ALL",
   "updatedStocks": 100,
   "failures": [],
   "rankRecalculated": true,
   "universeValidation": {
     "ok": true,
-    "checkedAt": "2026-12-31T20:05:23+07:00",
+    "checkedAt": "2027-01-01T00:31:28+07:00",
     "validationMode": "locked_official_snapshot",
     "officialCount": 100,
     "researchedCount": 100,
@@ -59,7 +59,7 @@
     "RATCH: 34.7 -> 34.7",
     "COM7: 30.9 -> 30.9",
     "KCE: 61.25 -> 61.25",
-    "EGCO: 132.0 -> 132.0",
+    "EGCO: 132 -> 132.0",
     "CBG: 67.75 -> 67.75",
     "WHA: 4.5 -> 4.5",
     "CCET: 6.2 -> 6.2",
